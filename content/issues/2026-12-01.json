@@ -1,0 +1,958 @@
+{
+  "articles": [
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-01T08:45:44+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-dd9885c001e24508d005d481",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "elementalsouls/Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-01T08:45:44+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-77cbe1d03f2d725c73b7b494",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-01T08:45:44+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-68d891c5e16280755a65f87c",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "HKUDS/CLI-Anything",
+      "url": "https://github.com/HKUDS/CLI-Anything"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-01T08:45:44+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-5c8b5dadb57fed8b07bf07fe",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "jingyaogong/minimind",
+      "url": "https://github.com/jingyaogong/minimind"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-01T08:45:44+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-da82b4caee88e06f7977de05",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-01T08:45:44+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-4852cde1be2da736e9c66b4e",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-01T08:45:44+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-625670fecf9945f39a1353fb",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "nginx/nginx",
+      "url": "https://github.com/nginx/nginx"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-01T08:45:44+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-553bad6b7b2e01b4a5a71f6f",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "openvinotoolkit/openvino",
+      "url": "https://github.com/openvinotoolkit/openvino"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-01T08:45:44+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-4aa9c61cd87ef8136e1ec5e3",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "cathrynlavery/diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-01T08:45:44+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-049a229e428dfe921a234d1a",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-01T08:45:44+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-b3d8306b65b662cf7489c388",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "google-labs-code/stitch-skills",
+      "url": "https://github.com/google-labs-code/stitch-skills"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-01T08:45:44+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-f2e8cd4ce36eb6c25327e69b",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "mjmirza/app-store-compliance",
+      "url": "https://github.com/mjmirza/app-store-compliance"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-01T08:45:44+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-69b6c54e9ce1b8543bf42658",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "trustno1-coder/VIctory-NVIDIA",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-01T08:45:44+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-0189dc001c28cf72e133a44f",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "alesha-pro/llm.asm",
+      "url": "https://github.com/alesha-pro/llm.asm"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-01T08:45:44+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-cec7918fc1288940386846b4",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "nexu-io/opengame",
+      "url": "https://github.com/nexu-io/opengame"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-01T08:45:44+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-9a524c32521c7ab06eee2f3c",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "Reukix/Reloc",
+      "url": "https://github.com/Reukix/Reloc"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-01T08:45:44+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-32891b0682bcc7e482e86347",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "gary23w/f-ck_data_brokers",
+      "url": "https://github.com/gary23w/f-ck_data_brokers"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-01T08:45:44+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-809146c22b2b59a6e169e05b",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "Leaf82770/windows-mica-backdrop-customizer",
+      "url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-01T08:45:44+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-36a253d1019194e73e1f831f",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "quartzdev666/windows-pdf-editor",
+      "url": "https://github.com/quartzdev666/windows-pdf-editor"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-01T08:45:44+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-7b3499dcd5880aa2100493ef",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "hollow-445/windows-keyboard-manager",
+      "url": "https://github.com/hollow-445/windows-keyboard-manager"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-01T08:45:44+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-38ce406748e333ce88be2d71",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "Quill400/windows-image-viewer",
+      "url": "https://github.com/Quill400/windows-image-viewer"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-01T08:45:44+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-d5706f5e22a505950873d2af",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "mist-8659/windows-mouse-keyboard-sharing-kvm",
+      "url": "https://github.com/mist-8659/windows-mouse-keyboard-sharing-kvm"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-01T08:45:44+08:00",
+      "dateEvidence": "exact",
+      "id": "article-de49295414a57d3bde642a50",
+      "publishedAt": "2026-11-30T13:00:19Z",
+      "sourceId": "hacker-news",
+      "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+      "url": "https://weights-as-code.pages.dev/"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-01T08:45:44+08:00",
+      "dateEvidence": "exact",
+      "id": "article-1dd499c909ea31dfdbfc6bfc",
+      "publishedAt": "2026-11-30T19:48:01Z",
+      "sourceId": "hacker-news",
+      "title": "CrowdGPT – A Collaboratively Trained AI",
+      "url": "https://www.crowdgpt.net/"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-01T08:45:44+08:00",
+      "dateEvidence": "exact",
+      "id": "article-6106109383a8d4b6d77dd38f",
+      "publishedAt": "2026-12-01T00:22:15Z",
+      "sourceId": "hacker-news",
+      "title": "GPT-6 Astra sabotages AI safety efforts",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-01T08:45:44+08:00",
+      "dateEvidence": "exact",
+      "id": "article-e40673f5f70fcbd344376088",
+      "publishedAt": "2026-11-30T22:27:19Z",
+      "sourceId": "hacker-news",
+      "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+      "url": "https://bel.belfortlabs.com/"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-01T08:45:44+08:00",
+      "dateEvidence": "exact",
+      "id": "article-5483780e9c35849b0751bb11",
+      "publishedAt": "2026-11-27T18:59:57Z",
+      "sourceId": "arxiv",
+      "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
+      "url": "https://arxiv.org/abs/2611.37957v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-01T08:45:44+08:00",
+      "dateEvidence": "exact",
+      "id": "article-9b5b409b535ce2aec80d12bb",
+      "publishedAt": "2026-11-27T18:59:52Z",
+      "sourceId": "arxiv",
+      "title": "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
+      "url": "https://arxiv.org/abs/2611.37955v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-01T08:45:44+08:00",
+      "dateEvidence": "exact",
+      "id": "article-c46066792b5a98d5cdef2f6f",
+      "publishedAt": "2026-11-27T18:59:45Z",
+      "sourceId": "arxiv",
+      "title": "Local Matters: Calibration Requirements in Online Conformal Forecasting",
+      "url": "https://arxiv.org/abs/2611.37953v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-01T08:45:44+08:00",
+      "dateEvidence": "exact",
+      "id": "article-bf8b9abd97091b158cc02e82",
+      "publishedAt": "2026-11-27T18:59:26Z",
+      "sourceId": "arxiv",
+      "title": "Native Position Reindexing for Sparse Attention",
+      "url": "https://arxiv.org/abs/2611.37952v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-01T08:45:44+08:00",
+      "dateEvidence": "exact",
+      "id": "article-0c2a8b2892487021b2b4638c",
+      "publishedAt": "2026-11-27T18:59:03Z",
+      "sourceId": "arxiv",
+      "title": "CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation",
+      "url": "https://arxiv.org/abs/2611.37948v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-01T08:45:44+08:00",
+      "dateEvidence": "exact",
+      "id": "article-03c213fe82fc57452d445d30",
+      "publishedAt": "2026-11-27T18:58:10Z",
+      "sourceId": "arxiv",
+      "title": "PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090",
+      "url": "https://arxiv.org/abs/2611.37942v1"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-01T08:45:44+08:00",
+      "dateEvidence": "exact",
+      "id": "article-0c1550cfcc5deaf6409d44ea",
+      "publishedAt": "2026-11-27T05:32:35-08:00",
+      "sourceId": "product-hunt",
+      "title": "Trophy 2.0",
+      "url": "https://www.producthunt.com/products/trophy-1-0"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-01T08:45:44+08:00",
+      "dateEvidence": "exact",
+      "id": "article-6cea2c04c378957fb8a877a9",
+      "publishedAt": "2026-11-23T07:55:39-08:00",
+      "sourceId": "product-hunt",
+      "title": "Episode",
+      "url": "https://www.producthunt.com/products/episode-2"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-01T08:45:44+08:00",
+      "dateEvidence": "exact",
+      "id": "article-5996247918a9034855973161",
+      "publishedAt": "2026-11-25T14:27:36-08:00",
+      "sourceId": "product-hunt",
+      "title": "fastn",
+      "url": "https://www.producthunt.com/products/fastn-ai"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-01T08:45:44+08:00",
+      "dateEvidence": "exact",
+      "id": "article-19c049ed52fd77ebc7a4aca8",
+      "publishedAt": "2026-11-23T10:08:21-08:00",
+      "sourceId": "product-hunt",
+      "title": "AEOsome",
+      "url": "https://www.producthunt.com/products/aeosome"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-01T08:45:44+08:00",
+      "dateEvidence": "exact",
+      "id": "article-0ce220371b35749a16c08e0e",
+      "publishedAt": "2026-11-22T13:56:06-08:00",
+      "sourceId": "product-hunt",
+      "title": "Nobody Knows My App",
+      "url": "https://www.producthunt.com/products/nobody-knows-my-app-nykma"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-01T08:45:44+08:00",
+      "dateEvidence": "exact",
+      "id": "article-7fa5cd470a63101ee1cb18ec",
+      "publishedAt": "2026-11-29T18:55:07-08:00",
+      "sourceId": "product-hunt",
+      "title": "Parallel AI for Google Ads",
+      "url": "https://www.producthunt.com/products/parallel-4"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-01T08:45:44+08:00",
+      "dateEvidence": "exact",
+      "id": "article-f80393a1237dae2bed8ea9dd",
+      "publishedAt": "2026-11-26T05:40:59-08:00",
+      "sourceId": "product-hunt",
+      "title": "Stackpulse",
+      "url": "https://www.producthunt.com/products/stackpulse-2"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-01T08:45:44+08:00",
+      "dateEvidence": "exact",
+      "id": "article-4c57a82715c3ed90669146f3",
+      "publishedAt": "2026-11-18T20:08:43-08:00",
+      "sourceId": "product-hunt",
+      "title": "DeskFit",
+      "url": "https://www.producthunt.com/products/deskfit"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-01T08:45:47+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-880b2e6382f715561d5f6f16",
+      "publishedAt": null,
+      "sourceId": "techmeme",
+      "title": "Anthropic releases a set of mathematical results on lattice cryptography, a type of post-quantum cryptography, saying the results have no practical consequences",
+      "url": "https://x.com/anthropicai/status/2127538548119339339"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-01T08:45:47+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-adc152e93bb2e094c7172abc",
+      "publishedAt": null,
+      "sourceId": "techmeme",
+      "title": "The Cryptography Incident Review Group (CIRG) says Anthropic's attack needs far more computation than known attacks on NIST's PQC standards, urges alternatives",
+      "url": "https://cirg.org/statements/1/"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-01T08:45:47+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-3f18660d45c004545f7adcef",
+      "publishedAt": null,
+      "sourceId": "techmeme",
+      "title": "Anthropic's breakthrough involves an algorithm that solves certain module-lattice problems faster in theory, but slower than brute force at real-world key sizes",
+      "url": "https://www.scientificamerican.com/article/anthropic-ai-challenges-the-math-behind-quantum-safe-encryption/"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-01T08:45:47+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-4baaa62e51f166fb005461ee",
+      "publishedAt": null,
+      "sourceId": "techmeme",
+      "title": "Internal message: OpenAI's Mark Chen told researchers to stop using its AI on math that might break cryptography, as a breakthrough could “melt the internet”",
+      "url": "https://www.theinformation.com/articles/openai-tells-researchers-steer-clear-cryptography-breaking-math"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-01T08:45:47+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-0b370c58255c4562cf90c047",
+      "publishedAt": null,
+      "sourceId": "techmeme",
+      "title": "In a new “pacing the frontier” essay, Dario Amodei urges Congress to pass laws on risk assessments and preventing full RSI, and details Anthropic's moves",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+    }
+  ],
+  "date": "2026-12-01",
+  "edition": {
+    "windowEnd": "2026-12-01T08:45:00+08:00",
+    "windowStart": "2026-11-30T08:45:00+08:00"
+  },
+  "generatedAt": "2026-12-01T08:45:48+08:00",
+  "schemaVersion": 2,
+  "sections": [
+    {
+      "accounts": [
+        {
+          "items": [
+            {
+              "badge": "今日",
+              "meta": "2026-12-01 · 采集时显示：1小时前 · 打开账号列表",
+              "title": "再见了 Cursor，AI 创业的草莽时代结束了",
+              "url": "https://www.jintiankansha.me/column/vkfaNCM6Dc"
+            },
+            {
+              "badge": "今日",
+              "meta": "2026-12-01 · 采集时显示：2 小时前 · 打开账号列表",
+              "title": "刚刚，Claude 宣布推迟新模型训练，ChatGPT 也开始劝大家别卷了",
+              "url": "https://www.jintiankansha.me/column/vkfaNCM6Dc"
+            }
+          ],
+          "name": "APPSO",
+          "sourceUrl": "https://www.jintiankansha.me/column/vkfaNCM6Dc?type=recent",
+          "status": "今日 2 篇",
+          "statusTone": "fresh"
+        },
+        {
+          "items": [],
+          "name": "数字生命卡兹克",
+          "sourceUrl": "https://www.jintiankansha.com/column/euZCfLlKpL?type=recent",
+          "status": "今日未检出新文章",
+          "statusTone": "quiet"
+        },
+        {
+          "items": [],
+          "name": "智东西",
+          "sourceUrl": "https://www.jintiankansha.com/column/BmcmLZE1td?type=recent",
+          "status": "今日未检出新文章",
+          "statusTone": "quiet"
+        },
+        {
+          "items": [],
+          "name": "花叔",
+          "sourceUrl": "https://www.jintiankansha.com/column/4hWcR0mvAj?type=recent",
+          "status": "今日未检出新文章",
+          "statusTone": "quiet"
+        }
+      ],
+      "capturedAt": "2026-12-01T08:41:10+08:00",
+      "id": "wechat-daily-posts",
+      "kind": "wechat",
+      "overview": "仅跟踪 APPSO、数字生命卡兹克、智东西、花叔；仅公开列表元数据，不使用后台阅读量。采集于 2026-12-01T08:41:10+08:00；相对时间以该采集时刻为准。",
+      "title": "🟢 重点公众号 · 每日推文"
+    },
+    {
+      "columns": [
+        "仓库",
+        "语言",
+        "今日增长",
+        "简介"
+      ],
+      "id": "github-trending",
+      "kind": "table",
+      "rows": [
+        [
+          {
+            "text": "elementalsouls/Claude-BugHunter",
+            "url": "https://github.com/elementalsouls/Claude-BugHunter"
+          },
+          "Python",
+          "1,516",
+          "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, pl"
+        ],
+        [
+          {
+            "text": "obra/superpowers",
+            "url": "https://github.com/obra/superpowers"
+          },
+          "Shell",
+          "911",
+          "An agentic skills framework & software development methodology that works."
+        ],
+        [
+          {
+            "text": "HKUDS/CLI-Anything",
+            "url": "https://github.com/HKUDS/CLI-Anything"
+          },
+          "Python",
+          "723",
+          "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/"
+        ],
+        [
+          {
+            "text": "jingyaogong/minimind",
+            "url": "https://github.com/jingyaogong/minimind"
+          },
+          "Python",
+          "681",
+          "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours."
+        ],
+        [
+          {
+            "text": "cursor/plugins",
+            "url": "https://github.com/cursor/plugins"
+          },
+          "TypeScript",
+          "247",
+          "Cursor plugin specification and official plugins"
+        ],
+        [
+          {
+            "text": "firecrawl/firecrawl",
+            "url": "https://github.com/firecrawl/firecrawl"
+          },
+          "TypeScript",
+          "794",
+          "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else."
+        ]
+      ],
+      "title": "📈 GitHub 今日 Trending"
+    },
+    {
+      "columns": [
+        "仓库",
+        "语言",
+        "Star",
+        "简介"
+      ],
+      "id": "weekly-high-stars",
+      "kind": "table",
+      "rows": [
+        [
+          {
+            "text": "trustno1-coder/VIctory-NVIDIA",
+            "url": "https://github.com/trustno1-coder/VIctory-NVIDIA"
+          },
+          "Rust",
+          "10894",
+          "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings m"
+        ],
+        [
+          {
+            "text": "alesha-pro/llm.asm",
+            "url": "https://github.com/alesha-pro/llm.asm"
+          },
+          "Assembly",
+          "4211",
+          "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, "
+        ],
+        [
+          {
+            "text": "nexu-io/opengame",
+            "url": "https://github.com/nexu-io/opengame"
+          },
+          "TypeScript",
+          "4110",
+          "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-gam"
+        ],
+        [
+          {
+            "text": "Reukix/Reloc",
+            "url": "https://github.com/Reukix/Reloc"
+          },
+          "Swift",
+          "4058",
+          "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)"
+        ],
+        [
+          {
+            "text": "gary23w/f-ck_data_brokers",
+            "url": "https://github.com/gary23w/f-ck_data_brokers"
+          },
+          "Python",
+          "3307",
+          "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf."
+        ],
+        [
+          {
+            "text": "Leaf82770/windows-mica-backdrop-customizer",
+            "url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer"
+          },
+          "C#",
+          "2151",
+          "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications."
+        ]
+      ],
+      "title": "🌱 本周新建高星项目"
+    },
+    {
+      "id": "hacker-news",
+      "items": [
+        {
+          "meta": "发布 2026-11-30 · 474 互动/积分 · 154 评论",
+          "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+          "url": "https://weights-as-code.pages.dev/"
+        },
+        {
+          "meta": "发布 2026-12-01 · 277 互动/积分 · 108 评论",
+          "title": "CrowdGPT – A Collaboratively Trained AI",
+          "url": "https://www.crowdgpt.net/"
+        },
+        {
+          "meta": "发布 2026-12-01 · 26 互动/积分 · 1 评论",
+          "title": "GPT-6 Astra sabotages AI safety efforts",
+          "url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/"
+        },
+        {
+          "meta": "发布 2026-12-01 · 13 互动/积分 · 1 评论",
+          "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+          "url": "https://bel.belfortlabs.com/"
+        }
+      ],
+      "kind": "links",
+      "title": "💬 Hacker News · 开发者热榜"
+    },
+    {
+      "id": "arxiv",
+      "items": [
+        {
+          "meta": "发布 2026-11-28",
+          "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
+          "url": "https://arxiv.org/abs/2611.37957v1"
+        },
+        {
+          "meta": "发布 2026-11-28",
+          "title": "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
+          "url": "https://arxiv.org/abs/2611.37955v1"
+        },
+        {
+          "meta": "发布 2026-11-28",
+          "title": "Local Matters: Calibration Requirements in Online Conformal Forecasting",
+          "url": "https://arxiv.org/abs/2611.37953v1"
+        },
+        {
+          "meta": "发布 2026-11-28",
+          "title": "Native Position Reindexing for Sparse Attention",
+          "url": "https://arxiv.org/abs/2611.37952v1"
+        }
+      ],
+      "kind": "links",
+      "title": "🧪 arXiv · AI 最新论文"
+    },
+    {
+      "id": "product-hunt",
+      "items": [
+        {
+          "meta": "发布 2026-11-27",
+          "title": "Trophy 2.0",
+          "url": "https://www.producthunt.com/products/trophy-1-0"
+        },
+        {
+          "meta": "发布 2026-11-23",
+          "title": "Episode",
+          "url": "https://www.producthunt.com/products/episode-2"
+        },
+        {
+          "meta": "发布 2026-11-26",
+          "title": "fastn",
+          "url": "https://www.producthunt.com/products/fastn-ai"
+        },
+        {
+          "meta": "发布 2026-11-24",
+          "title": "AEOsome",
+          "url": "https://www.producthunt.com/products/aeosome"
+        },
+        {
+          "meta": "发布 2026-11-23",
+          "title": "Nobody Knows My App",
+          "url": "https://www.producthunt.com/products/nobody-knows-my-app-nykma"
+        },
+        {
+          "meta": "发布 2026-11-30",
+          "title": "Parallel AI for Google Ads",
+          "url": "https://www.producthunt.com/products/parallel-4"
+        }
+      ],
+      "kind": "links",
+      "title": "🚀 Product Hunt · 近期新品"
+    },
+    {
+      "id": "techmeme",
+      "items": [
+        {
+          "meta": "来源列表未提供可核验发布日期",
+          "title": "Anthropic releases a set of mathematical results on lattice cryptography, a type of post-quantum cryptography, saying the results have no practical consequences",
+          "url": "https://x.com/anthropicai/status/2127538548119339339"
+        },
+        {
+          "meta": "来源列表未提供可核验发布日期",
+          "title": "The Cryptography Incident Review Group (CIRG) says Anthropic's attack needs far more computation than known attacks on NIST's PQC standards, urges alternatives",
+          "url": "https://cirg.org/statements/1/"
+        },
+        {
+          "meta": "来源列表未提供可核验发布日期",
+          "title": "Anthropic's breakthrough involves an algorithm that solves certain module-lattice problems faster in theory, but slower than brute force at real-world key sizes",
+          "url": "https://www.scientificamerican.com/article/anthropic-ai-challenges-the-math-behind-quantum-safe-encryption/"
+        },
+        {
+          "meta": "来源列表未提供可核验发布日期",
+          "title": "Internal message: OpenAI's Mark Chen told researchers to stop using its AI on math that might break cryptography, as a breakthrough could “melt the internet”",
+          "url": "https://www.theinformation.com/articles/openai-tells-researchers-steer-clear-cryptography-breaking-math"
+        },
+        {
+          "meta": "来源列表未提供可核验发布日期",
+          "title": "In a new “pacing the frontier” essay, Dario Amodei urges Congress to pass laws on risk assessments and preventing full RSI, and details Anthropic's moves",
+          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+        }
+      ],
+      "kind": "links",
+      "title": "📰 Techmeme · 科技新闻聚合"
+    },
+    {
+      "id": "product-hunt-ranking",
+      "items": [
+        {
+          "description": "Speak to your computer. It handles the rest",
+          "rank": 1,
+          "title": "Voice Cursor",
+          "url": "https://www.producthunt.com/products/voice-cursor"
+        },
+        {
+          "description": "A Hub to productize your expertise",
+          "rank": 2,
+          "title": "Nashra",
+          "url": "https://www.producthunt.com/products/nashra-turn-followers-into-clients"
+        },
+        {
+          "description": "Agent skills, scored before you install them",
+          "rank": 3,
+          "title": "Skillland",
+          "url": "https://www.producthunt.com/products/skillland"
+        },
+        {
+          "description": "The real Earth, right now, as your Mac's wallpaper",
+          "rank": 4,
+          "title": "Earth Now",
+          "url": "https://www.producthunt.com/products/earth-now"
+        },
+        {
+          "description": "Every icon you own, in one searchable library on your Mac",
+          "rank": 5,
+          "title": "IconJar 3",
+          "url": "https://www.producthunt.com/products/iconjar"
+        },
+        {
+          "description": "Z.ai's first loop transformer, built for coding",
+          "editorialCategory": "ai-coding",
+          "rank": 6,
+          "title": "GLM-5.4",
+          "url": "https://www.producthunt.com/products/z-ai"
+        },
+        {
+          "description": "EU inference API for open models, private by default",
+          "rank": 7,
+          "title": "Munito AI",
+          "url": "https://www.producthunt.com/products/munito-ai"
+        },
+        {
+          "description": "Minimalist Activity Monitor for Mac",
+          "rank": 8,
+          "title": "Aide",
+          "url": "https://www.producthunt.com/products/aide-4"
+        },
+        {
+          "description": "An open-source Arc alternative built for developers",
+          "rank": 9,
+          "title": "Yalqen Browser",
+          "url": "https://www.producthunt.com/products/yalqen-browser"
+        },
+        {
+          "description": "Schedule LinkedIn posts from Claude or ChatGPT, free",
+          "rank": 10,
+          "title": "ContentIn for Agents",
+          "url": "https://www.producthunt.com/products/contentin"
+        }
+      ],
+      "kind": "links",
+      "ranking": {
+        "captureMethod": "public-page",
+        "capturedAt": "2026-12-01T08:45:18+08:00",
+        "date": "2026-11-29",
+        "scope": "featured",
+        "timezone": "America/Los_Angeles",
+        "url": "https://www.producthunt.com/leaderboard/daily/2026/11/29"
+      },
+      "title": "🏆 Product Hunt · 热门产品 Top 10"
+    }
+  ],
+  "sources": [
+    {
+      "checkedAt": "2026-12-01T08:45:44+08:00",
+      "id": "github-trending",
+      "itemCount": 12,
+      "label": "📈 GitHub 今日 Trending",
+      "lastSuccessAt": "2026-12-01T08:45:44+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-01T08:45:44+08:00",
+      "id": "weekly-high-stars",
+      "itemCount": 10,
+      "label": "🌱 本周新建高星项目",
+      "lastSuccessAt": "2026-12-01T08:45:44+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-01T08:45:44+08:00",
+      "id": "hacker-news",
+      "itemCount": 4,
+      "label": "💬 Hacker News · 开发者热榜",
+      "lastSuccessAt": "2026-12-01T08:45:44+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-01T08:45:44+08:00",
+      "id": "arxiv",
+      "itemCount": 6,
+      "label": "🧪 arXiv · AI 最新论文",
+      "lastSuccessAt": "2026-12-01T08:45:44+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-01T08:45:44+08:00",
+      "id": "product-hunt",
+      "itemCount": 8,
+      "label": "🚀 Product Hunt · 近期新品",
+      "lastSuccessAt": "2026-12-01T08:45:44+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-01T08:45:44+08:00",
+      "id": "aihot",
+      "itemCount": 10,
+      "label": "🤖 aihot · AI 热点速递",
+      "lastSuccessAt": "2026-12-01T08:45:44+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-01T08:45:47+08:00",
+      "id": "techmeme",
+      "itemCount": 5,
+      "label": "📰 Techmeme · 科技新闻聚合",
+      "lastSuccessAt": "2026-12-01T08:45:47+08:00",
+      "message": "公开列表元数据；未提供日期的文章不推断发布时间。",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-01T08:45:18+08:00",
+      "id": "product-hunt-ranking",
+      "itemCount": 10,
+      "label": "🏆 Product Hunt · 热门产品 Top 10",
+      "lastSuccessAt": "2026-12-01T08:45:18+08:00",
+      "message": "已核验官方公开日榜的完整 Top 10",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-01T08:41:10+08:00",
+      "id": "wechat-appso",
+      "itemCount": 2,
+      "label": "APPSO",
+      "lastSuccessAt": "2026-12-01T08:41:10+08:00",
+      "message": "今日 2 篇",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-01T08:41:10+08:00",
+      "id": "wechat-kazike",
+      "itemCount": 0,
+      "label": "数字生命卡兹克",
+      "lastSuccessAt": "2026-12-01T08:41:10+08:00",
+      "message": "今日未检出新文章",
+      "status": "empty"
+    },
+    {
+      "checkedAt": "2026-12-01T08:41:10+08:00",
+      "id": "wechat-zhidx",
+      "itemCount": 0,
+      "label": "智东西",
+      "lastSuccessAt": "2026-12-01T08:41:10+08:00",
+      "message": "今日未检出新文章",
+      "status": "empty"
+    },
+    {
+      "checkedAt": "2026-12-01T08:41:10+08:00",
+      "id": "wechat-huashu",
+      "itemCount": 0,
+      "label": "花叔",
+      "lastSuccessAt": "2026-12-01T08:41:10+08:00",
+      "message": "今日未检出新文章",
+      "status": "empty"
+    }
+  ],
+  "tagline": "AI 和 IT 的无限可能",
+  "title": "xAIT 今日"
+}
