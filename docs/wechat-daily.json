@@ -5,34 +5,42 @@
       "items": [
         {
           "badge": "今日",
-          "meta": "2026-12-01 · 采集时显示：1小时前 · 打开账号列表",
-          "title": "再见了 Cursor，AI 创业的草莽时代结束了",
-          "url": "https://www.jintiankansha.me/column/vkfaNCM6Dc"
-        },
-        {
-          "badge": "今日",
-          "meta": "2026-12-01 · 采集时显示：2 小时前 · 打开账号列表",
-          "title": "刚刚，Claude 宣布推迟新模型训练，ChatGPT 也开始劝大家别卷了",
+          "meta": "2026-12-02 · 采集时显示：1小时前 · 打开账号列表",
+          "title": "「股神」巴菲特去世，享年96岁/英伟达联手SpaceX发布太空超级计算机/潘通公布 2027 年度色",
           "url": "https://www.jintiankansha.me/column/vkfaNCM6Dc"
         }
       ],
       "sourceUrl": "https://www.jintiankansha.me/column/vkfaNCM6Dc?type=recent",
-      "status": "今日 2 篇",
+      "status": "今日 1 篇",
       "statusTone": "fresh"
     },
     {
       "account": "数字生命卡兹克",
-      "items": [],
+      "items": [
+        {
+          "badge": "今日",
+          "meta": "2026-12-02 · 采集时显示：47 分钟前 · 打开账号列表",
+          "title": "Prompt和Skill之后，我们可能都得学一点「AI管理学」。",
+          "url": "https://www.jintiankansha.com/column/euZCfLlKpL"
+        }
+      ],
       "sourceUrl": "https://www.jintiankansha.com/column/euZCfLlKpL?type=recent",
-      "status": "今日未检出新文章",
-      "statusTone": "quiet"
+      "status": "今日 1 篇",
+      "statusTone": "fresh"
     },
     {
       "account": "智东西",
-      "items": [],
+      "items": [
+        {
+          "badge": "今日",
+          "meta": "2026-12-02 · 采集时显示：1小时前 · 打开账号列表",
+          "title": "亚马逊爆更智能体全家桶！新模型、新芯片都来了，五大中国模型上桌",
+          "url": "https://www.jintiankansha.com/column/BmcmLZE1td"
+        }
+      ],
       "sourceUrl": "https://www.jintiankansha.com/column/BmcmLZE1td?type=recent",
-      "status": "今日未检出新文章",
-      "statusTone": "quiet"
+      "status": "今日 1 篇",
+      "statusTone": "fresh"
     },
     {
       "account": "花叔",
@@ -42,9 +50,9 @@
       "statusTone": "quiet"
     }
   ],
-  "capturedAt": "2026-12-01T08:41:10+08:00",
-  "date": "2026-12-01",
-  "generatedAt": "2026-12-01T08:45:48+08:00",
+  "capturedAt": "2026-12-02T08:43:53+08:00",
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T08:46:01+08:00",
   "schemaVersion": 1,
-  "sourcePolicy": "仅跟踪 APPSO、数字生命卡兹克、智东西、花叔；仅公开列表元数据，不使用后台阅读量。采集于 2026-12-01T08:41:10+08:00；相对时间以该采集时刻为准。"
+  "sourcePolicy": "仅跟踪 APPSO、数字生命卡兹克、智东西、花叔；仅公开列表元数据，不使用后台阅读量。采集于 2026-12-02T08:43:53+08:00；相对时间以该采集时刻为准。"
 }

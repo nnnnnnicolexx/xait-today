@@ -1,0 +1,754 @@
+{
+  "articles": [
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-02T08:45:51+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-dd9885c001e24508d005d481",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "elementalsouls/Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-02T08:45:51+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-77cbe1d03f2d725c73b7b494",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-02T08:45:51+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-68d891c5e16280755a65f87c",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "HKUDS/CLI-Anything",
+      "url": "https://github.com/HKUDS/CLI-Anything"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-02T08:45:51+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-5c8b5dadb57fed8b07bf07fe",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "jingyaogong/minimind",
+      "url": "https://github.com/jingyaogong/minimind"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-02T08:45:51+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-da82b4caee88e06f7977de05",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-02T08:45:51+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-4852cde1be2da736e9c66b4e",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-02T08:45:51+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-625670fecf9945f39a1353fb",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "nginx/nginx",
+      "url": "https://github.com/nginx/nginx"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-02T08:45:51+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-553bad6b7b2e01b4a5a71f6f",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "openvinotoolkit/openvino",
+      "url": "https://github.com/openvinotoolkit/openvino"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-02T08:45:51+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-4aa9c61cd87ef8136e1ec5e3",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "cathrynlavery/diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-02T08:45:51+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-049a229e428dfe921a234d1a",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-02T08:45:51+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-b3d8306b65b662cf7489c388",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "google-labs-code/stitch-skills",
+      "url": "https://github.com/google-labs-code/stitch-skills"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-02T08:45:51+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-f2e8cd4ce36eb6c25327e69b",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "mjmirza/app-store-compliance",
+      "url": "https://github.com/mjmirza/app-store-compliance"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-02T08:45:51+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-cd551a8592c0eb7055615bc5",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "QuixiAI/nvdriver",
+      "url": "https://github.com/QuixiAI/nvdriver"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-02T08:45:51+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-32891b0682bcc7e482e86347",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "gary23w/f-ck_data_brokers",
+      "url": "https://github.com/gary23w/f-ck_data_brokers"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-02T08:45:51+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-3c234a740ffa9c71e00bf261",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "readmet3xt-lab/foxhound",
+      "url": "https://github.com/readmet3xt-lab/foxhound"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-02T08:45:51+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-d22bc462360e00c25477ccba",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "sol1560/Captae",
+      "url": "https://github.com/sol1560/Captae"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-02T08:45:51+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-ecf96a562c71064301a6f1b9",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "beautifulrem/tdl-next",
+      "url": "https://github.com/beautifulrem/tdl-next"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-02T08:45:51+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-af234209f6fb0a26f7bf3cb2",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "Nwflower/Reims-Go",
+      "url": "https://github.com/Nwflower/Reims-Go"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-02T08:45:51+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-755dd67bf0bd46cc73449c71",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "DoubleGhosty/cool_fox",
+      "url": "https://github.com/DoubleGhosty/cool_fox"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-02T08:45:51+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-d4dbf6b597b0c7a1008dc0b5",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "Wangdev0/ebti",
+      "url": "https://github.com/Wangdev0/ebti"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-02T08:45:51+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-b8aaedc458df4fb9d971a3bf",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "gokayfem/glsl-studies",
+      "url": "https://github.com/gokayfem/glsl-studies"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-02T08:45:51+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-d4dbc630ace4d9491e04d3ba",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "ZiZc3/VI-Patch",
+      "url": "https://github.com/ZiZc3/VI-Patch"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-02T08:45:51+08:00",
+      "dateEvidence": "exact",
+      "id": "article-bf644c799888f265ddeb58f2",
+      "publishedAt": "2026-12-01T16:27:59Z",
+      "sourceId": "hacker-news",
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-02T08:45:51+08:00",
+      "dateEvidence": "exact",
+      "id": "article-93d97096d28dc6f1faa37f4a",
+      "publishedAt": "2026-11-19T08:50:26-08:00",
+      "sourceId": "product-hunt",
+      "title": "keypaste",
+      "url": "https://www.producthunt.com/products/keypaste-2"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-02T08:45:51+08:00",
+      "dateEvidence": "exact",
+      "id": "article-ef756a69dacbcf96fd7936ce",
+      "publishedAt": "2026-11-30T17:59:56-08:00",
+      "sourceId": "product-hunt",
+      "title": "Besydr",
+      "url": "https://www.producthunt.com/products/besydr"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-02T08:45:51+08:00",
+      "dateEvidence": "exact",
+      "id": "article-985b80821c4052b7433ed226",
+      "publishedAt": "2026-11-30T05:23:32-08:00",
+      "sourceId": "product-hunt",
+      "title": "Xiaomi-Lens-0",
+      "url": "https://www.producthunt.com/products/xiaomi-lens-0"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-02T08:45:51+08:00",
+      "dateEvidence": "exact",
+      "id": "article-c07002956cb11832de84376c",
+      "publishedAt": "2026-11-29T06:30:34-08:00",
+      "sourceId": "product-hunt",
+      "title": "TrueDraft CAD",
+      "url": "https://www.producthunt.com/products/truedraft-cad"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-02T08:45:51+08:00",
+      "dateEvidence": "exact",
+      "id": "article-570f163ead7179d67a64446b",
+      "publishedAt": "2026-11-23T08:56:27-08:00",
+      "sourceId": "product-hunt",
+      "title": "KCAP Desktop App",
+      "url": "https://www.producthunt.com/products/capacitor-shared-mem-for-coding-agents"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-02T08:45:51+08:00",
+      "dateEvidence": "exact",
+      "id": "article-376c0efe9a473ff254bf3e5b",
+      "publishedAt": "2026-11-20T10:33:20-08:00",
+      "sourceId": "product-hunt",
+      "title": "Dear Santa",
+      "url": "https://www.producthunt.com/products/dear-santa-2"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-02T08:45:51+08:00",
+      "dateEvidence": "exact",
+      "id": "article-bdc0f5dfc4439e958d970715",
+      "publishedAt": "2026-11-16T17:03:01-08:00",
+      "sourceId": "product-hunt",
+      "title": "Chores with Friends",
+      "url": "https://www.producthunt.com/products/chores-with-friends"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-02T08:45:51+08:00",
+      "dateEvidence": "exact",
+      "id": "article-f04b1fd1a78a86057459dd9b",
+      "publishedAt": "2026-11-30T11:07:43-08:00",
+      "sourceId": "product-hunt",
+      "title": "Rho Incorporation",
+      "url": "https://www.producthunt.com/products/rho"
+    }
+  ],
+  "date": "2026-12-02",
+  "edition": {
+    "windowEnd": "2026-12-02T08:45:00+08:00",
+    "windowStart": "2026-12-01T08:45:00+08:00"
+  },
+  "generatedAt": "2026-12-02T08:46:01+08:00",
+  "schemaVersion": 2,
+  "sections": [
+    {
+      "accounts": [
+        {
+          "items": [
+            {
+              "badge": "今日",
+              "meta": "2026-12-02 · 采集时显示：1小时前 · 打开账号列表",
+              "title": "「股神」巴菲特去世，享年96岁/英伟达联手SpaceX发布太空超级计算机/潘通公布 2027 年度色",
+              "url": "https://www.jintiankansha.me/column/vkfaNCM6Dc"
+            }
+          ],
+          "name": "APPSO",
+          "sourceUrl": "https://www.jintiankansha.me/column/vkfaNCM6Dc?type=recent",
+          "status": "今日 1 篇",
+          "statusTone": "fresh"
+        },
+        {
+          "items": [
+            {
+              "badge": "今日",
+              "meta": "2026-12-02 · 采集时显示：47 分钟前 · 打开账号列表",
+              "title": "Prompt和Skill之后，我们可能都得学一点「AI管理学」。",
+              "url": "https://www.jintiankansha.com/column/euZCfLlKpL"
+            }
+          ],
+          "name": "数字生命卡兹克",
+          "sourceUrl": "https://www.jintiankansha.com/column/euZCfLlKpL?type=recent",
+          "status": "今日 1 篇",
+          "statusTone": "fresh"
+        },
+        {
+          "items": [
+            {
+              "badge": "今日",
+              "meta": "2026-12-02 · 采集时显示：1小时前 · 打开账号列表",
+              "title": "亚马逊爆更智能体全家桶！新模型、新芯片都来了，五大中国模型上桌",
+              "url": "https://www.jintiankansha.com/column/BmcmLZE1td"
+            }
+          ],
+          "name": "智东西",
+          "sourceUrl": "https://www.jintiankansha.com/column/BmcmLZE1td?type=recent",
+          "status": "今日 1 篇",
+          "statusTone": "fresh"
+        },
+        {
+          "items": [],
+          "name": "花叔",
+          "sourceUrl": "https://www.jintiankansha.com/column/4hWcR0mvAj?type=recent",
+          "status": "今日未检出新文章",
+          "statusTone": "quiet"
+        }
+      ],
+      "capturedAt": "2026-12-02T08:43:53+08:00",
+      "id": "wechat-daily-posts",
+      "kind": "wechat",
+      "overview": "仅跟踪 APPSO、数字生命卡兹克、智东西、花叔；仅公开列表元数据，不使用后台阅读量。采集于 2026-12-02T08:43:53+08:00；相对时间以该采集时刻为准。",
+      "title": "🟢 重点公众号 · 每日推文"
+    },
+    {
+      "columns": [
+        "仓库",
+        "语言",
+        "今日增长",
+        "简介"
+      ],
+      "id": "github-trending",
+      "kind": "table",
+      "rows": [
+        [
+          {
+            "text": "elementalsouls/Claude-BugHunter",
+            "url": "https://github.com/elementalsouls/Claude-BugHunter"
+          },
+          "Python",
+          "1,587",
+          "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, pl"
+        ],
+        [
+          {
+            "text": "obra/superpowers",
+            "url": "https://github.com/obra/superpowers"
+          },
+          "Shell",
+          "1,022",
+          "An agentic skills framework & software development methodology that works."
+        ],
+        [
+          {
+            "text": "HKUDS/CLI-Anything",
+            "url": "https://github.com/HKUDS/CLI-Anything"
+          },
+          "Python",
+          "618",
+          "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/"
+        ],
+        [
+          {
+            "text": "jingyaogong/minimind",
+            "url": "https://github.com/jingyaogong/minimind"
+          },
+          "Python",
+          "699",
+          "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours."
+        ],
+        [
+          {
+            "text": "cursor/plugins",
+            "url": "https://github.com/cursor/plugins"
+          },
+          "TypeScript",
+          "228",
+          "Cursor plugin specification and official plugins"
+        ],
+        [
+          {
+            "text": "firecrawl/firecrawl",
+            "url": "https://github.com/firecrawl/firecrawl"
+          },
+          "TypeScript",
+          "814",
+          "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else."
+        ]
+      ],
+      "title": "📈 GitHub 今日 Trending"
+    },
+    {
+      "columns": [
+        "仓库",
+        "语言",
+        "Star",
+        "简介"
+      ],
+      "id": "weekly-high-stars",
+      "kind": "table",
+      "rows": [
+        [
+          {
+            "text": "QuixiAI/nvdriver",
+            "url": "https://github.com/QuixiAI/nvdriver"
+          },
+          "Rust",
+          "4129",
+          "未提供"
+        ],
+        [
+          {
+            "text": "gary23w/f-ck_data_brokers",
+            "url": "https://github.com/gary23w/f-ck_data_brokers"
+          },
+          "Python",
+          "3674",
+          "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf."
+        ],
+        [
+          {
+            "text": "readmet3xt-lab/foxhound",
+            "url": "https://github.com/readmet3xt-lab/foxhound"
+          },
+          "Rust",
+          "2801",
+          "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, au"
+        ],
+        [
+          {
+            "text": "sol1560/Captae",
+            "url": "https://github.com/sol1560/Captae"
+          },
+          "Rust",
+          "1661",
+          "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants"
+        ],
+        [
+          {
+            "text": "beautifulrem/tdl-next",
+            "url": "https://github.com/beautifulrem/tdl-next"
+          },
+          "Rust",
+          "1506",
+          "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI."
+        ],
+        [
+          {
+            "text": "Nwflower/Reims-Go",
+            "url": "https://github.com/Nwflower/Reims-Go"
+          },
+          "Go",
+          "1449",
+          "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机"
+        ]
+      ],
+      "title": "🌱 本周新建高星项目"
+    },
+    {
+      "id": "hacker-news",
+      "items": [
+        {
+          "meta": "发布 2026-12-02 · 328 互动/积分 · 141 评论",
+          "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+          "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache"
+        }
+      ],
+      "kind": "links",
+      "title": "💬 Hacker News · 开发者热榜"
+    },
+    {
+      "id": "product-hunt",
+      "items": [
+        {
+          "meta": "发布 2026-11-20",
+          "title": "keypaste",
+          "url": "https://www.producthunt.com/products/keypaste-2"
+        },
+        {
+          "meta": "发布 2026-12-01",
+          "title": "Besydr",
+          "url": "https://www.producthunt.com/products/besydr"
+        },
+        {
+          "meta": "发布 2026-11-30",
+          "title": "Xiaomi-Lens-0",
+          "url": "https://www.producthunt.com/products/xiaomi-lens-0"
+        },
+        {
+          "meta": "发布 2026-11-29",
+          "title": "TrueDraft CAD",
+          "url": "https://www.producthunt.com/products/truedraft-cad"
+        },
+        {
+          "meta": "发布 2026-11-24",
+          "title": "KCAP Desktop App",
+          "url": "https://www.producthunt.com/products/capacitor-shared-mem-for-coding-agents"
+        },
+        {
+          "meta": "发布 2026-11-21",
+          "title": "Dear Santa",
+          "url": "https://www.producthunt.com/products/dear-santa-2"
+        }
+      ],
+      "kind": "links",
+      "title": "🚀 Product Hunt · 近期新品"
+    },
+    {
+      "id": "product-hunt-ranking",
+      "items": [
+        {
+          "description": "Pick an AI agent, fund it, and it trades for you 24/7",
+          "editorialCategory": "ai-workflows",
+          "rank": 1,
+          "title": "Fere AI 2.0",
+          "url": "https://www.producthunt.com/products/fere-ai"
+        },
+        {
+          "description": "Import Claude or Figma pages and A/B test them live",
+          "rank": 2,
+          "title": "Episode",
+          "url": "https://www.producthunt.com/products/episode-2"
+        },
+        {
+          "description": "AI agents build integrations your customers can customize",
+          "editorialCategory": "ai-workflows",
+          "rank": 3,
+          "title": "fastn",
+          "url": "https://www.producthunt.com/products/fastn-ai"
+        },
+        {
+          "description": "Helps stores get their products recommended by AI",
+          "rank": 4,
+          "title": "AEOsome",
+          "url": "https://www.producthunt.com/products/aeosome"
+        },
+        {
+          "description": "Microsoft’s low-cost security AI with a 1M-token context",
+          "rank": 5,
+          "title": "MAI Cyber 2 Flash",
+          "url": "https://www.producthunt.com/products/mai-image-2-3"
+        },
+        {
+          "description": "Your app can now sell, demo and support itself",
+          "rank": 6,
+          "title": "HeyArlo",
+          "url": "https://www.producthunt.com/products/heyarlo"
+        },
+        {
+          "description": "AI agent for product data, listings and visuals",
+          "editorialCategory": "ai-workflows",
+          "rank": 7,
+          "title": "Adject 3.0",
+          "url": "https://www.producthunt.com/products/adject"
+        },
+        {
+          "description": "Design homes, fashion, videos, and more with your AI agent",
+          "rank": 8,
+          "title": "CadYam",
+          "url": "https://www.producthunt.com/products/cadyam"
+        },
+        {
+          "description": "Virtual machines for long-running agents",
+          "rank": 9,
+          "title": "Superserve",
+          "url": "https://www.producthunt.com/products/superserve"
+        },
+        {
+          "description": "A calculator that actually sets alarms",
+          "rank": 10,
+          "title": "6:30",
+          "url": "https://www.producthunt.com/products/6-30"
+        }
+      ],
+      "kind": "links",
+      "ranking": {
+        "captureMethod": "public-page",
+        "capturedAt": "2026-12-02T08:45:19+08:00",
+        "date": "2026-11-30",
+        "scope": "featured",
+        "timezone": "America/Los_Angeles",
+        "url": "https://www.producthunt.com/leaderboard/daily/2026/11/30"
+      },
+      "title": "🏆 Product Hunt · 热门产品 Top 10"
+    }
+  ],
+  "sources": [
+    {
+      "checkedAt": "2026-12-02T08:45:51+08:00",
+      "id": "github-trending",
+      "itemCount": 12,
+      "label": "📈 GitHub 今日 Trending",
+      "lastSuccessAt": "2026-12-02T08:45:51+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-02T08:45:51+08:00",
+      "id": "weekly-high-stars",
+      "itemCount": 10,
+      "label": "🌱 本周新建高星项目",
+      "lastSuccessAt": "2026-12-02T08:45:51+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-02T08:45:51+08:00",
+      "id": "hacker-news",
+      "itemCount": 1,
+      "label": "💬 Hacker News · 开发者热榜",
+      "lastSuccessAt": "2026-12-02T08:45:51+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-02T08:45:51+08:00",
+      "id": "arxiv",
+      "itemCount": 0,
+      "label": "🧪 arXiv · AI 最新论文",
+      "lastSuccessAt": null,
+      "message": "来源要求验证或限制访问，已停止该来源",
+      "status": "unavailable"
+    },
+    {
+      "checkedAt": "2026-12-02T08:45:51+08:00",
+      "id": "product-hunt",
+      "itemCount": 8,
+      "label": "🚀 Product Hunt · 近期新品",
+      "lastSuccessAt": "2026-12-02T08:45:51+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-02T08:45:51+08:00",
+      "id": "aihot",
+      "itemCount": 10,
+      "label": "🤖 aihot · AI 热点速递",
+      "lastSuccessAt": "2026-12-02T08:45:51+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-02T08:45:54+08:00",
+      "id": "techmeme",
+      "itemCount": 0,
+      "label": "📰 Techmeme · 科技新闻聚合",
+      "lastSuccessAt": "2026-12-02T08:45:54+08:00",
+      "message": "未检出符合条件的内容",
+      "status": "empty"
+    },
+    {
+      "checkedAt": "2026-12-02T08:45:19+08:00",
+      "id": "product-hunt-ranking",
+      "itemCount": 10,
+      "label": "🏆 Product Hunt · 热门产品 Top 10",
+      "lastSuccessAt": "2026-12-02T08:45:19+08:00",
+      "message": "已核验官方公开日榜的完整 Top 10",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-02T08:43:53+08:00",
+      "id": "wechat-appso",
+      "itemCount": 1,
+      "label": "APPSO",
+      "lastSuccessAt": "2026-12-02T08:43:53+08:00",
+      "message": "今日 1 篇",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-02T08:43:53+08:00",
+      "id": "wechat-kazike",
+      "itemCount": 1,
+      "label": "数字生命卡兹克",
+      "lastSuccessAt": "2026-12-02T08:43:53+08:00",
+      "message": "今日 1 篇",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-02T08:43:53+08:00",
+      "id": "wechat-zhidx",
+      "itemCount": 1,
+      "label": "智东西",
+      "lastSuccessAt": "2026-12-02T08:43:53+08:00",
+      "message": "今日 1 篇",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-02T08:43:53+08:00",
+      "id": "wechat-huashu",
+      "itemCount": 0,
+      "label": "花叔",
+      "lastSuccessAt": "2026-12-02T08:43:53+08:00",
+      "message": "今日未检出新文章",
+      "status": "empty"
+    }
+  ],
+  "tagline": "AI 和 IT 的无限可能",
+  "title": "xAIT 今日"
+}
