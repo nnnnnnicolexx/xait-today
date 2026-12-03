@@ -1,0 +1,720 @@
+{
+  "articles": [
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-03T18:10:25+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-dd9885c001e24508d005d481",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "elementalsouls/Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-03T18:10:25+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-77cbe1d03f2d725c73b7b494",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-03T18:10:25+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-68d891c5e16280755a65f87c",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "HKUDS/CLI-Anything",
+      "url": "https://github.com/HKUDS/CLI-Anything"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-03T18:10:25+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-5c8b5dadb57fed8b07bf07fe",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "jingyaogong/minimind",
+      "url": "https://github.com/jingyaogong/minimind"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-03T18:10:25+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-da82b4caee88e06f7977de05",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-03T18:10:25+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-4852cde1be2da736e9c66b4e",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-03T18:10:25+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-625670fecf9945f39a1353fb",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "nginx/nginx",
+      "url": "https://github.com/nginx/nginx"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-03T18:10:25+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-553bad6b7b2e01b4a5a71f6f",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "openvinotoolkit/openvino",
+      "url": "https://github.com/openvinotoolkit/openvino"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-03T18:10:25+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-4aa9c61cd87ef8136e1ec5e3",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "cathrynlavery/diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-03T18:10:25+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-049a229e428dfe921a234d1a",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-03T18:10:25+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-b3d8306b65b662cf7489c388",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "google-labs-code/stitch-skills",
+      "url": "https://github.com/google-labs-code/stitch-skills"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-03T18:10:25+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-f2e8cd4ce36eb6c25327e69b",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "mjmirza/app-store-compliance",
+      "url": "https://github.com/mjmirza/app-store-compliance"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-03T18:10:25+08:00",
+      "dateEvidence": "exact",
+      "id": "article-6a3a98f801a87e9fd6496e12",
+      "publishedAt": "2026-12-02T21:26:00Z",
+      "sourceId": "hacker-news",
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-03T18:10:25+08:00",
+      "dateEvidence": "exact",
+      "id": "article-bb3f855cb364046f17588494",
+      "publishedAt": "2026-12-02T11:52:13Z",
+      "sourceId": "hacker-news",
+      "title": "The bitter lesson ate your AI factory",
+      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-03T18:10:25+08:00",
+      "dateEvidence": "exact",
+      "id": "article-ed8bbadc51a41ade8927d09e",
+      "publishedAt": "2026-12-02T18:22:32Z",
+      "sourceId": "hacker-news",
+      "title": "AI adoption is an org design problem",
+      "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-03T18:10:25+08:00",
+      "dateEvidence": "exact",
+      "id": "article-ddae99bb8b1d509e0aaec95d",
+      "publishedAt": "2026-12-03T08:18:38Z",
+      "sourceId": "hacker-news",
+      "title": "Anatomy of an AI Kill Chain",
+      "url": "https://ai-killchain.airwars.org"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-03T18:10:25+08:00",
+      "dateEvidence": "exact",
+      "id": "article-da0d3f764831ad3972e39d25",
+      "publishedAt": "2026-12-02T18:59:45Z",
+      "sourceId": "arxiv",
+      "title": "Grounded Policy Learning for Computer Use Agents",
+      "url": "https://arxiv.org/abs/2612.04357v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-03T18:10:25+08:00",
+      "dateEvidence": "exact",
+      "id": "article-689a8fe226fb10405beec177",
+      "publishedAt": "2026-12-02T18:59:21Z",
+      "sourceId": "arxiv",
+      "title": "FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks",
+      "url": "https://arxiv.org/abs/2612.04353v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-03T18:10:25+08:00",
+      "dateEvidence": "exact",
+      "id": "article-f855f4762241463dc595ce31",
+      "publishedAt": "2026-12-02T18:59:02Z",
+      "sourceId": "arxiv",
+      "title": "Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts",
+      "url": "https://arxiv.org/abs/2612.04348v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-03T18:10:25+08:00",
+      "dateEvidence": "exact",
+      "id": "article-d595d2297b33c864c187c265",
+      "publishedAt": "2026-12-02T18:55:16Z",
+      "sourceId": "arxiv",
+      "title": "SpatialDarwin: Harness Evolution for Spatial Reasoning",
+      "url": "https://arxiv.org/abs/2612.04338v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-03T18:10:25+08:00",
+      "dateEvidence": "exact",
+      "id": "article-1339e89b395a0bc1ac3fca37",
+      "publishedAt": "2026-12-02T18:54:53Z",
+      "sourceId": "arxiv",
+      "title": "Inferring cognitive profiles with cognition-conditioned deep inverse planning",
+      "url": "https://arxiv.org/abs/2612.04336v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-03T18:10:25+08:00",
+      "dateEvidence": "exact",
+      "id": "article-7473bf7b925ce0a2d85e0f64",
+      "publishedAt": "2026-12-02T18:50:23Z",
+      "sourceId": "arxiv",
+      "title": "AfterMath: Predicting 3D World Motion from Human and Robot Actions",
+      "url": "https://arxiv.org/abs/2612.04328v1"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-03T18:10:25+08:00",
+      "dateEvidence": "exact",
+      "id": "article-b7c5a735253b8fcf47121e40",
+      "publishedAt": "2026-12-02T22:08:39-08:00",
+      "sourceId": "product-hunt",
+      "title": "Lexi's World",
+      "url": "https://www.producthunt.com/products/lexi-s-world"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-03T18:10:25+08:00",
+      "dateEvidence": "exact",
+      "id": "article-66cae796dd38334208904f4d",
+      "publishedAt": "2026-12-02T19:48:26-08:00",
+      "sourceId": "product-hunt",
+      "title": "Aera",
+      "url": "https://www.producthunt.com/products/aera-browser"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-03T18:10:25+08:00",
+      "dateEvidence": "exact",
+      "id": "article-207547c76ac32697d06525ac",
+      "publishedAt": "2026-12-02T12:23:15-08:00",
+      "sourceId": "product-hunt",
+      "title": "Waku Agent",
+      "url": "https://www.producthunt.com/products/waku-one"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-03T18:10:25+08:00",
+      "dateEvidence": "exact",
+      "id": "article-d64049b8635f154e9e79bdda",
+      "publishedAt": "2026-12-02T11:32:49-08:00",
+      "sourceId": "product-hunt",
+      "title": "Chui: AI Meeting Notes",
+      "url": "https://www.producthunt.com/products/chui-ai-meeting-notes"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-03T18:10:25+08:00",
+      "dateEvidence": "exact",
+      "id": "article-230daa1da825f00b42487654",
+      "publishedAt": "2026-12-02T08:13:38-08:00",
+      "sourceId": "product-hunt",
+      "title": "Dark Studio",
+      "url": "https://www.producthunt.com/products/dark-studio"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-03T18:10:25+08:00",
+      "dateEvidence": "exact",
+      "id": "article-09e04068455f652330180a5b",
+      "publishedAt": "2026-12-02T07:54:39-08:00",
+      "sourceId": "product-hunt",
+      "title": "siliXon",
+      "url": "https://www.producthunt.com/products/silixon"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-03T18:10:25+08:00",
+      "dateEvidence": "exact",
+      "id": "article-b93d7766ae0e1afd39e6e238",
+      "publishedAt": "2026-12-02T03:03:12-08:00",
+      "sourceId": "product-hunt",
+      "title": "Capstacker",
+      "url": "https://www.producthunt.com/products/capstacker"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-03T18:10:25+08:00",
+      "dateEvidence": "exact",
+      "id": "article-64e09c0dd03ffd3da6a66f93",
+      "publishedAt": "2026-12-01T18:01:16-08:00",
+      "sourceId": "product-hunt",
+      "title": "Backdrop",
+      "url": "https://www.producthunt.com/products/backdrop"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-03T18:10:32+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-edabb0137147949e71f3de02",
+      "publishedAt": null,
+      "sourceId": "techmeme",
+      "title": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle jointly back US guidance urging faster adoption of NIST's post-quantum cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-03T18:10:32+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-a2931235bab68f483fbf61bb",
+      "publishedAt": null,
+      "sourceId": "techmeme",
+      "title": "CISA, NSA, and ONCD say US AI companies disclosed discoveries that impact some cryptography in use, but those do not pose “an immediate and widespread threat”",
+      "url": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance"
+    }
+  ],
+  "date": "2026-12-03",
+  "edition": {
+    "windowEnd": "2026-12-03T08:45:00+08:00",
+    "windowStart": "2026-12-02T08:45:00+08:00"
+  },
+  "generatedAt": "2026-12-03T18:10:55+08:00",
+  "schemaVersion": 2,
+  "sections": [
+    {
+      "accounts": [
+        {
+          "items": [
+            {
+              "badge": "今日",
+              "meta": "2026-12-03 · 采集时显示：2 小时前 · 打开账号列表",
+              "title": "刚刚，OpenAI、Anthropic罕见联手，八大巨头紧急呼吁升级密码体系",
+              "url": "https://www.jintiankansha.me/column/vkfaNCM6Dc"
+            },
+            {
+              "badge": "今日",
+              "meta": "2026-12-03 · 采集时显示：5 小时前 · 打开账号列表",
+              "title": "入职要老板审批，上班是个「e 人」，豆包工作 AI 同事让我们离不开了",
+              "url": "https://www.jintiankansha.me/column/vkfaNCM6Dc"
+            },
+            {
+              "badge": "今日",
+              "meta": "2026-12-03 · 采集时显示：8 小时前 · 打开账号列表",
+              "title": "ChatGPT 四岁了，OpenAI 却迎来最糟糕的一年",
+              "url": "https://www.jintiankansha.me/column/vkfaNCM6Dc"
+            },
+            {
+              "badge": "今日",
+              "meta": "2026-12-03 · 采集时显示：10 小时前 · 打开账号列表",
+              "title": "Claude宣布又解决一百年数学难题/黄仁勋突然现身GTC大会/华为给鸿蒙6.2万名员工加薪",
+              "url": "https://www.jintiankansha.me/column/vkfaNCM6Dc"
+            }
+          ],
+          "name": "APPSO",
+          "sourceUrl": "https://www.jintiankansha.me/column/vkfaNCM6Dc?type=recent",
+          "status": "今日 4 篇",
+          "statusTone": "fresh"
+        },
+        {
+          "items": [
+            {
+              "badge": "今日",
+              "meta": "2026-12-03 · 采集时显示：10 小时前 · 打开账号列表",
+              "title": "AI让VR再次伟大。",
+              "url": "https://www.jintiankansha.com/column/euZCfLlKpL"
+            }
+          ],
+          "name": "数字生命卡兹克",
+          "sourceUrl": "https://www.jintiankansha.com/column/euZCfLlKpL?type=recent",
+          "status": "今日 1 篇",
+          "statusTone": "fresh"
+        },
+        {
+          "items": [
+            {
+              "badge": "今日",
+              "meta": "2026-12-03 · 采集时显示：1小时前 · 打开账号列表",
+              "title": "AI逼近密码防线，惊动美国政府，OpenAI、Anthropic等8巨头紧急发声！",
+              "url": "https://www.jintiankansha.com/column/BmcmLZE1td"
+            },
+            {
+              "badge": "今日",
+              "meta": "2026-12-03 · 采集时显示：1小时前 · 打开账号列表",
+              "title": "有记忆还会打电话！京东掏出AI管家，靠它安排一日三餐靠谱吗？",
+              "url": "https://www.jintiankansha.com/column/BmcmLZE1td"
+            },
+            {
+              "badge": "今日",
+              "meta": "2026-12-03 · 采集时显示：8 小时前 · 打开账号列表",
+              "title": "谷歌AI眼镜低调预告！两款Gemini 4新模型登场，能看能聊能同传",
+              "url": "https://www.jintiankansha.com/column/BmcmLZE1td"
+            },
+            {
+              "badge": "今日",
+              "meta": "2026-12-03 · 采集时显示：8 小时前 · 打开账号列表",
+              "title": "80亿！前谷歌首席科学家拿新融资，Hinton、李飞飞都押注了",
+              "url": "https://www.jintiankansha.com/column/BmcmLZE1td"
+            },
+            {
+              "badge": "今日",
+              "meta": "2026-12-03 · 采集时显示：8 小时前 · 打开账号列表",
+              "title": "熬完近12小时拷问，黄仁勋转身空降GTC秀新品",
+              "url": "https://www.jintiankansha.com/column/BmcmLZE1td"
+            }
+          ],
+          "name": "智东西",
+          "sourceUrl": "https://www.jintiankansha.com/column/BmcmLZE1td?type=recent",
+          "status": "今日 5 篇",
+          "statusTone": "fresh"
+        },
+        {
+          "items": [],
+          "name": "花叔",
+          "sourceUrl": "https://www.jintiankansha.com/column/4hWcR0mvAj?type=recent",
+          "status": "今日未检出新文章",
+          "statusTone": "quiet"
+        }
+      ],
+      "capturedAt": "2026-12-03T18:09:03+08:00",
+      "id": "wechat-daily-posts",
+      "kind": "wechat",
+      "overview": "仅跟踪 APPSO、数字生命卡兹克、智东西、花叔；仅公开列表元数据，不使用后台阅读量。采集于 2026-12-03T18:09:03+08:00；相对时间以该采集时刻为准。",
+      "title": "🟢 重点公众号 · 每日推文"
+    },
+    {
+      "columns": [
+        "仓库",
+        "语言",
+        "今日增长",
+        "简介"
+      ],
+      "id": "github-trending",
+      "kind": "table",
+      "rows": [
+        [
+          {
+            "text": "elementalsouls/Claude-BugHunter",
+            "url": "https://github.com/elementalsouls/Claude-BugHunter"
+          },
+          "Python",
+          "1,595",
+          "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, pl"
+        ],
+        [
+          {
+            "text": "obra/superpowers",
+            "url": "https://github.com/obra/superpowers"
+          },
+          "Shell",
+          "973",
+          "An agentic skills framework & software development methodology that works."
+        ],
+        [
+          {
+            "text": "HKUDS/CLI-Anything",
+            "url": "https://github.com/HKUDS/CLI-Anything"
+          },
+          "Python",
+          "577",
+          "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/"
+        ],
+        [
+          {
+            "text": "jingyaogong/minimind",
+            "url": "https://github.com/jingyaogong/minimind"
+          },
+          "Python",
+          "557",
+          "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours."
+        ],
+        [
+          {
+            "text": "cursor/plugins",
+            "url": "https://github.com/cursor/plugins"
+          },
+          "TypeScript",
+          "232",
+          "Cursor plugin specification and official plugins"
+        ],
+        [
+          {
+            "text": "firecrawl/firecrawl",
+            "url": "https://github.com/firecrawl/firecrawl"
+          },
+          "TypeScript",
+          "839",
+          "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else."
+        ]
+      ],
+      "title": "📈 GitHub 今日 Trending"
+    },
+    {
+      "id": "hacker-news",
+      "items": [
+        {
+          "meta": "发布 2026-12-03 · 802 互动/积分 · 176 评论",
+          "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+          "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html"
+        },
+        {
+          "meta": "发布 2026-12-02 · 380 互动/积分 · 286 评论",
+          "title": "The bitter lesson ate your AI factory",
+          "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/"
+        },
+        {
+          "meta": "发布 2026-12-03 · 165 互动/积分 · 141 评论",
+          "title": "AI adoption is an org design problem",
+          "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem"
+        },
+        {
+          "meta": "发布 2026-12-03 · 76 互动/积分 · 25 评论",
+          "title": "Anatomy of an AI Kill Chain",
+          "url": "https://ai-killchain.airwars.org"
+        }
+      ],
+      "kind": "links",
+      "title": "💬 Hacker News · 开发者热榜"
+    },
+    {
+      "id": "arxiv",
+      "items": [
+        {
+          "meta": "发布 2026-12-03",
+          "title": "Grounded Policy Learning for Computer Use Agents",
+          "url": "https://arxiv.org/abs/2612.04357v1"
+        },
+        {
+          "meta": "发布 2026-12-03",
+          "title": "FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks",
+          "url": "https://arxiv.org/abs/2612.04353v1"
+        },
+        {
+          "meta": "发布 2026-12-03",
+          "title": "Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts",
+          "url": "https://arxiv.org/abs/2612.04348v1"
+        },
+        {
+          "meta": "发布 2026-12-03",
+          "title": "SpatialDarwin: Harness Evolution for Spatial Reasoning",
+          "url": "https://arxiv.org/abs/2612.04338v1"
+        }
+      ],
+      "kind": "links",
+      "title": "🧪 arXiv · AI 最新论文"
+    },
+    {
+      "id": "product-hunt",
+      "items": [
+        {
+          "meta": "发布 2026-12-03",
+          "title": "Lexi's World",
+          "url": "https://www.producthunt.com/products/lexi-s-world"
+        },
+        {
+          "meta": "发布 2026-12-03",
+          "title": "Aera",
+          "url": "https://www.producthunt.com/products/aera-browser"
+        },
+        {
+          "meta": "发布 2026-12-03",
+          "title": "Waku Agent",
+          "url": "https://www.producthunt.com/products/waku-one"
+        },
+        {
+          "meta": "发布 2026-12-03",
+          "title": "Chui: AI Meeting Notes",
+          "url": "https://www.producthunt.com/products/chui-ai-meeting-notes"
+        },
+        {
+          "meta": "发布 2026-12-03",
+          "title": "Dark Studio",
+          "url": "https://www.producthunt.com/products/dark-studio"
+        },
+        {
+          "meta": "发布 2026-12-02",
+          "title": "siliXon",
+          "url": "https://www.producthunt.com/products/silixon"
+        }
+      ],
+      "kind": "links",
+      "title": "🚀 Product Hunt · 近期新品"
+    },
+    {
+      "id": "techmeme",
+      "items": [
+        {
+          "meta": "来源列表未提供可核验发布日期",
+          "title": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle jointly back US guidance urging faster adoption of NIST's post-quantum cryptography",
+          "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+        },
+        {
+          "meta": "来源列表未提供可核验发布日期",
+          "title": "CISA, NSA, and ONCD say US AI companies disclosed discoveries that impact some cryptography in use, but those do not pose “an immediate and widespread threat”",
+          "url": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance"
+        }
+      ],
+      "kind": "links",
+      "title": "📰 Techmeme · 科技新闻聚合"
+    }
+  ],
+  "sources": [
+    {
+      "checkedAt": "2026-12-03T18:10:25+08:00",
+      "id": "github-trending",
+      "itemCount": 12,
+      "label": "📈 GitHub 今日 Trending",
+      "lastSuccessAt": "2026-12-03T18:10:25+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-03T18:10:25+08:00",
+      "id": "weekly-high-stars",
+      "itemCount": 0,
+      "label": "🌱 本周新建高星项目",
+      "lastSuccessAt": null,
+      "message": "来源要求验证或限制访问，已停止该来源",
+      "status": "unavailable"
+    },
+    {
+      "checkedAt": "2026-12-03T18:10:25+08:00",
+      "id": "hacker-news",
+      "itemCount": 4,
+      "label": "💬 Hacker News · 开发者热榜",
+      "lastSuccessAt": "2026-12-03T18:10:25+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-03T18:10:25+08:00",
+      "id": "arxiv",
+      "itemCount": 6,
+      "label": "🧪 arXiv · AI 最新论文",
+      "lastSuccessAt": "2026-12-03T18:10:25+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-03T18:10:25+08:00",
+      "id": "product-hunt",
+      "itemCount": 8,
+      "label": "🚀 Product Hunt · 近期新品",
+      "lastSuccessAt": "2026-12-03T18:10:25+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-03T18:10:25+08:00",
+      "id": "aihot",
+      "itemCount": 10,
+      "label": "🤖 aihot · AI 热点速递",
+      "lastSuccessAt": "2026-12-03T18:10:25+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-03T18:10:32+08:00",
+      "id": "techmeme",
+      "itemCount": 2,
+      "label": "📰 Techmeme · 科技新闻聚合",
+      "lastSuccessAt": "2026-12-03T18:10:32+08:00",
+      "message": "公开列表元数据；未提供日期的文章不推断发布时间。",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-03T18:10:16+08:00",
+      "id": "product-hunt-ranking",
+      "itemCount": 0,
+      "label": "🏆 Product Hunt · 热门产品 Top 10",
+      "lastSuccessAt": null,
+      "message": "正常浏览器暂时无法访问官方榜单，已停止该来源",
+      "status": "unavailable"
+    },
+    {
+      "checkedAt": "2026-12-03T18:09:03+08:00",
+      "id": "wechat-appso",
+      "itemCount": 4,
+      "label": "APPSO",
+      "lastSuccessAt": "2026-12-03T18:09:03+08:00",
+      "message": "今日 4 篇",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-03T18:09:03+08:00",
+      "id": "wechat-kazike",
+      "itemCount": 1,
+      "label": "数字生命卡兹克",
+      "lastSuccessAt": "2026-12-03T18:09:03+08:00",
+      "message": "今日 1 篇",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-03T18:09:03+08:00",
+      "id": "wechat-zhidx",
+      "itemCount": 5,
+      "label": "智东西",
+      "lastSuccessAt": "2026-12-03T18:09:03+08:00",
+      "message": "今日 5 篇",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-03T18:09:03+08:00",
+      "id": "wechat-huashu",
+      "itemCount": 0,
+      "label": "花叔",
+      "lastSuccessAt": "2026-12-03T18:09:03+08:00",
+      "message": "今日未检出新文章",
+      "status": "empty"
+    }
+  ],
+  "tagline": "AI 和 IT 的无限可能",
+  "title": "xAIT 今日"
+}
