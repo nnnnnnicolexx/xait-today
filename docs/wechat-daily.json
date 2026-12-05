@@ -2,45 +2,24 @@
   "accounts": [
     {
       "account": "APPSO",
-      "items": [
-        {
-          "badge": "今日",
-          "meta": "2026-12-04 · 采集时显示：34 分钟前 · 打开账号列表",
-          "title": "微信完全适配iPhone Duo/曝美国要求OpenAI和Anthropic暂停密码学研究/苹果20...",
-          "url": "https://www.jintiankansha.me/column/vkfaNCM6Dc"
-        }
-      ],
+      "items": [],
       "sourceUrl": "https://www.jintiankansha.me/column/vkfaNCM6Dc?type=recent",
-      "status": "今日 1 篇",
-      "statusTone": "fresh"
+      "status": "今日未检出新文章",
+      "statusTone": "quiet"
     },
     {
       "account": "数字生命卡兹克",
-      "items": [
-        {
-          "badge": "今日",
-          "meta": "2026-12-04 · 采集时显示：59 分钟前 · 打开账号列表",
-          "title": "实测MiniMax的2.7万亿大模型M4 - 至暗之后，终见曙光。",
-          "url": "https://www.jintiankansha.com/column/euZCfLlKpL"
-        }
-      ],
+      "items": [],
       "sourceUrl": "https://www.jintiankansha.com/column/euZCfLlKpL?type=recent",
-      "status": "今日 1 篇",
-      "statusTone": "fresh"
+      "status": "今日未检出新文章",
+      "statusTone": "quiet"
     },
     {
       "account": "智东西",
-      "items": [
-        {
-          "badge": "今日",
-          "meta": "2026-12-04 · 采集时显示：1小时前 · 打开账号列表",
-          "title": "极限拷问！黄仁勋3小时连答200余问，都谈了什么？",
-          "url": "https://www.jintiankansha.com/column/BmcmLZE1td"
-        }
-      ],
+      "items": [],
       "sourceUrl": "https://www.jintiankansha.com/column/BmcmLZE1td?type=recent",
-      "status": "今日 1 篇",
-      "statusTone": "fresh"
+      "status": "今日未检出新文章",
+      "statusTone": "quiet"
     },
     {
       "account": "花叔",
@@ -50,9 +29,9 @@
       "statusTone": "quiet"
     }
   ],
-  "capturedAt": "2026-12-04T08:51:13+08:00",
-  "date": "2026-12-04",
-  "generatedAt": "2026-12-04T08:54:25+08:00",
+  "capturedAt": "2026-12-05T08:44:15+08:00",
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T08:45:18+08:00",
   "schemaVersion": 1,
-  "sourcePolicy": "仅跟踪 APPSO、数字生命卡兹克、智东西、花叔；仅公开列表元数据，不使用后台阅读量。采集于 2026-12-04T08:51:13+08:00；相对时间以该采集时刻为准。"
+  "sourcePolicy": "仅跟踪 APPSO、数字生命卡兹克、智东西、花叔；仅公开列表元数据，不使用后台阅读量。采集于 2026-12-05T08:44:15+08:00；相对时间以该采集时刻为准。"
 }
