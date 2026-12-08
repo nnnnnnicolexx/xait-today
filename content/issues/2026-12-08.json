@@ -1,0 +1,822 @@
+{
+  "articles": [
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-08T08:46:41+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-462f28abfe522cfacfeab20b",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "RinDig/icm-architect",
+      "url": "https://github.com/RinDig/icm-architect"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-08T08:46:41+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-48b9d401248dc6ac41b9354f",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-08T08:46:41+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-26594252ce1232bd838351de",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "bitcoin/bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-08T08:46:41+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-0c5488b91fcfd112e96b6471",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-08T08:46:41+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-d9450f488a7d7d6051e53de1",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-08T08:46:41+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-c5839346c65f200c97659a99",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "jesdga95/basalt",
+      "url": "https://github.com/jesdga95/basalt"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-08T08:46:41+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-543d8df047c18a776bceada9",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-08T08:46:41+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-e119181d5f556b67ea281f19",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-08T08:46:41+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-f705a92c643e1c1c3b60a60b",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "jundot/omlx",
+      "url": "https://github.com/jundot/omlx"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-08T08:46:41+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-899977bbef2f42aae5b356e5",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "lukasz-madon/awesome-remote-job",
+      "url": "https://github.com/lukasz-madon/awesome-remote-job"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-08T08:46:41+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-b34809225603ee8428736b3b",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "flectar/mail",
+      "url": "https://github.com/flectar/mail"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-08T08:46:41+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-3bc1e1cedd22ac1c7ff20b83",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "jackwener/OpenCLI",
+      "url": "https://github.com/jackwener/OpenCLI"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-08T08:46:41+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-cbf9ad01488055e874c538bb",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-08T08:46:41+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-2872f79632586634400f041a",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "larpcity/larp",
+      "url": "https://github.com/larpcity/larp"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-08T08:46:41+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-55c30f670afd6a9648902686",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "mxhm11cr/WSM",
+      "url": "https://github.com/mxhm11cr/WSM"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-08T08:46:41+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-d822efc911cf3b2010ed53dc",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-08T08:46:41+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-713a85615a7fc9ca0170d09e",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "luka0x12/Lyra",
+      "url": "https://github.com/luka0x12/Lyra"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-08T08:46:41+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-d448f55bcd7fbc3f2b75a06f",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "MiniMax-AI/MFlashKV",
+      "url": "https://github.com/MiniMax-AI/MFlashKV"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-08T08:46:41+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-4074d484d2d3c2baa15307a2",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "xikhar/pixelcore",
+      "url": "https://github.com/xikhar/pixelcore"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-08T08:46:41+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-73f5ac785d090a0ab66bc1d4",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "google-deepmind/formal-papers",
+      "url": "https://github.com/google-deepmind/formal-papers"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-08T08:46:41+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-24a78f48c3f8cabe691197eb",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "MiniMax-AI/MiniMax-M4",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-08T08:46:41+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-68438d283921c93eb314ad35",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "RX-003/g1-multiline-research",
+      "url": "https://github.com/RX-003/g1-multiline-research"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-08T08:46:41+08:00",
+      "dateEvidence": "exact",
+      "id": "article-323d52e36d1cda056de73fdf",
+      "publishedAt": "2026-12-07T15:39:06Z",
+      "sourceId": "hacker-news",
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "url": "https://news.ycombinator.com/item?id=50796504"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-08T08:46:41+08:00",
+      "dateEvidence": "exact",
+      "id": "article-abb6cf4a9d50d0c4889e6897",
+      "publishedAt": "2026-12-08T00:08:07Z",
+      "sourceId": "hacker-news",
+      "title": "AI circular financing, mapped: is there an AI bubble?",
+      "url": "https://ai-circular-economy.com/"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-08T08:46:41+08:00",
+      "dateEvidence": "exact",
+      "id": "article-a9057e75da75cf94268b1355",
+      "publishedAt": "2026-12-04T18:59:39Z",
+      "sourceId": "arxiv",
+      "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
+      "url": "https://arxiv.org/abs/2612.07980v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-08T08:46:41+08:00",
+      "dateEvidence": "exact",
+      "id": "article-fcc33b956cdca7af0017ec67",
+      "publishedAt": "2026-12-04T18:41:24Z",
+      "sourceId": "arxiv",
+      "title": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
+      "url": "https://arxiv.org/abs/2612.07943v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-08T08:46:41+08:00",
+      "dateEvidence": "exact",
+      "id": "article-12482456cb8e5cc994510879",
+      "publishedAt": "2026-12-04T18:41:07Z",
+      "sourceId": "arxiv",
+      "title": "Denoising Predictive Coding: End-to-End Generative World Models",
+      "url": "https://arxiv.org/abs/2612.07941v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-08T08:46:41+08:00",
+      "dateEvidence": "exact",
+      "id": "article-27f4178b5bba99be91f80a75",
+      "publishedAt": "2026-12-04T18:31:24Z",
+      "sourceId": "arxiv",
+      "title": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
+      "url": "https://arxiv.org/abs/2612.07926v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-08T08:46:41+08:00",
+      "dateEvidence": "exact",
+      "id": "article-32c244f875a25d2ffa71e5ca",
+      "publishedAt": "2026-12-04T18:24:57Z",
+      "sourceId": "arxiv",
+      "title": "Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality",
+      "url": "https://arxiv.org/abs/2612.07921v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-08T08:46:41+08:00",
+      "dateEvidence": "exact",
+      "id": "article-3bcd0efbc900e205accd8c21",
+      "publishedAt": "2026-12-04T18:11:45Z",
+      "sourceId": "arxiv",
+      "title": "AI Agents Can Self-Govern",
+      "url": "https://arxiv.org/abs/2612.07908v1"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-08T08:46:41+08:00",
+      "dateEvidence": "exact",
+      "id": "article-33ae086e57f22992c3c29d14",
+      "publishedAt": "2026-12-06T04:03:26-08:00",
+      "sourceId": "product-hunt",
+      "title": "Morrow - Company Brain / Company OS",
+      "url": "https://www.producthunt.com/products/morrow-5"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-08T08:46:41+08:00",
+      "dateEvidence": "exact",
+      "id": "article-a2ec4a5aa00d3d2f788e5846",
+      "publishedAt": "2026-12-05T18:20:33-08:00",
+      "sourceId": "product-hunt",
+      "title": "Motn 2.0",
+      "url": "https://www.producthunt.com/products/motn-ai"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-08T08:46:41+08:00",
+      "dateEvidence": "exact",
+      "id": "article-b95b3b212fe59c7e831a9ebb",
+      "publishedAt": "2026-11-28T17:07:16-08:00",
+      "sourceId": "product-hunt",
+      "title": "OpenPencil",
+      "url": "https://www.producthunt.com/products/openpencil-2"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-08T08:46:41+08:00",
+      "dateEvidence": "exact",
+      "id": "article-8793b79a609f3eaa2ffaaad4",
+      "publishedAt": "2026-12-01T17:21:03-08:00",
+      "sourceId": "product-hunt",
+      "title": "Cruise",
+      "url": "https://www.producthunt.com/products/cruise-2"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-08T08:46:41+08:00",
+      "dateEvidence": "exact",
+      "id": "article-2743dd25df03ee52595c5b85",
+      "publishedAt": "2026-12-06T07:47:49-08:00",
+      "sourceId": "product-hunt",
+      "title": "Prestream",
+      "url": "https://www.producthunt.com/products/prestream"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-08T08:46:41+08:00",
+      "dateEvidence": "exact",
+      "id": "article-e9d02c24588c672cea6cf65f",
+      "publishedAt": "2026-11-12T21:25:32-08:00",
+      "sourceId": "product-hunt",
+      "title": "Lossless Locker",
+      "url": "https://www.producthunt.com/products/lossless-locker"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-08T08:46:41+08:00",
+      "dateEvidence": "exact",
+      "id": "article-0f11b72f03f757e7117894c6",
+      "publishedAt": "2026-12-06T23:55:28-08:00",
+      "sourceId": "product-hunt",
+      "title": "Centaur Video",
+      "url": "https://www.producthunt.com/products/centaur-video"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-08T08:46:41+08:00",
+      "dateEvidence": "exact",
+      "id": "article-bd982dcb19e0e1c28b8c518c",
+      "publishedAt": "2026-12-06T16:37:07-08:00",
+      "sourceId": "product-hunt",
+      "title": "Verduni",
+      "url": "https://www.producthunt.com/products/verduni"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-08T08:46:44+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-c8ae458aba0efee1b34db64b",
+      "publishedAt": null,
+      "sourceId": "techmeme",
+      "title": "Nvidia, OpenAI, Microsoft, and Notion form a new consortium to expand support for standards that allow for data and context to be shared across different agents",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-08T08:46:44+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-82b4651579fa5bbb351f02f5",
+      "publishedAt": null,
+      "sourceId": "techmeme",
+      "title": "MiniMax's AI safety head says MiniMax is limiting access to some capabilities of M4 and delaying its weights release amid concerns about AI breaking encryption",
+      "url": "https://www.scmp.com/tech/tech-trends/article/3377176/restricted-closed-source-ai-may-be-needed-amid-encryption-concerns-minimax-safety-head"
+    }
+  ],
+  "date": "2026-12-08",
+  "edition": {
+    "windowEnd": "2026-12-08T08:45:00+08:00",
+    "windowStart": "2026-12-07T08:45:00+08:00"
+  },
+  "generatedAt": "2026-12-08T08:46:45+08:00",
+  "schemaVersion": 2,
+  "sections": [
+    {
+      "accounts": [
+        {
+          "items": [
+            {
+              "badge": "今日",
+              "meta": "2026-12-08 · 采集时显示：32 分钟前 · 打开账号列表",
+              "title": "小米卢伟冰称内存涨价远未结束/MiniMax重磅开源，用国产硬盘让AI记忆成本暴降99%/特斯拉与S...",
+              "url": "https://www.jintiankansha.me/column/vkfaNCM6Dc"
+            }
+          ],
+          "name": "APPSO",
+          "sourceUrl": "https://www.jintiankansha.me/column/vkfaNCM6Dc?type=recent",
+          "status": "今日 1 篇",
+          "statusTone": "fresh"
+        },
+        {
+          "items": [
+            {
+              "badge": "今日",
+              "meta": "2026-12-08 · 采集时显示：50 分钟前 · 打开账号列表",
+              "title": "分享一个我最近玩上瘾的Prompt，一句话把一切优化100倍。",
+              "url": "https://www.jintiankansha.com/column/euZCfLlKpL"
+            }
+          ],
+          "name": "数字生命卡兹克",
+          "sourceUrl": "https://www.jintiankansha.com/column/euZCfLlKpL?type=recent",
+          "status": "今日 1 篇",
+          "statusTone": "fresh"
+        },
+        {
+          "items": [
+            {
+              "badge": "今日",
+              "meta": "2026-12-08 · 采集时显示：26 分钟前 · 打开账号列表",
+              "title": "闫圣出手！国产SSD取代HBM，成本暴降99%，新国模推理杀器开源",
+              "url": "https://www.jintiankansha.com/column/BmcmLZE1td"
+            }
+          ],
+          "name": "智东西",
+          "sourceUrl": "https://www.jintiankansha.com/column/BmcmLZE1td?type=recent",
+          "status": "今日 1 篇",
+          "statusTone": "fresh"
+        },
+        {
+          "items": [
+            {
+              "badge": "今日",
+              "meta": "2026-12-08 · 采集时显示：47 分钟前 · 打开账号列表",
+              "title": "企业AI转型之殇：为什么给员工白送Claude Code会员一点用没有？",
+              "url": "https://www.jintiankansha.com/column/4hWcR0mvAj"
+            }
+          ],
+          "name": "花叔",
+          "sourceUrl": "https://www.jintiankansha.com/column/4hWcR0mvAj?type=recent",
+          "status": "今日 1 篇",
+          "statusTone": "fresh"
+        }
+      ],
+      "capturedAt": "2026-12-08T08:46:28+08:00",
+      "id": "wechat-daily-posts",
+      "kind": "wechat",
+      "overview": "仅跟踪 APPSO、数字生命卡兹克、智东西、花叔；仅公开列表元数据，不使用后台阅读量。采集于 2026-12-08T08:46:28+08:00；相对时间以该采集时刻为准。",
+      "title": "🟢 重点公众号 · 每日推文"
+    },
+    {
+      "columns": [
+        "仓库",
+        "语言",
+        "今日增长",
+        "简介"
+      ],
+      "id": "github-trending",
+      "kind": "table",
+      "rows": [
+        [
+          {
+            "text": "RinDig/icm-architect",
+            "url": "https://github.com/RinDig/icm-architect"
+          },
+          "Python",
+          "1,293",
+          "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one"
+        ],
+        [
+          {
+            "text": "Niko1221/Strata",
+            "url": "https://github.com/Niko1221/Strata"
+          },
+          "C++",
+          "2,852",
+          "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware."
+        ],
+        [
+          {
+            "text": "bitcoin/bitcoin",
+            "url": "https://github.com/bitcoin/bitcoin"
+          },
+          "C++",
+          "573",
+          "Bitcoin Core integration/staging tree"
+        ],
+        [
+          {
+            "text": "thesysdev/openui",
+            "url": "https://github.com/thesysdev/openui"
+          },
+          "TypeScript",
+          "1,306",
+          "The Open Standard for Generative UI"
+        ],
+        [
+          {
+            "text": "Infisical/infisical",
+            "url": "https://github.com/Infisical/infisical"
+          },
+          "TypeScript",
+          "582",
+          "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents."
+        ],
+        [
+          {
+            "text": "jesdga95/basalt",
+            "url": "https://github.com/jesdga95/basalt"
+          },
+          "C++",
+          "523",
+          "Local inference engine optimized for NVIDIA Blackwell"
+        ]
+      ],
+      "title": "📈 GitHub 今日 Trending"
+    },
+    {
+      "columns": [
+        "仓库",
+        "语言",
+        "Star",
+        "简介"
+      ],
+      "id": "weekly-high-stars",
+      "kind": "table",
+      "rows": [
+        [
+          {
+            "text": "wrong-nebula/sculta",
+            "url": "https://github.com/wrong-nebula/sculta"
+          },
+          "Rust",
+          "12726",
+          "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
+        ],
+        [
+          {
+            "text": "larpcity/larp",
+            "url": "https://github.com/larpcity/larp"
+          },
+          "HLSL",
+          "9317",
+          "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets."
+        ],
+        [
+          {
+            "text": "mxhm11cr/WSM",
+            "url": "https://github.com/mxhm11cr/WSM"
+          },
+          "C++",
+          "5076",
+          "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows."
+        ],
+        [
+          {
+            "text": "HKUDS/Game-Anything",
+            "url": "https://github.com/HKUDS/Game-Anything"
+          },
+          "JavaScript",
+          "2377",
+          "Game-Anything: Play Games. Learn Anything"
+        ],
+        [
+          {
+            "text": "luka0x12/Lyra",
+            "url": "https://github.com/luka0x12/Lyra"
+          },
+          "Python",
+          "1814",
+          "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline."
+        ],
+        [
+          {
+            "text": "MiniMax-AI/MFlashKV",
+            "url": "https://github.com/MiniMax-AI/MFlashKV"
+          },
+          "C++",
+          "1505",
+          "未提供"
+        ]
+      ],
+      "title": "🌱 本周新建高星项目"
+    },
+    {
+      "id": "hacker-news",
+      "items": [
+        {
+          "meta": "发布 2026-12-07 · 140 互动/积分 · 130 评论",
+          "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+          "url": "https://news.ycombinator.com/item?id=50796504"
+        },
+        {
+          "meta": "发布 2026-12-08 · 29 互动/积分 · 26 评论",
+          "title": "AI circular financing, mapped: is there an AI bubble?",
+          "url": "https://ai-circular-economy.com/"
+        }
+      ],
+      "kind": "links",
+      "title": "💬 Hacker News · 开发者热榜"
+    },
+    {
+      "id": "arxiv",
+      "items": [
+        {
+          "meta": "发布 2026-12-05",
+          "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
+          "url": "https://arxiv.org/abs/2612.07980v1"
+        },
+        {
+          "meta": "发布 2026-12-05",
+          "title": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
+          "url": "https://arxiv.org/abs/2612.07943v1"
+        },
+        {
+          "meta": "发布 2026-12-05",
+          "title": "Denoising Predictive Coding: End-to-End Generative World Models",
+          "url": "https://arxiv.org/abs/2612.07941v1"
+        },
+        {
+          "meta": "发布 2026-12-05",
+          "title": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
+          "url": "https://arxiv.org/abs/2612.07926v1"
+        }
+      ],
+      "kind": "links",
+      "title": "🧪 arXiv · AI 最新论文"
+    },
+    {
+      "id": "product-hunt",
+      "items": [
+        {
+          "meta": "发布 2026-12-06",
+          "title": "Morrow - Company Brain / Company OS",
+          "url": "https://www.producthunt.com/products/morrow-5"
+        },
+        {
+          "meta": "发布 2026-12-06",
+          "title": "Motn 2.0",
+          "url": "https://www.producthunt.com/products/motn-ai"
+        },
+        {
+          "meta": "发布 2026-11-29",
+          "title": "OpenPencil",
+          "url": "https://www.producthunt.com/products/openpencil-2"
+        },
+        {
+          "meta": "发布 2026-12-02",
+          "title": "Cruise",
+          "url": "https://www.producthunt.com/products/cruise-2"
+        },
+        {
+          "meta": "发布 2026-12-06",
+          "title": "Prestream",
+          "url": "https://www.producthunt.com/products/prestream"
+        },
+        {
+          "meta": "发布 2026-11-13",
+          "title": "Lossless Locker",
+          "url": "https://www.producthunt.com/products/lossless-locker"
+        }
+      ],
+      "kind": "links",
+      "title": "🚀 Product Hunt · 近期新品"
+    },
+    {
+      "id": "techmeme",
+      "items": [
+        {
+          "meta": "来源列表未提供可核验发布日期",
+          "title": "Nvidia, OpenAI, Microsoft, and Notion form a new consortium to expand support for standards that allow for data and context to be shared across different agents",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful"
+        },
+        {
+          "meta": "来源列表未提供可核验发布日期",
+          "title": "MiniMax's AI safety head says MiniMax is limiting access to some capabilities of M4 and delaying its weights release amid concerns about AI breaking encryption",
+          "url": "https://www.scmp.com/tech/tech-trends/article/3377176/restricted-closed-source-ai-may-be-needed-amid-encryption-concerns-minimax-safety-head"
+        }
+      ],
+      "kind": "links",
+      "title": "📰 Techmeme · 科技新闻聚合"
+    }
+  ],
+  "sources": [
+    {
+      "checkedAt": "2026-12-08T08:46:41+08:00",
+      "id": "github-trending",
+      "itemCount": 12,
+      "label": "📈 GitHub 今日 Trending",
+      "lastSuccessAt": "2026-12-08T08:46:41+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-08T08:46:41+08:00",
+      "id": "weekly-high-stars",
+      "itemCount": 10,
+      "label": "🌱 本周新建高星项目",
+      "lastSuccessAt": "2026-12-08T08:46:41+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-08T08:46:41+08:00",
+      "id": "hacker-news",
+      "itemCount": 2,
+      "label": "💬 Hacker News · 开发者热榜",
+      "lastSuccessAt": "2026-12-08T08:46:41+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-08T08:46:41+08:00",
+      "id": "arxiv",
+      "itemCount": 6,
+      "label": "🧪 arXiv · AI 最新论文",
+      "lastSuccessAt": "2026-12-08T08:46:41+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-08T08:46:41+08:00",
+      "id": "product-hunt",
+      "itemCount": 8,
+      "label": "🚀 Product Hunt · 近期新品",
+      "lastSuccessAt": "2026-12-08T08:46:41+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-08T08:46:41+08:00",
+      "id": "aihot",
+      "itemCount": 10,
+      "label": "🤖 aihot · AI 热点速递",
+      "lastSuccessAt": "2026-12-08T08:46:41+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-08T08:46:44+08:00",
+      "id": "techmeme",
+      "itemCount": 2,
+      "label": "📰 Techmeme · 科技新闻聚合",
+      "lastSuccessAt": "2026-12-08T08:46:44+08:00",
+      "message": "公开列表元数据；未提供日期的文章不推断发布时间。",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-08T08:46:38+08:00",
+      "id": "product-hunt-ranking",
+      "itemCount": 0,
+      "label": "🏆 Product Hunt · 热门产品 Top 10",
+      "lastSuccessAt": null,
+      "message": "正常浏览器暂时无法访问官方榜单，已停止该来源",
+      "status": "unavailable"
+    },
+    {
+      "checkedAt": "2026-12-08T08:46:28+08:00",
+      "id": "wechat-appso",
+      "itemCount": 1,
+      "label": "APPSO",
+      "lastSuccessAt": "2026-12-08T08:46:28+08:00",
+      "message": "今日 1 篇",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-08T08:46:28+08:00",
+      "id": "wechat-kazike",
+      "itemCount": 1,
+      "label": "数字生命卡兹克",
+      "lastSuccessAt": "2026-12-08T08:46:28+08:00",
+      "message": "今日 1 篇",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-08T08:46:28+08:00",
+      "id": "wechat-zhidx",
+      "itemCount": 1,
+      "label": "智东西",
+      "lastSuccessAt": "2026-12-08T08:46:28+08:00",
+      "message": "今日 1 篇",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-08T08:46:28+08:00",
+      "id": "wechat-huashu",
+      "itemCount": 1,
+      "label": "花叔",
+      "lastSuccessAt": "2026-12-08T08:46:28+08:00",
+      "message": "今日 1 篇",
+      "status": "ok"
+    }
+  ],
+  "tagline": "AI 和 IT 的无限可能",
+  "title": "xAIT 今日"
+}
