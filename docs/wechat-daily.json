@@ -5,8 +5,8 @@
       "items": [
         {
           "badge": "今日",
-          "meta": "2026-12-08 · 采集时显示：32 分钟前 · 打开账号列表",
-          "title": "小米卢伟冰称内存涨价远未结束/MiniMax重磅开源，用国产硬盘让AI记忆成本暴降99%/特斯拉与S...",
+          "meta": "2026-12-09 · 采集时显示：1小时前 · 打开账号列表",
+          "title": "连夜实测 Nano Banana 3：质感不如 ChatGPT，却把 AI 生图带入「图层时代」",
           "url": "https://www.jintiankansha.me/column/vkfaNCM6Dc"
         }
       ],
@@ -19,8 +19,8 @@
       "items": [
         {
           "badge": "今日",
-          "meta": "2026-12-08 · 采集时显示：50 分钟前 · 打开账号列表",
-          "title": "分享一个我最近玩上瘾的Prompt，一句话把一切优化100倍。",
+          "meta": "2026-12-09 · 采集时显示：43 分钟前 · 打开账号列表",
+          "title": "实测Nano Banana 3，又一个极致的偏科战神。",
           "url": "https://www.jintiankansha.com/column/euZCfLlKpL"
         }
       ],
@@ -30,36 +30,22 @@
     },
     {
       "account": "智东西",
-      "items": [
-        {
-          "badge": "今日",
-          "meta": "2026-12-08 · 采集时显示：26 分钟前 · 打开账号列表",
-          "title": "闫圣出手！国产SSD取代HBM，成本暴降99%，新国模推理杀器开源",
-          "url": "https://www.jintiankansha.com/column/BmcmLZE1td"
-        }
-      ],
+      "items": [],
       "sourceUrl": "https://www.jintiankansha.com/column/BmcmLZE1td?type=recent",
-      "status": "今日 1 篇",
-      "statusTone": "fresh"
+      "status": "今日未检出新文章",
+      "statusTone": "quiet"
     },
     {
       "account": "花叔",
-      "items": [
-        {
-          "badge": "今日",
-          "meta": "2026-12-08 · 采集时显示：47 分钟前 · 打开账号列表",
-          "title": "企业AI转型之殇：为什么给员工白送Claude Code会员一点用没有？",
-          "url": "https://www.jintiankansha.com/column/4hWcR0mvAj"
-        }
-      ],
+      "items": [],
       "sourceUrl": "https://www.jintiankansha.com/column/4hWcR0mvAj?type=recent",
-      "status": "今日 1 篇",
-      "statusTone": "fresh"
+      "status": "今日未检出新文章",
+      "statusTone": "quiet"
     }
   ],
-  "capturedAt": "2026-12-08T08:46:28+08:00",
-  "date": "2026-12-08",
-  "generatedAt": "2026-12-08T08:46:45+08:00",
+  "capturedAt": "2026-12-09T08:45:01+08:00",
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T08:45:23+08:00",
   "schemaVersion": 1,
-  "sourcePolicy": "仅跟踪 APPSO、数字生命卡兹克、智东西、花叔；仅公开列表元数据，不使用后台阅读量。采集于 2026-12-08T08:46:28+08:00；相对时间以该采集时刻为准。"
+  "sourcePolicy": "仅跟踪 APPSO、数字生命卡兹克、智东西、花叔；仅公开列表元数据，不使用后台阅读量。采集于 2026-12-09T08:45:01+08:00；相对时间以该采集时刻为准。"
 }

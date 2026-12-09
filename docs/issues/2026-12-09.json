@@ -1,0 +1,731 @@
+{
+  "articles": [
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-09T08:45:17+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-e56790b739fdad6ac75463a5",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-09T08:45:17+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-92d31ffd1af1e17806bcfff7",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "helm/helm",
+      "url": "https://github.com/helm/helm"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-09T08:45:17+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-462f28abfe522cfacfeab20b",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "RinDig/icm-architect",
+      "url": "https://github.com/RinDig/icm-architect"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-09T08:45:17+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-a78b05653527b8a85ea0f1df",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "ruvnet/ruflo",
+      "url": "https://github.com/ruvnet/ruflo"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-09T08:45:17+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-9049a0692b1f1cf31e198a6d",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "prettier/prettier",
+      "url": "https://github.com/prettier/prettier"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-09T08:45:17+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-d1ca3851c12663d2266109d0",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "fluxcd/flux2",
+      "url": "https://github.com/fluxcd/flux2"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-09T08:45:17+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-73205a0133a1237ad9e15b13",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "rohitg00/ai-engineering-from-scratch",
+      "url": "https://github.com/rohitg00/ai-engineering-from-scratch"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-09T08:45:17+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-0c5488b91fcfd112e96b6471",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-09T08:45:17+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-a0a2ad330214f1c0a4762c58",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "elastic/elasticsearch",
+      "url": "https://github.com/elastic/elasticsearch"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-09T08:45:17+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-ab2198e752d415ca524b7ad5",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "nodejs/node",
+      "url": "https://github.com/nodejs/node"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-09T08:45:17+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-543d8df047c18a776bceada9",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-09T08:45:17+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-0906c8542eec263750dfcc6e",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-09T08:45:17+08:00",
+      "dateEvidence": "exact",
+      "id": "article-ef2f857ccee766fd16bea174",
+      "publishedAt": "2026-12-08T14:48:53Z",
+      "sourceId": "hacker-news",
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-09T08:45:17+08:00",
+      "dateEvidence": "exact",
+      "id": "article-d89dc3dc96d009fb7ae26086",
+      "publishedAt": "2026-12-08T17:00:16Z",
+      "sourceId": "hacker-news",
+      "title": "State of AI, 2026",
+      "url": "https://openrouter.ai/state-of-ai/2026"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-09T08:45:17+08:00",
+      "dateEvidence": "exact",
+      "id": "article-56bd9b34e5cba9577a790ff7",
+      "publishedAt": "2026-12-08T11:43:29Z",
+      "sourceId": "hacker-news",
+      "title": "Local LLM development is here?",
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-09T08:45:17+08:00",
+      "dateEvidence": "exact",
+      "id": "article-e25b8fb13eada5c493f37d48",
+      "publishedAt": "2026-12-08T19:57:30Z",
+      "sourceId": "hacker-news",
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-09T08:45:17+08:00",
+      "dateEvidence": "exact",
+      "id": "article-9b54093ae06168c0bb5c741f",
+      "publishedAt": "2026-12-08T17:50:55Z",
+      "sourceId": "hacker-news",
+      "title": "Copilot Fusion",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-09T08:45:17+08:00",
+      "dateEvidence": "exact",
+      "id": "article-87d9bbc51880241982fd17ea",
+      "publishedAt": "2026-12-07T18:59:56Z",
+      "sourceId": "arxiv",
+      "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
+      "url": "https://arxiv.org/abs/2612.11716v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-09T08:45:17+08:00",
+      "dateEvidence": "exact",
+      "id": "article-643a32f70aeabba77054eea7",
+      "publishedAt": "2026-12-07T18:59:56Z",
+      "sourceId": "arxiv",
+      "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
+      "url": "https://arxiv.org/abs/2612.11717v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-09T08:45:17+08:00",
+      "dateEvidence": "exact",
+      "id": "article-05bfb1ebfe66893987b192d0",
+      "publishedAt": "2026-12-07T18:59:22Z",
+      "sourceId": "arxiv",
+      "title": "Action Decision Models for Computer Use",
+      "url": "https://arxiv.org/abs/2612.11711v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-09T08:45:17+08:00",
+      "dateEvidence": "exact",
+      "id": "article-60376556e162947cf4290fd2",
+      "publishedAt": "2026-12-07T18:59:22Z",
+      "sourceId": "arxiv",
+      "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
+      "url": "https://arxiv.org/abs/2612.11710v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-09T08:45:17+08:00",
+      "dateEvidence": "exact",
+      "id": "article-bbea20818ce9560f55315a73",
+      "publishedAt": "2026-12-07T18:58:19Z",
+      "sourceId": "arxiv",
+      "title": "Data-Aware Inductive Miner (Extended Version)",
+      "url": "https://arxiv.org/abs/2612.11704v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-09T08:45:17+08:00",
+      "dateEvidence": "exact",
+      "id": "article-48718256a8ac921ec855b8ee",
+      "publishedAt": "2026-12-07T18:54:29Z",
+      "sourceId": "arxiv",
+      "title": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own",
+      "url": "https://arxiv.org/abs/2612.11691v1"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-09T08:45:17+08:00",
+      "dateEvidence": "exact",
+      "id": "article-cb31b1eb1cf3bc9f919d9ec6",
+      "publishedAt": "2026-12-07T09:50:46-08:00",
+      "sourceId": "product-hunt",
+      "title": "Weave Code Max",
+      "url": "https://www.producthunt.com/products/weave"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-09T08:45:17+08:00",
+      "dateEvidence": "exact",
+      "id": "article-d110193387d73295d8684289",
+      "publishedAt": "2026-12-06T22:42:06-08:00",
+      "sourceId": "product-hunt",
+      "title": "Remix 2.0",
+      "url": "https://www.producthunt.com/products/remix-9"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-09T08:45:17+08:00",
+      "dateEvidence": "exact",
+      "id": "article-00fe2bd60ff61482bda1eb00",
+      "publishedAt": "2026-12-07T09:42:50-08:00",
+      "sourceId": "product-hunt",
+      "title": "Aux Browser",
+      "url": "https://www.producthunt.com/products/aux-browser"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-09T08:45:17+08:00",
+      "dateEvidence": "exact",
+      "id": "article-84082cc5d399779bd99cc765",
+      "publishedAt": "2026-12-07T12:39:20-08:00",
+      "sourceId": "product-hunt",
+      "title": "Trigger.dev: Agent observability",
+      "url": "https://www.producthunt.com/products/trigger-dev"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-09T08:45:17+08:00",
+      "dateEvidence": "exact",
+      "id": "article-4fcd2c129f7635d10945145e",
+      "publishedAt": "2026-12-04T20:19:53-08:00",
+      "sourceId": "product-hunt",
+      "title": "Buffy by Freebuff",
+      "url": "https://www.producthunt.com/products/freebuff-2"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-09T08:45:17+08:00",
+      "dateEvidence": "exact",
+      "id": "article-3f2e00699c9ab2ce56e13594",
+      "publishedAt": "2026-12-07T10:24:06-08:00",
+      "sourceId": "product-hunt",
+      "title": "Zo Cloud",
+      "url": "https://www.producthunt.com/products/zo-computer"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-09T08:45:17+08:00",
+      "dateEvidence": "exact",
+      "id": "article-4637ef2dce3d0c5a5843c2cf",
+      "publishedAt": "2026-12-07T18:34:51-08:00",
+      "sourceId": "product-hunt",
+      "title": "Signal",
+      "url": "https://www.producthunt.com/products/vouch-4"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-09T08:45:17+08:00",
+      "dateEvidence": "exact",
+      "id": "article-8e209287e989f0f5e97c51dc",
+      "publishedAt": "2026-12-07T10:15:36-08:00",
+      "sourceId": "product-hunt",
+      "title": "Mito Health",
+      "url": "https://www.producthunt.com/products/mito-health"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-09T08:45:19+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-ba5534c2d4b16fdcc5612ab0",
+      "publishedAt": null,
+      "sourceId": "techmeme",
+      "title": "Anthropic updates its Usage Policy to prohibit using Claude to develop methods to break widely used cryptography or solve the math problems behind its security",
+      "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-09T08:45:19+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-e1131a662a18b6590d14db45",
+      "publishedAt": null,
+      "sourceId": "techmeme",
+      "title": "Microsoft urges Congress to pass AI laws in H1 2027: government power to halt AI model releases, KYC requirements, banning RSI with unlimited compute, and more",
+      "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-09T08:45:19+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-d4cccccb20e928f6a5f0d5f3",
+      "publishedAt": null,
+      "sourceId": "techmeme",
+      "title": "Dario Amodei says Anthropic is “broadly happy to see” state AI safety bills unveiled this week, expects “movement on serious efforts in Congress” next month",
+      "url": "https://x.com/darioamodei/status/2130409054237298715"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-09T08:45:19+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-6a71e172250993b39f78a52e",
+      "publishedAt": null,
+      "sourceId": "techmeme",
+      "title": "Google launches Nano Banana 3, offering precise object-level editing and enhanced typographic control, with the ability to generate up to four images at once",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-09T08:45:19+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-07c6bd0f72abe8d8bf231b3e",
+      "publishedAt": null,
+      "sourceId": "techmeme",
+      "title": "Google updates the Gemini app with a template gallery and the ability to reuse styles; Nano Banana 3 costs the same via the Gemini API as Nano Banana 2.1",
+      "url": "https://www.zdnet.com/innovation/google-nano-banana-3-release/"
+    }
+  ],
+  "date": "2026-12-09",
+  "edition": {
+    "windowEnd": "2026-12-09T08:45:00+08:00",
+    "windowStart": "2026-12-08T08:45:00+08:00"
+  },
+  "generatedAt": "2026-12-09T08:45:23+08:00",
+  "schemaVersion": 2,
+  "sections": [
+    {
+      "accounts": [
+        {
+          "items": [
+            {
+              "badge": "今日",
+              "meta": "2026-12-09 · 采集时显示：1小时前 · 打开账号列表",
+              "title": "连夜实测 Nano Banana 3：质感不如 ChatGPT，却把 AI 生图带入「图层时代」",
+              "url": "https://www.jintiankansha.me/column/vkfaNCM6Dc"
+            }
+          ],
+          "name": "APPSO",
+          "sourceUrl": "https://www.jintiankansha.me/column/vkfaNCM6Dc?type=recent",
+          "status": "今日 1 篇",
+          "statusTone": "fresh"
+        },
+        {
+          "items": [
+            {
+              "badge": "今日",
+              "meta": "2026-12-09 · 采集时显示：43 分钟前 · 打开账号列表",
+              "title": "实测Nano Banana 3，又一个极致的偏科战神。",
+              "url": "https://www.jintiankansha.com/column/euZCfLlKpL"
+            }
+          ],
+          "name": "数字生命卡兹克",
+          "sourceUrl": "https://www.jintiankansha.com/column/euZCfLlKpL?type=recent",
+          "status": "今日 1 篇",
+          "statusTone": "fresh"
+        },
+        {
+          "items": [],
+          "name": "智东西",
+          "sourceUrl": "https://www.jintiankansha.com/column/BmcmLZE1td?type=recent",
+          "status": "今日未检出新文章",
+          "statusTone": "quiet"
+        },
+        {
+          "items": [],
+          "name": "花叔",
+          "sourceUrl": "https://www.jintiankansha.com/column/4hWcR0mvAj?type=recent",
+          "status": "今日未检出新文章",
+          "statusTone": "quiet"
+        }
+      ],
+      "capturedAt": "2026-12-09T08:45:01+08:00",
+      "id": "wechat-daily-posts",
+      "kind": "wechat",
+      "overview": "仅跟踪 APPSO、数字生命卡兹克、智东西、花叔；仅公开列表元数据，不使用后台阅读量。采集于 2026-12-09T08:45:01+08:00；相对时间以该采集时刻为准。",
+      "title": "🟢 重点公众号 · 每日推文"
+    },
+    {
+      "columns": [
+        "仓库",
+        "语言",
+        "今日增长",
+        "简介"
+      ],
+      "id": "github-trending",
+      "kind": "table",
+      "rows": [
+        [
+          {
+            "text": "ChromeDevTools/chrome-devtools-mcp",
+            "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+          },
+          "TypeScript",
+          "398",
+          "Chrome DevTools for coding agents"
+        ],
+        [
+          {
+            "text": "helm/helm",
+            "url": "https://github.com/helm/helm"
+          },
+          "Go",
+          "23",
+          "The Kubernetes Package Manager"
+        ],
+        [
+          {
+            "text": "RinDig/icm-architect",
+            "url": "https://github.com/RinDig/icm-architect"
+          },
+          "Python",
+          "1,709",
+          "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one"
+        ],
+        [
+          {
+            "text": "ruvnet/ruflo",
+            "url": "https://github.com/ruvnet/ruflo"
+          },
+          "TypeScript",
+          "129",
+          "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning "
+        ],
+        [
+          {
+            "text": "prettier/prettier",
+            "url": "https://github.com/prettier/prettier"
+          },
+          "JavaScript",
+          "19",
+          "Prettier is an opinionated code formatter."
+        ],
+        [
+          {
+            "text": "fluxcd/flux2",
+            "url": "https://github.com/fluxcd/flux2"
+          },
+          "Go",
+          "13",
+          "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit."
+        ]
+      ],
+      "title": "📈 GitHub 今日 Trending"
+    },
+    {
+      "id": "hacker-news",
+      "items": [
+        {
+          "meta": "发布 2026-12-08 · 624 互动/积分 · 464 评论",
+          "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+          "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end"
+        },
+        {
+          "meta": "发布 2026-12-09 · 285 互动/积分 · 108 评论",
+          "title": "State of AI, 2026",
+          "url": "https://openrouter.ai/state-of-ai/2026"
+        },
+        {
+          "meta": "发布 2026-12-08 · 228 互动/积分 · 250 评论",
+          "title": "Local LLM development is here?",
+          "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/"
+        },
+        {
+          "meta": "发布 2026-12-09 · 168 互动/积分 · 54 评论",
+          "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+          "url": "https://web.eecs.umich.edu/~paulgrub/essay.html"
+        },
+        {
+          "meta": "发布 2026-12-09 · 148 互动/积分 · 95 评论",
+          "title": "Copilot Fusion",
+          "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
+        }
+      ],
+      "kind": "links",
+      "title": "💬 Hacker News · 开发者热榜"
+    },
+    {
+      "id": "arxiv",
+      "items": [
+        {
+          "meta": "发布 2026-12-08",
+          "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
+          "url": "https://arxiv.org/abs/2612.11716v1"
+        },
+        {
+          "meta": "发布 2026-12-08",
+          "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
+          "url": "https://arxiv.org/abs/2612.11717v1"
+        },
+        {
+          "meta": "发布 2026-12-08",
+          "title": "Action Decision Models for Computer Use",
+          "url": "https://arxiv.org/abs/2612.11711v1"
+        },
+        {
+          "meta": "发布 2026-12-08",
+          "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
+          "url": "https://arxiv.org/abs/2612.11710v1"
+        }
+      ],
+      "kind": "links",
+      "title": "🧪 arXiv · AI 最新论文"
+    },
+    {
+      "id": "product-hunt",
+      "items": [
+        {
+          "meta": "发布 2026-12-08",
+          "title": "Weave Code Max",
+          "url": "https://www.producthunt.com/products/weave"
+        },
+        {
+          "meta": "发布 2026-12-07",
+          "title": "Remix 2.0",
+          "url": "https://www.producthunt.com/products/remix-9"
+        },
+        {
+          "meta": "发布 2026-12-08",
+          "title": "Aux Browser",
+          "url": "https://www.producthunt.com/products/aux-browser"
+        },
+        {
+          "meta": "发布 2026-12-08",
+          "title": "Trigger.dev: Agent observability",
+          "url": "https://www.producthunt.com/products/trigger-dev"
+        },
+        {
+          "meta": "发布 2026-12-05",
+          "title": "Buffy by Freebuff",
+          "url": "https://www.producthunt.com/products/freebuff-2"
+        },
+        {
+          "meta": "发布 2026-12-08",
+          "title": "Zo Cloud",
+          "url": "https://www.producthunt.com/products/zo-computer"
+        }
+      ],
+      "kind": "links",
+      "title": "🚀 Product Hunt · 近期新品"
+    },
+    {
+      "id": "techmeme",
+      "items": [
+        {
+          "meta": "来源列表未提供可核验发布日期",
+          "title": "Anthropic updates its Usage Policy to prohibit using Claude to develop methods to break widely used cryptography or solve the math problems behind its security",
+          "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+        },
+        {
+          "meta": "来源列表未提供可核验发布日期",
+          "title": "Microsoft urges Congress to pass AI laws in H1 2027: government power to halt AI model releases, KYC requirements, banning RSI with unlimited compute, and more",
+          "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+        },
+        {
+          "meta": "来源列表未提供可核验发布日期",
+          "title": "Dario Amodei says Anthropic is “broadly happy to see” state AI safety bills unveiled this week, expects “movement on serious efforts in Congress” next month",
+          "url": "https://x.com/darioamodei/status/2130409054237298715"
+        },
+        {
+          "meta": "来源列表未提供可核验发布日期",
+          "title": "Google launches Nano Banana 3, offering precise object-level editing and enhanced typographic control, with the ability to generate up to four images at once",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
+        },
+        {
+          "meta": "来源列表未提供可核验发布日期",
+          "title": "Google updates the Gemini app with a template gallery and the ability to reuse styles; Nano Banana 3 costs the same via the Gemini API as Nano Banana 2.1",
+          "url": "https://www.zdnet.com/innovation/google-nano-banana-3-release/"
+        }
+      ],
+      "kind": "links",
+      "title": "📰 Techmeme · 科技新闻聚合"
+    }
+  ],
+  "sources": [
+    {
+      "checkedAt": "2026-12-09T08:45:17+08:00",
+      "id": "github-trending",
+      "itemCount": 12,
+      "label": "📈 GitHub 今日 Trending",
+      "lastSuccessAt": "2026-12-09T08:45:17+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-09T08:45:17+08:00",
+      "id": "weekly-high-stars",
+      "itemCount": 0,
+      "label": "🌱 本周新建高星项目",
+      "lastSuccessAt": null,
+      "message": "来源要求验证或限制访问，已停止该来源",
+      "status": "unavailable"
+    },
+    {
+      "checkedAt": "2026-12-09T08:45:17+08:00",
+      "id": "hacker-news",
+      "itemCount": 5,
+      "label": "💬 Hacker News · 开发者热榜",
+      "lastSuccessAt": "2026-12-09T08:45:17+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-09T08:45:17+08:00",
+      "id": "arxiv",
+      "itemCount": 6,
+      "label": "🧪 arXiv · AI 最新论文",
+      "lastSuccessAt": "2026-12-09T08:45:17+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-09T08:45:17+08:00",
+      "id": "product-hunt",
+      "itemCount": 8,
+      "label": "🚀 Product Hunt · 近期新品",
+      "lastSuccessAt": "2026-12-09T08:45:17+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-09T08:45:17+08:00",
+      "id": "aihot",
+      "itemCount": 10,
+      "label": "🤖 aihot · AI 热点速递",
+      "lastSuccessAt": "2026-12-09T08:45:17+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-09T08:45:19+08:00",
+      "id": "techmeme",
+      "itemCount": 5,
+      "label": "📰 Techmeme · 科技新闻聚合",
+      "lastSuccessAt": "2026-12-09T08:45:19+08:00",
+      "message": "公开列表元数据；未提供日期的文章不推断发布时间。",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-09T08:45:14+08:00",
+      "id": "product-hunt-ranking",
+      "itemCount": 0,
+      "label": "🏆 Product Hunt · 热门产品 Top 10",
+      "lastSuccessAt": null,
+      "message": "正常浏览器暂时无法访问官方榜单，已停止该来源",
+      "status": "unavailable"
+    },
+    {
+      "checkedAt": "2026-12-09T08:45:01+08:00",
+      "id": "wechat-appso",
+      "itemCount": 1,
+      "label": "APPSO",
+      "lastSuccessAt": "2026-12-09T08:45:01+08:00",
+      "message": "今日 1 篇",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-09T08:45:01+08:00",
+      "id": "wechat-kazike",
+      "itemCount": 1,
+      "label": "数字生命卡兹克",
+      "lastSuccessAt": "2026-12-09T08:45:01+08:00",
+      "message": "今日 1 篇",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-09T08:45:01+08:00",
+      "id": "wechat-zhidx",
+      "itemCount": 0,
+      "label": "智东西",
+      "lastSuccessAt": "2026-12-09T08:45:01+08:00",
+      "message": "今日未检出新文章",
+      "status": "empty"
+    },
+    {
+      "checkedAt": "2026-12-09T08:45:01+08:00",
+      "id": "wechat-huashu",
+      "itemCount": 0,
+      "label": "花叔",
+      "lastSuccessAt": "2026-12-09T08:45:01+08:00",
+      "message": "今日未检出新文章",
+      "status": "empty"
+    }
+  ],
+  "tagline": "AI 和 IT 的无限可能",
+  "title": "xAIT 今日"
+}
