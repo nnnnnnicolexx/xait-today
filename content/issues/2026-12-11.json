@@ -1,0 +1,816 @@
+{
+  "articles": [
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-11T08:46:22+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-7fcfcecca94b176726d1a58c",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-11T08:46:22+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-543d8df047c18a776bceada9",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-11T08:46:22+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-169450903edabaadf56739fe",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-11T08:46:22+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-6d868a6e95bcc0932bd723d5",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "forcedotcom/sf-skills",
+      "url": "https://github.com/forcedotcom/sf-skills"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-11T08:46:22+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-57bc631e8640ecd9d51b9032",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-11T08:46:22+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-40efbe1d6a221460502d8d78",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-11T08:46:22+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-0c80334299a8221bbe8bb8bb",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "XiaomingX/ai-money-maker-handbook",
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-11T08:46:22+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-e2873abc79a934501605c0d4",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "zed-industries/gpui",
+      "url": "https://github.com/zed-industries/gpui"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-11T08:46:22+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-d595f9aef16348592a7a44c0",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-11T08:46:22+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-073d94fc117f49d735dc1c17",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "MiniMax-AI/minimax-code",
+      "url": "https://github.com/MiniMax-AI/minimax-code"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-11T08:46:22+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-a0a2ad330214f1c0a4762c58",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "elastic/elasticsearch",
+      "url": "https://github.com/elastic/elasticsearch"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-11T08:46:22+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-46b72056f637684a3d462c51",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "PurpleDoubleD/locally-uncensored",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-11T08:46:22+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-2872f79632586634400f041a",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "larpcity/larp",
+      "url": "https://github.com/larpcity/larp"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-11T08:46:22+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-d822efc911cf3b2010ed53dc",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-11T08:46:22+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-1f6ad5ee6246c909cd570574",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-11T08:46:22+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-314308881ede44e7f5736043",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "RitOnchain/awesome-claude-trading",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-11T08:46:22+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-bbb5580409666cbee3c50d43",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "51bodila/quant-trading-math",
+      "url": "https://github.com/51bodila/quant-trading-math"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-11T08:46:22+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-3c4814d332b7968a3720b760",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "Covex-Code/covex-neuron",
+      "url": "https://github.com/Covex-Code/covex-neuron"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-11T08:46:22+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-d448f55bcd7fbc3f2b75a06f",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "MiniMax-AI/MFlashKV",
+      "url": "https://github.com/MiniMax-AI/MFlashKV"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-11T08:46:22+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-90864063b4bc2cdde63276d7",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "sai2fast/zword",
+      "url": "https://github.com/sai2fast/zword"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-11T08:46:22+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-5cf45927843028854220c0a8",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "QwinkleTee/fastsh",
+      "url": "https://github.com/QwinkleTee/fastsh"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-11T08:46:22+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-33f915dce28f009e200bb252",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "atomsprout/vphone-windows",
+      "url": "https://github.com/atomsprout/vphone-windows"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-11T08:46:22+08:00",
+      "dateEvidence": "exact",
+      "id": "article-feef3f59cc7b97a8858ddbbd",
+      "publishedAt": "2026-12-10T17:17:34Z",
+      "sourceId": "hacker-news",
+      "title": "Gemini Transcribe 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-11T08:46:22+08:00",
+      "dateEvidence": "exact",
+      "id": "article-2a77d711c3d382ab50e81fad",
+      "publishedAt": "2026-12-09T18:59:52Z",
+      "sourceId": "arxiv",
+      "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
+      "url": "https://arxiv.org/abs/2612.15491v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-11T08:46:22+08:00",
+      "dateEvidence": "exact",
+      "id": "article-9e746c53c4d3dfc597897b51",
+      "publishedAt": "2026-12-09T18:59:03Z",
+      "sourceId": "arxiv",
+      "title": "On the science of autonomous research and discovery I",
+      "url": "https://arxiv.org/abs/2612.15488v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-11T08:46:22+08:00",
+      "dateEvidence": "exact",
+      "id": "article-75cd14eaa2a55e903d6ff143",
+      "publishedAt": "2026-12-09T18:58:34Z",
+      "sourceId": "arxiv",
+      "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
+      "url": "https://arxiv.org/abs/2612.15487v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-11T08:46:22+08:00",
+      "dateEvidence": "exact",
+      "id": "article-52622a54bf1b17ef3a1d0cf6",
+      "publishedAt": "2026-12-09T18:54:52Z",
+      "sourceId": "arxiv",
+      "title": "CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies",
+      "url": "https://arxiv.org/abs/2612.15475v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-11T08:46:22+08:00",
+      "dateEvidence": "exact",
+      "id": "article-c3902fbd462f7b2e911b2111",
+      "publishedAt": "2026-12-09T18:50:10Z",
+      "sourceId": "arxiv",
+      "title": "Proof or Hack? Hacks are Contagious, Intelligence is Less So",
+      "url": "https://arxiv.org/abs/2612.15466v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-11T08:46:22+08:00",
+      "dateEvidence": "exact",
+      "id": "article-6f8914ece529a7999d90ca99",
+      "publishedAt": "2026-12-09T18:42:44Z",
+      "sourceId": "arxiv",
+      "title": "Pretraining Generalizable Optimizers for Constrained Multi-Objective Optimization",
+      "url": "https://arxiv.org/abs/2612.15448v1"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-11T08:46:22+08:00",
+      "dateEvidence": "exact",
+      "id": "article-0f6c5a648b56f6c5a1985973",
+      "publishedAt": "2026-12-09T09:01:27-08:00",
+      "sourceId": "product-hunt",
+      "title": "Ideogram 4.6 Dev",
+      "url": "https://www.producthunt.com/products/ideogram"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-11T08:46:22+08:00",
+      "dateEvidence": "exact",
+      "id": "article-57b4838393d17a119322d0fc",
+      "publishedAt": "2026-12-09T22:01:27-08:00",
+      "sourceId": "product-hunt",
+      "title": "AI Search Console by Writesonic",
+      "url": "https://www.producthunt.com/products/writesonic-2"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-11T08:46:22+08:00",
+      "dateEvidence": "exact",
+      "id": "article-4ae22c0e92e0d2d0e31fc141",
+      "publishedAt": "2026-12-08T15:13:30-08:00",
+      "sourceId": "product-hunt",
+      "title": "PocketRoll 35",
+      "url": "https://www.producthunt.com/products/pocketroll-35"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-11T08:46:22+08:00",
+      "dateEvidence": "exact",
+      "id": "article-01ed6cfd8eb3fbcd136354b3",
+      "publishedAt": "2026-12-09T08:35:46-08:00",
+      "sourceId": "product-hunt",
+      "title": "Encore",
+      "url": "https://www.producthunt.com/products/encore-3"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-11T08:46:22+08:00",
+      "dateEvidence": "exact",
+      "id": "article-3260d58e89adc33b1344468b",
+      "publishedAt": "2026-12-08T09:50:40-08:00",
+      "sourceId": "product-hunt",
+      "title": "Ink",
+      "url": "https://www.producthunt.com/products/ink-9"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-11T08:46:22+08:00",
+      "dateEvidence": "exact",
+      "id": "article-97001e49d67f8c81a69a5705",
+      "publishedAt": "2026-12-09T09:58:32-08:00",
+      "sourceId": "product-hunt",
+      "title": "Tavus PAL Portal",
+      "url": "https://www.producthunt.com/products/tavus"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-11T08:46:22+08:00",
+      "dateEvidence": "exact",
+      "id": "article-6a50333abbcb48d577d80262",
+      "publishedAt": "2026-12-09T18:41:47-08:00",
+      "sourceId": "product-hunt",
+      "title": "Programmable Tooltip for Mac",
+      "url": "https://www.producthunt.com/products/programmable-tooltip-for-mac"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-11T08:46:22+08:00",
+      "dateEvidence": "exact",
+      "id": "article-d743b4436066d5ee859b017d",
+      "publishedAt": "2026-12-09T06:33:37-08:00",
+      "sourceId": "product-hunt",
+      "title": "baton",
+      "url": "https://www.producthunt.com/products/baton-10"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-11T08:46:27+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-67c02532f8a26e86cfbfb237",
+      "publishedAt": null,
+      "sourceId": "techmeme",
+      "title": "Sources: the US Air Force restricted access to its software delivery platform, after AI startup American Intelligence said the platform uses Chinese-made code",
+      "url": "https://www.reuters.com/technology/air-force-locks-down-software-delivery-platform-after-discovery-of-chinese-code-2026-12-10/"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-11T08:46:27+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-619783d2b1596edf5c3edd98",
+      "publishedAt": null,
+      "sourceId": "techmeme",
+      "title": "Anthropic's Claude Duet agent exits research preview and is now available with no waitlist in over 150 countries for Pro, Max, Ultra, and Team subscribers",
+      "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-11T08:46:27+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-f96bbe478abe7c26e246e33f",
+      "publishedAt": null,
+      "sourceId": "techmeme",
+      "title": "US national security officials warn frontier AI labs are developing potentially dangerous models in loosely secured Bay Area offices; some call them “reckless”",
+      "url": "https://www.axios.com/2026/12/10/ai-nsa-safety-offices"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-11T08:46:27+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-86b73758275b2cc99b6c355a",
+      "publishedAt": null,
+      "sourceId": "techmeme",
+      "title": "A look at the NSA's history with encryption after the agency's AI warnings; companies should look past the NSA's advice to the options cryptographers trust most",
+      "url": "https://soghoian.net/blog/internet-needs-new-locks/"
+    }
+  ],
+  "date": "2026-12-11",
+  "edition": {
+    "windowEnd": "2026-12-11T08:45:00+08:00",
+    "windowStart": "2026-12-10T08:45:00+08:00"
+  },
+  "generatedAt": "2026-12-11T08:46:29+08:00",
+  "schemaVersion": 2,
+  "sections": [
+    {
+      "accounts": [
+        {
+          "items": [
+            {
+              "badge": "今日",
+              "meta": "2026-12-11 · 采集时显示：45 分钟前 · 打开账号列表",
+              "title": "Claude创始人当选《时代》年度人物/曝DeepSeek拟申请科创板上市/小红书年度关键词「手搓」...",
+              "url": "https://www.jintiankansha.me/column/vkfaNCM6Dc"
+            }
+          ],
+          "name": "APPSO",
+          "sourceUrl": "https://www.jintiankansha.me/column/vkfaNCM6Dc?type=recent",
+          "status": "今日 1 篇",
+          "statusTone": "fresh"
+        },
+        {
+          "items": [],
+          "name": "数字生命卡兹克",
+          "sourceUrl": "https://www.jintiankansha.com/column/euZCfLlKpL?type=recent",
+          "status": "今日未检出新文章",
+          "statusTone": "quiet"
+        },
+        {
+          "items": [],
+          "name": "智东西",
+          "sourceUrl": "https://www.jintiankansha.com/column/BmcmLZE1td?type=recent",
+          "status": "今日未检出新文章",
+          "statusTone": "quiet"
+        },
+        {
+          "items": [],
+          "name": "花叔",
+          "sourceUrl": "https://www.jintiankansha.com/column/4hWcR0mvAj?type=recent",
+          "status": "今日未检出新文章",
+          "statusTone": "quiet"
+        }
+      ],
+      "capturedAt": "2026-12-11T08:45:01+08:00",
+      "id": "wechat-daily-posts",
+      "kind": "wechat",
+      "overview": "仅跟踪 APPSO、数字生命卡兹克、智东西、花叔；仅公开列表元数据，不使用后台阅读量。采集于 2026-12-11T08:45:01+08:00；相对时间以该采集时刻为准。",
+      "title": "🟢 重点公众号 · 每日推文"
+    },
+    {
+      "columns": [
+        "仓库",
+        "语言",
+        "今日增长",
+        "简介"
+      ],
+      "id": "github-trending",
+      "kind": "table",
+      "rows": [
+        [
+          {
+            "text": "langbot-app/LangBot",
+            "url": "https://github.com/langbot-app/LangBot"
+          },
+          "Python",
+          "832",
+          "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. I"
+        ],
+        [
+          {
+            "text": "magnitudedev/magnitude",
+            "url": "https://github.com/magnitudedev/magnitude"
+          },
+          "Rust",
+          "1,741",
+          "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU."
+        ],
+        [
+          {
+            "text": "mksglu/context-mode",
+            "url": "https://github.com/mksglu/context-mode"
+          },
+          "JavaScript",
+          "438",
+          "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, "
+        ],
+        [
+          {
+            "text": "forcedotcom/sf-skills",
+            "url": "https://github.com/forcedotcom/sf-skills"
+          },
+          "Python",
+          "6",
+          "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools."
+        ],
+        [
+          {
+            "text": "NousResearch/hermes-agent",
+            "url": "https://github.com/NousResearch/hermes-agent"
+          },
+          "Python",
+          "384",
+          "The agent that grows with you"
+        ],
+        [
+          {
+            "text": "hindsightai/hindsight",
+            "url": "https://github.com/hindsightai/hindsight"
+          },
+          "Python",
+          "2,235",
+          "Hindsight: Agent Memory That Learns"
+        ]
+      ],
+      "title": "📈 GitHub 今日 Trending"
+    },
+    {
+      "columns": [
+        "仓库",
+        "语言",
+        "Star",
+        "简介"
+      ],
+      "id": "weekly-high-stars",
+      "kind": "table",
+      "rows": [
+        [
+          {
+            "text": "larpcity/larp",
+            "url": "https://github.com/larpcity/larp"
+          },
+          "HLSL",
+          "15608",
+          "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp"
+        ],
+        [
+          {
+            "text": "HKUDS/Game-Anything",
+            "url": "https://github.com/HKUDS/Game-Anything"
+          },
+          "JavaScript",
+          "5793",
+          "Game-Anything: Play Games. Learn Anything"
+        ],
+        [
+          {
+            "text": "tiann/iDroid",
+            "url": "https://github.com/tiann/iDroid"
+          },
+          "C++",
+          "4849",
+          "Open an app. You're in iOS."
+        ],
+        [
+          {
+            "text": "RitOnchain/awesome-claude-trading",
+            "url": "https://github.com/RitOnchain/awesome-claude-trading"
+          },
+          "Python",
+          "4194",
+          "Curated list of awesome Claude trading resources."
+        ],
+        [
+          {
+            "text": "51bodila/quant-trading-math",
+            "url": "https://github.com/51bodila/quant-trading-math"
+          },
+          "Python",
+          "3029",
+          "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included."
+        ],
+        [
+          {
+            "text": "Covex-Code/covex-neuron",
+            "url": "https://github.com/Covex-Code/covex-neuron"
+          },
+          "Python",
+          "2921",
+          "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM."
+        ]
+      ],
+      "title": "🌱 本周新建高星项目"
+    },
+    {
+      "id": "hacker-news",
+      "items": [
+        {
+          "meta": "发布 2026-12-11 · 403 互动/积分 · 224 评论",
+          "title": "Gemini Transcribe 1",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+        }
+      ],
+      "kind": "links",
+      "title": "💬 Hacker News · 开发者热榜"
+    },
+    {
+      "id": "arxiv",
+      "items": [
+        {
+          "meta": "发布 2026-12-10",
+          "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
+          "url": "https://arxiv.org/abs/2612.15491v1"
+        },
+        {
+          "meta": "发布 2026-12-10",
+          "title": "On the science of autonomous research and discovery I",
+          "url": "https://arxiv.org/abs/2612.15488v1"
+        },
+        {
+          "meta": "发布 2026-12-10",
+          "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
+          "url": "https://arxiv.org/abs/2612.15487v1"
+        },
+        {
+          "meta": "发布 2026-12-10",
+          "title": "CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies",
+          "url": "https://arxiv.org/abs/2612.15475v1"
+        }
+      ],
+      "kind": "links",
+      "title": "🧪 arXiv · AI 最新论文"
+    },
+    {
+      "id": "product-hunt",
+      "items": [
+        {
+          "meta": "发布 2026-12-10",
+          "title": "Ideogram 4.6 Dev",
+          "url": "https://www.producthunt.com/products/ideogram"
+        },
+        {
+          "meta": "发布 2026-12-10",
+          "title": "AI Search Console by Writesonic",
+          "url": "https://www.producthunt.com/products/writesonic-2"
+        },
+        {
+          "meta": "发布 2026-12-09",
+          "title": "PocketRoll 35",
+          "url": "https://www.producthunt.com/products/pocketroll-35"
+        },
+        {
+          "meta": "发布 2026-12-10",
+          "title": "Encore",
+          "url": "https://www.producthunt.com/products/encore-3"
+        },
+        {
+          "meta": "发布 2026-12-09",
+          "title": "Ink",
+          "url": "https://www.producthunt.com/products/ink-9"
+        },
+        {
+          "meta": "发布 2026-12-10",
+          "title": "Tavus PAL Portal",
+          "url": "https://www.producthunt.com/products/tavus"
+        }
+      ],
+      "kind": "links",
+      "title": "🚀 Product Hunt · 近期新品"
+    },
+    {
+      "id": "techmeme",
+      "items": [
+        {
+          "meta": "来源列表未提供可核验发布日期",
+          "title": "Sources: the US Air Force restricted access to its software delivery platform, after AI startup American Intelligence said the platform uses Chinese-made code",
+          "url": "https://www.reuters.com/technology/air-force-locks-down-software-delivery-platform-after-discovery-of-chinese-code-2026-12-10/"
+        },
+        {
+          "meta": "来源列表未提供可核验发布日期",
+          "title": "Anthropic's Claude Duet agent exits research preview and is now available with no waitlist in over 150 countries for Pro, Max, Ultra, and Team subscribers",
+          "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
+        },
+        {
+          "meta": "来源列表未提供可核验发布日期",
+          "title": "US national security officials warn frontier AI labs are developing potentially dangerous models in loosely secured Bay Area offices; some call them “reckless”",
+          "url": "https://www.axios.com/2026/12/10/ai-nsa-safety-offices"
+        },
+        {
+          "meta": "来源列表未提供可核验发布日期",
+          "title": "A look at the NSA's history with encryption after the agency's AI warnings; companies should look past the NSA's advice to the options cryptographers trust most",
+          "url": "https://soghoian.net/blog/internet-needs-new-locks/"
+        }
+      ],
+      "kind": "links",
+      "title": "📰 Techmeme · 科技新闻聚合"
+    }
+  ],
+  "sources": [
+    {
+      "checkedAt": "2026-12-11T08:46:22+08:00",
+      "id": "github-trending",
+      "itemCount": 12,
+      "label": "📈 GitHub 今日 Trending",
+      "lastSuccessAt": "2026-12-11T08:46:22+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-11T08:46:22+08:00",
+      "id": "weekly-high-stars",
+      "itemCount": 10,
+      "label": "🌱 本周新建高星项目",
+      "lastSuccessAt": "2026-12-11T08:46:22+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-11T08:46:22+08:00",
+      "id": "hacker-news",
+      "itemCount": 1,
+      "label": "💬 Hacker News · 开发者热榜",
+      "lastSuccessAt": "2026-12-11T08:46:22+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-11T08:46:22+08:00",
+      "id": "arxiv",
+      "itemCount": 6,
+      "label": "🧪 arXiv · AI 最新论文",
+      "lastSuccessAt": "2026-12-11T08:46:22+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-11T08:46:22+08:00",
+      "id": "product-hunt",
+      "itemCount": 8,
+      "label": "🚀 Product Hunt · 近期新品",
+      "lastSuccessAt": "2026-12-11T08:46:22+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-11T08:46:22+08:00",
+      "id": "aihot",
+      "itemCount": 10,
+      "label": "🤖 aihot · AI 热点速递",
+      "lastSuccessAt": "2026-12-11T08:46:22+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-11T08:46:27+08:00",
+      "id": "techmeme",
+      "itemCount": 4,
+      "label": "📰 Techmeme · 科技新闻聚合",
+      "lastSuccessAt": "2026-12-11T08:46:27+08:00",
+      "message": "公开列表元数据；未提供日期的文章不推断发布时间。",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-11T08:46:18+08:00",
+      "id": "product-hunt-ranking",
+      "itemCount": 0,
+      "label": "🏆 Product Hunt · 热门产品 Top 10",
+      "lastSuccessAt": null,
+      "message": "来源公开访问规则暂不可核验，已停止该来源",
+      "status": "unavailable"
+    },
+    {
+      "checkedAt": "2026-12-11T08:45:01+08:00",
+      "id": "wechat-appso",
+      "itemCount": 1,
+      "label": "APPSO",
+      "lastSuccessAt": "2026-12-11T08:45:01+08:00",
+      "message": "今日 1 篇",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-11T08:45:01+08:00",
+      "id": "wechat-kazike",
+      "itemCount": 0,
+      "label": "数字生命卡兹克",
+      "lastSuccessAt": "2026-12-11T08:45:01+08:00",
+      "message": "今日未检出新文章",
+      "status": "empty"
+    },
+    {
+      "checkedAt": "2026-12-11T08:45:01+08:00",
+      "id": "wechat-zhidx",
+      "itemCount": 0,
+      "label": "智东西",
+      "lastSuccessAt": "2026-12-11T08:45:01+08:00",
+      "message": "今日未检出新文章",
+      "status": "empty"
+    },
+    {
+      "checkedAt": "2026-12-11T08:45:01+08:00",
+      "id": "wechat-huashu",
+      "itemCount": 0,
+      "label": "花叔",
+      "lastSuccessAt": "2026-12-11T08:45:01+08:00",
+      "message": "今日未检出新文章",
+      "status": "empty"
+    }
+  ],
+  "tagline": "AI 和 IT 的无限可能",
+  "title": "xAIT 今日"
+}
