@@ -1,0 +1,894 @@
+{
+  "articles": [
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-12T08:58:37+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-169450903edabaadf56739fe",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-12T08:58:37+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-c30b2952319d5f284fa99516",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-12T08:58:37+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-7fcfcecca94b176726d1a58c",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-12T08:58:37+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-d595f9aef16348592a7a44c0",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-12T08:58:37+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-5ae0bccda6e7b8bd7f4cf774",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "KKKKhazix/khazix-skills",
+      "url": "https://github.com/KKKKhazix/khazix-skills"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-12T08:58:37+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-40efbe1d6a221460502d8d78",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-12T08:58:37+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-6d868a6e95bcc0932bd723d5",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "forcedotcom/sf-skills",
+      "url": "https://github.com/forcedotcom/sf-skills"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-12T08:58:37+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-073d94fc117f49d735dc1c17",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "MiniMax-AI/minimax-code",
+      "url": "https://github.com/MiniMax-AI/minimax-code"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-12T08:58:37+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-c5791acbb796dd951e2be9a9",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "MervinPraison/PraisonAI",
+      "url": "https://github.com/MervinPraison/PraisonAI"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-12T08:58:37+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-311c1f3b46e6aede7f1f7c6f",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-12T08:58:37+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-02bd8913f67b786d5d76e08e",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "weave-os/router",
+      "url": "https://github.com/weave-os/router"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-12T08:58:37+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-e6e1fb57a260228818f7fd40",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-12T08:58:37+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-1f6ad5ee6246c909cd570574",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-12T08:58:37+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-d822efc911cf3b2010ed53dc",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-12T08:58:37+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-dbed435a98090400c465c4e3",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-12T08:58:37+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-314308881ede44e7f5736043",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "RitOnchain/awesome-claude-trading",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-12T08:58:37+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-5e2502fb04549b557df4e4c4",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "skuza-oss/vodka",
+      "url": "https://github.com/skuza-oss/vodka"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-12T08:58:37+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-bbb5580409666cbee3c50d43",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "51bodila/quant-trading-math",
+      "url": "https://github.com/51bodila/quant-trading-math"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-12T08:58:37+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-1e186b35c80df6c44ef0b480",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "Misakago/langcore-live2d-studio",
+      "url": "https://github.com/Misakago/langcore-live2d-studio"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-12T08:58:37+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-888bfcf8b0a34fc383da4d7f",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "QwenLM/Qwen-SVG",
+      "url": "https://github.com/QwenLM/Qwen-SVG"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-12T08:58:37+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-90864063b4bc2cdde63276d7",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "sai2fast/zword",
+      "url": "https://github.com/sai2fast/zword"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-12T08:58:37+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-22e2266eb975557e84bf8523",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "anshpay/simbox",
+      "url": "https://github.com/anshpay/simbox"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-12T08:58:37+08:00",
+      "dateEvidence": "exact",
+      "id": "article-1415bc662361e0149321d730",
+      "publishedAt": "2026-12-11T12:28:05Z",
+      "sourceId": "hacker-news",
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-12T08:58:37+08:00",
+      "dateEvidence": "exact",
+      "id": "article-6f83171bba01d826720e0dfb",
+      "publishedAt": "2026-12-11T08:57:01Z",
+      "sourceId": "hacker-news",
+      "title": "OpenFace – A permanent archive for open-source AI models",
+      "url": "https://openface.co/"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-12T08:58:37+08:00",
+      "dateEvidence": "exact",
+      "id": "article-0e656a6fca4e18d2825599aa",
+      "publishedAt": "2026-12-11T16:36:22Z",
+      "sourceId": "hacker-news",
+      "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+      "url": "https://twitter.com/jcenters/status/2131159012800626885"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-12T08:58:37+08:00",
+      "dateEvidence": "exact",
+      "id": "article-25e7d207175cf49d06aa2867",
+      "publishedAt": "2026-12-11T21:12:51Z",
+      "sourceId": "hacker-news",
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-12T08:58:37+08:00",
+      "dateEvidence": "exact",
+      "id": "article-5ddd03eb3aa7e75404171c59",
+      "publishedAt": "2026-12-11T17:12:56Z",
+      "sourceId": "hacker-news",
+      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+      "url": "https://arxiv.org/abs/2509.24372"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-12T08:58:37+08:00",
+      "dateEvidence": "exact",
+      "id": "article-d281526cedc40b16efbc07bc",
+      "publishedAt": "2026-12-11T15:57:15Z",
+      "sourceId": "hacker-news",
+      "title": "Ask HN: Technical books for learning AI?",
+      "url": "https://news.ycombinator.com/item?id=50854831"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-12T08:58:37+08:00",
+      "dateEvidence": "exact",
+      "id": "article-469832af935dfe7be1136aca",
+      "publishedAt": "2026-12-10T18:59:59Z",
+      "sourceId": "arxiv",
+      "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+      "url": "https://arxiv.org/abs/2612.17347v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-12T08:58:37+08:00",
+      "dateEvidence": "exact",
+      "id": "article-8762a18b680a97a8b26383c2",
+      "publishedAt": "2026-12-10T18:59:33Z",
+      "sourceId": "arxiv",
+      "title": "Agentic Video Motion Editing with Point Tracks",
+      "url": "https://arxiv.org/abs/2612.17336v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-12T08:58:37+08:00",
+      "dateEvidence": "exact",
+      "id": "article-1cda4130809761e4e0161d1c",
+      "publishedAt": "2026-12-10T18:59:30Z",
+      "sourceId": "arxiv",
+      "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+      "url": "https://arxiv.org/abs/2612.17333v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-12T08:58:37+08:00",
+      "dateEvidence": "exact",
+      "id": "article-631b451bc06ba17536d7a0bc",
+      "publishedAt": "2026-12-10T18:58:48Z",
+      "sourceId": "arxiv",
+      "title": "Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans",
+      "url": "https://arxiv.org/abs/2612.17326v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-12T08:58:37+08:00",
+      "dateEvidence": "exact",
+      "id": "article-734acac38209dd1fef453100",
+      "publishedAt": "2026-12-10T18:58:45Z",
+      "sourceId": "arxiv",
+      "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
+      "url": "https://arxiv.org/abs/2612.17324v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-12T08:58:37+08:00",
+      "dateEvidence": "exact",
+      "id": "article-2d1e8be01219880e6a46d9ed",
+      "publishedAt": "2026-12-10T18:58:23Z",
+      "sourceId": "arxiv",
+      "title": "Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse",
+      "url": "https://arxiv.org/abs/2612.17322v1"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-12T08:58:37+08:00",
+      "dateEvidence": "exact",
+      "id": "article-32e01fbf86130d70394b9adb",
+      "publishedAt": "2026-12-10T04:02:00-08:00",
+      "sourceId": "product-hunt",
+      "title": "SKYWALL",
+      "url": "https://www.producthunt.com/products/skywall-2"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-12T08:58:37+08:00",
+      "dateEvidence": "exact",
+      "id": "article-4e4773d40d5adee76615252f",
+      "publishedAt": "2026-12-10T09:40:36-08:00",
+      "sourceId": "product-hunt",
+      "title": "Behavly",
+      "url": "https://www.producthunt.com/products/behavly-2"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-12T08:58:37+08:00",
+      "dateEvidence": "exact",
+      "id": "article-bc2566e9531e2044f7ba2a33",
+      "publishedAt": "2026-12-09T12:23:10-08:00",
+      "sourceId": "product-hunt",
+      "title": "Claude Explore",
+      "url": "https://www.producthunt.com/products/claude-explore"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-12T08:58:37+08:00",
+      "dateEvidence": "exact",
+      "id": "article-d4eeee01a11a5bba1180895f",
+      "publishedAt": "2026-12-10T19:12:33-08:00",
+      "sourceId": "product-hunt",
+      "title": "Superintendent",
+      "url": "https://www.producthunt.com/products/superintendent-app"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-12T08:58:37+08:00",
+      "dateEvidence": "exact",
+      "id": "article-c1f2f3471a81d2bed403a783",
+      "publishedAt": "2026-12-10T02:19:53-08:00",
+      "sourceId": "product-hunt",
+      "title": "OpenNetMeter",
+      "url": "https://www.producthunt.com/products/opennetmeter"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-12T08:58:37+08:00",
+      "dateEvidence": "exact",
+      "id": "article-7f5a4c6e42ce4d789f6492e7",
+      "publishedAt": "2026-12-10T09:42:18-08:00",
+      "sourceId": "product-hunt",
+      "title": "Clarify Signals",
+      "url": "https://www.producthunt.com/products/clarify-6"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-12T08:58:37+08:00",
+      "dateEvidence": "exact",
+      "id": "article-e90cdfc3dcb07478b8c1aa36",
+      "publishedAt": "2026-12-10T12:23:53-08:00",
+      "sourceId": "product-hunt",
+      "title": "Brandfetch for ChatGPT",
+      "url": "https://www.producthunt.com/products/brandfetch"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-12T08:58:37+08:00",
+      "dateEvidence": "exact",
+      "id": "article-6b8a26439a35d9560231568a",
+      "publishedAt": "2026-12-10T16:59:43-08:00",
+      "sourceId": "product-hunt",
+      "title": "Claude Duet",
+      "url": "https://www.producthunt.com/products/claude"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-12T08:58:47+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-78d6aa34203a95acc5ce6277",
+      "publishedAt": null,
+      "sourceId": "techmeme",
+      "title": "OpenAI releases GPT-6.3 Astra, which it says meets the Critical threshold for Cybersecurity capabilities and the High threshold for AI Self-Improvement",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-12T08:58:47+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-bb69ddadc8e43edbda18785b",
+      "publishedAt": null,
+      "sourceId": "techmeme",
+      "title": "Artificial Analysis says GPT-6.3 Astra ranks second on its Intelligence Index, a single point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-12T08:58:47+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-08ce016c0b0879e4620d88c8",
+      "publishedAt": null,
+      "sourceId": "techmeme",
+      "title": "GPT-6.3 Astra matches 6.2 Astra's API rates at $8/1M input and $40/1M output tokens, with a 25% speed boost and 3x the usage for Plus, Pro, and Business users",
+      "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-12T08:58:47+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-6c319b517d455d14adb3cc49",
+      "publishedAt": null,
+      "sourceId": "techmeme",
+      "title": "GPT-6.3 Astra introduces a persistent mode in Codex and the Responses API, which OpenAI says lets it work independently for hours, sometimes more than a day",
+      "url": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-12T08:58:47+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-184fe5a20b109a6cdc1b9b29",
+      "publishedAt": null,
+      "sourceId": "techmeme",
+      "title": "OpenAI says GPT-6.3 Astra can natively process audio and video together instead of as still images and transcripts, making video faster and cheaper to analyze",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+    }
+  ],
+  "date": "2026-12-12",
+  "edition": {
+    "windowEnd": "2026-12-12T08:45:00+08:00",
+    "windowStart": "2026-12-11T08:45:00+08:00"
+  },
+  "generatedAt": "2026-12-12T08:58:48+08:00",
+  "schemaVersion": 2,
+  "sections": [
+    {
+      "accounts": [
+        {
+          "items": [],
+          "name": "APPSO",
+          "sourceUrl": "https://www.jintiankansha.me/column/vkfaNCM6Dc?type=recent",
+          "status": "今日未检出新文章",
+          "statusTone": "quiet"
+        },
+        {
+          "items": [],
+          "name": "数字生命卡兹克",
+          "sourceUrl": "https://www.jintiankansha.com/column/euZCfLlKpL?type=recent",
+          "status": "今日未检出新文章",
+          "statusTone": "quiet"
+        },
+        {
+          "items": [],
+          "name": "智东西",
+          "sourceUrl": "https://www.jintiankansha.com/column/BmcmLZE1td?type=recent",
+          "status": "今日未检出新文章",
+          "statusTone": "quiet"
+        },
+        {
+          "items": [],
+          "name": "花叔",
+          "sourceUrl": "https://www.jintiankansha.com/column/4hWcR0mvAj?type=recent",
+          "status": "今日未检出新文章",
+          "statusTone": "quiet"
+        }
+      ],
+      "capturedAt": "2026-12-12T08:50:32+08:00",
+      "id": "wechat-daily-posts",
+      "kind": "wechat",
+      "overview": "仅跟踪 APPSO、数字生命卡兹克、智东西、花叔；仅公开列表元数据，不使用后台阅读量。采集于 2026-12-12T08:50:32+08:00；相对时间以该采集时刻为准。",
+      "title": "🟢 重点公众号 · 每日推文"
+    },
+    {
+      "columns": [
+        "仓库",
+        "语言",
+        "今日增长",
+        "简介"
+      ],
+      "id": "github-trending",
+      "kind": "table",
+      "rows": [
+        [
+          {
+            "text": "mksglu/context-mode",
+            "url": "https://github.com/mksglu/context-mode"
+          },
+          "JavaScript",
+          "468",
+          "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, "
+        ],
+        [
+          {
+            "text": "cloudflare/security-audit-skill",
+            "url": "https://github.com/cloudflare/security-audit-skill"
+          },
+          "JavaScript",
+          "462",
+          "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings"
+        ],
+        [
+          {
+            "text": "langbot-app/LangBot",
+            "url": "https://github.com/langbot-app/LangBot"
+          },
+          "Python",
+          "1,556",
+          "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. I"
+        ],
+        [
+          {
+            "text": "koala73/worldmonitor",
+            "url": "https://github.com/koala73/worldmonitor"
+          },
+          "TypeScript",
+          "675",
+          "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk."
+        ],
+        [
+          {
+            "text": "KKKKhazix/khazix-skills",
+            "url": "https://github.com/KKKKhazix/khazix-skills"
+          },
+          "Python",
+          "178",
+          "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents"
+        ],
+        [
+          {
+            "text": "hindsightai/hindsight",
+            "url": "https://github.com/hindsightai/hindsight"
+          },
+          "Python",
+          "1,279",
+          "Hindsight: Agent Memory That Learns"
+        ]
+      ],
+      "title": "📈 GitHub 今日 Trending"
+    },
+    {
+      "columns": [
+        "仓库",
+        "语言",
+        "Star",
+        "简介"
+      ],
+      "id": "weekly-high-stars",
+      "kind": "table",
+      "rows": [
+        [
+          {
+            "text": "tiann/iDroid",
+            "url": "https://github.com/tiann/iDroid"
+          },
+          "C++",
+          "8094",
+          "Open an app. You're in iOS."
+        ],
+        [
+          {
+            "text": "HKUDS/Game-Anything",
+            "url": "https://github.com/HKUDS/Game-Anything"
+          },
+          "JavaScript",
+          "6220",
+          "Game-Anything: Play Games. Learn Anything"
+        ],
+        [
+          {
+            "text": "51bodila/all-uncensored-ai",
+            "url": "https://github.com/51bodila/all-uncensored-ai"
+          },
+          "Python",
+          "4983",
+          "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private."
+        ],
+        [
+          {
+            "text": "RitOnchain/awesome-claude-trading",
+            "url": "https://github.com/RitOnchain/awesome-claude-trading"
+          },
+          "Python",
+          "4353",
+          "Curated list of awesome Claude trading resources."
+        ],
+        [
+          {
+            "text": "skuza-oss/vodka",
+            "url": "https://github.com/skuza-oss/vodka"
+          },
+          "HLSL",
+          "3504",
+          "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9"
+        ],
+        [
+          {
+            "text": "51bodila/quant-trading-math",
+            "url": "https://github.com/51bodila/quant-trading-math"
+          },
+          "Python",
+          "3438",
+          "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included."
+        ]
+      ],
+      "title": "🌱 本周新建高星项目"
+    },
+    {
+      "id": "hacker-news",
+      "items": [
+        {
+          "meta": "发布 2026-12-11 · 1790 互动/积分 · 881 评论",
+          "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+          "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants"
+        },
+        {
+          "meta": "发布 2026-12-11 · 858 互动/积分 · 176 评论",
+          "title": "OpenFace – A permanent archive for open-source AI models",
+          "url": "https://openface.co/"
+        },
+        {
+          "meta": "发布 2026-12-12 · 323 互动/积分 · 242 评论",
+          "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+          "url": "https://twitter.com/jcenters/status/2131159012800626885"
+        },
+        {
+          "meta": "发布 2026-12-12 · 200 互动/积分 · 72 评论",
+          "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+          "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
+        },
+        {
+          "meta": "发布 2026-12-12 · 172 互动/积分 · 37 评论",
+          "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+          "url": "https://arxiv.org/abs/2509.24372"
+        }
+      ],
+      "kind": "links",
+      "title": "💬 Hacker News · 开发者热榜"
+    },
+    {
+      "id": "arxiv",
+      "items": [
+        {
+          "meta": "发布 2026-12-11",
+          "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+          "url": "https://arxiv.org/abs/2612.17347v1"
+        },
+        {
+          "meta": "发布 2026-12-11",
+          "title": "Agentic Video Motion Editing with Point Tracks",
+          "url": "https://arxiv.org/abs/2612.17336v1"
+        },
+        {
+          "meta": "发布 2026-12-11",
+          "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+          "url": "https://arxiv.org/abs/2612.17333v1"
+        },
+        {
+          "meta": "发布 2026-12-11",
+          "title": "Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans",
+          "url": "https://arxiv.org/abs/2612.17326v1"
+        }
+      ],
+      "kind": "links",
+      "title": "🧪 arXiv · AI 最新论文"
+    },
+    {
+      "id": "product-hunt",
+      "items": [
+        {
+          "meta": "发布 2026-12-10",
+          "title": "SKYWALL",
+          "url": "https://www.producthunt.com/products/skywall-2"
+        },
+        {
+          "meta": "发布 2026-12-11",
+          "title": "Behavly",
+          "url": "https://www.producthunt.com/products/behavly-2"
+        },
+        {
+          "meta": "发布 2026-12-10",
+          "title": "Claude Explore",
+          "url": "https://www.producthunt.com/products/claude-explore"
+        },
+        {
+          "meta": "发布 2026-12-11",
+          "title": "Superintendent",
+          "url": "https://www.producthunt.com/products/superintendent-app"
+        },
+        {
+          "meta": "发布 2026-12-10",
+          "title": "OpenNetMeter",
+          "url": "https://www.producthunt.com/products/opennetmeter"
+        },
+        {
+          "meta": "发布 2026-12-11",
+          "title": "Clarify Signals",
+          "url": "https://www.producthunt.com/products/clarify-6"
+        }
+      ],
+      "kind": "links",
+      "title": "🚀 Product Hunt · 近期新品"
+    },
+    {
+      "id": "techmeme",
+      "items": [
+        {
+          "meta": "来源列表未提供可核验发布日期",
+          "title": "OpenAI releases GPT-6.3 Astra, which it says meets the Critical threshold for Cybersecurity capabilities and the High threshold for AI Self-Improvement",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "meta": "来源列表未提供可核验发布日期",
+          "title": "Artificial Analysis says GPT-6.3 Astra ranks second on its Intelligence Index, a single point behind Claude Fable 5.2 at ~4x lower cost per task",
+          "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
+        },
+        {
+          "meta": "来源列表未提供可核验发布日期",
+          "title": "GPT-6.3 Astra matches 6.2 Astra's API rates at $8/1M input and $40/1M output tokens, with a 25% speed boost and 3x the usage for Plus, Pro, and Business users",
+          "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode"
+        },
+        {
+          "meta": "来源列表未提供可核验发布日期",
+          "title": "GPT-6.3 Astra introduces a persistent mode in Codex and the Responses API, which OpenAI says lets it work independently for hours, sometimes more than a day",
+          "url": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/"
+        },
+        {
+          "meta": "来源列表未提供可核验发布日期",
+          "title": "OpenAI says GPT-6.3 Astra can natively process audio and video together instead of as still images and transcripts, making video faster and cheaper to analyze",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+        }
+      ],
+      "kind": "links",
+      "title": "📰 Techmeme · 科技新闻聚合"
+    }
+  ],
+  "sources": [
+    {
+      "checkedAt": "2026-12-12T08:58:37+08:00",
+      "id": "github-trending",
+      "itemCount": 12,
+      "label": "📈 GitHub 今日 Trending",
+      "lastSuccessAt": "2026-12-12T08:58:37+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-12T08:58:37+08:00",
+      "id": "weekly-high-stars",
+      "itemCount": 10,
+      "label": "🌱 本周新建高星项目",
+      "lastSuccessAt": "2026-12-12T08:58:37+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-12T08:58:37+08:00",
+      "id": "hacker-news",
+      "itemCount": 6,
+      "label": "💬 Hacker News · 开发者热榜",
+      "lastSuccessAt": "2026-12-12T08:58:37+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-12T08:58:37+08:00",
+      "id": "arxiv",
+      "itemCount": 6,
+      "label": "🧪 arXiv · AI 最新论文",
+      "lastSuccessAt": "2026-12-12T08:58:37+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-12T08:58:37+08:00",
+      "id": "product-hunt",
+      "itemCount": 8,
+      "label": "🚀 Product Hunt · 近期新品",
+      "lastSuccessAt": "2026-12-12T08:58:37+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-12T08:58:37+08:00",
+      "id": "aihot",
+      "itemCount": 10,
+      "label": "🤖 aihot · AI 热点速递",
+      "lastSuccessAt": "2026-12-12T08:58:37+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-12T08:58:47+08:00",
+      "id": "techmeme",
+      "itemCount": 5,
+      "label": "📰 Techmeme · 科技新闻聚合",
+      "lastSuccessAt": "2026-12-12T08:58:47+08:00",
+      "message": "公开列表元数据；未提供日期的文章不推断发布时间。",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-12T08:58:19+08:00",
+      "id": "product-hunt-ranking",
+      "itemCount": 0,
+      "label": "🏆 Product Hunt · 热门产品 Top 10",
+      "lastSuccessAt": null,
+      "message": "来源要求验证，已停止该来源",
+      "status": "unavailable"
+    },
+    {
+      "checkedAt": "2026-12-12T08:50:32+08:00",
+      "id": "wechat-appso",
+      "itemCount": 0,
+      "label": "APPSO",
+      "lastSuccessAt": "2026-12-12T08:50:32+08:00",
+      "message": "今日未检出新文章",
+      "status": "empty"
+    },
+    {
+      "checkedAt": "2026-12-12T08:50:32+08:00",
+      "id": "wechat-kazike",
+      "itemCount": 0,
+      "label": "数字生命卡兹克",
+      "lastSuccessAt": "2026-12-12T08:50:32+08:00",
+      "message": "今日未检出新文章",
+      "status": "empty"
+    },
+    {
+      "checkedAt": "2026-12-12T08:50:32+08:00",
+      "id": "wechat-zhidx",
+      "itemCount": 0,
+      "label": "智东西",
+      "lastSuccessAt": "2026-12-12T08:50:32+08:00",
+      "message": "今日未检出新文章",
+      "status": "empty"
+    },
+    {
+      "checkedAt": "2026-12-12T08:50:32+08:00",
+      "id": "wechat-huashu",
+      "itemCount": 0,
+      "label": "花叔",
+      "lastSuccessAt": "2026-12-12T08:50:32+08:00",
+      "message": "今日未检出新文章",
+      "status": "empty"
+    }
+  ],
+  "tagline": "AI 和 IT 的无限可能",
+  "title": "xAIT 今日"
+}

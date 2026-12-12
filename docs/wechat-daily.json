@@ -2,17 +2,10 @@
   "accounts": [
     {
       "account": "APPSO",
-      "items": [
-        {
-          "badge": "今日",
-          "meta": "2026-12-11 · 采集时显示：45 分钟前 · 打开账号列表",
-          "title": "Claude创始人当选《时代》年度人物/曝DeepSeek拟申请科创板上市/小红书年度关键词「手搓」...",
-          "url": "https://www.jintiankansha.me/column/vkfaNCM6Dc"
-        }
-      ],
+      "items": [],
       "sourceUrl": "https://www.jintiankansha.me/column/vkfaNCM6Dc?type=recent",
-      "status": "今日 1 篇",
-      "statusTone": "fresh"
+      "status": "今日未检出新文章",
+      "statusTone": "quiet"
     },
     {
       "account": "数字生命卡兹克",
@@ -36,9 +29,9 @@
       "statusTone": "quiet"
     }
   ],
-  "capturedAt": "2026-12-11T08:45:01+08:00",
-  "date": "2026-12-11",
-  "generatedAt": "2026-12-11T08:46:29+08:00",
+  "capturedAt": "2026-12-12T08:50:32+08:00",
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T08:58:48+08:00",
   "schemaVersion": 1,
-  "sourcePolicy": "仅跟踪 APPSO、数字生命卡兹克、智东西、花叔；仅公开列表元数据，不使用后台阅读量。采集于 2026-12-11T08:45:01+08:00；相对时间以该采集时刻为准。"
+  "sourcePolicy": "仅跟踪 APPSO、数字生命卡兹克、智东西、花叔；仅公开列表元数据，不使用后台阅读量。采集于 2026-12-12T08:50:32+08:00；相对时间以该采集时刻为准。"
 }
