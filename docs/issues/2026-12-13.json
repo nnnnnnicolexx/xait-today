@@ -1,0 +1,627 @@
+{
+  "articles": [
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-13T08:45:25+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-169450903edabaadf56739fe",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-13T08:45:25+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-e2873abc79a934501605c0d4",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "zed-industries/gpui",
+      "url": "https://github.com/zed-industries/gpui"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-13T08:45:25+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-7fcfcecca94b176726d1a58c",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-13T08:45:25+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-c47b290e9872598ddf22807c",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-13T08:45:25+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-e6e1fb57a260228818f7fd40",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-13T08:45:25+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-c30b2952319d5f284fa99516",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-13T08:45:25+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-d595f9aef16348592a7a44c0",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-13T08:45:25+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-07380b3385b6d197dfa86562",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "CopilotKit/OpenBot",
+      "url": "https://github.com/CopilotKit/OpenBot"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-13T08:45:25+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-57bc631e8640ecd9d51b9032",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-13T08:45:25+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-311c1f3b46e6aede7f1f7c6f",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-13T08:45:25+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-02bd8913f67b786d5d76e08e",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "weave-os/router",
+      "url": "https://github.com/weave-os/router"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-13T08:45:25+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-40cf341f0fdb092d6d11d25a",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "twobirdsfly/Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-13T08:45:25+08:00",
+      "dateEvidence": "exact",
+      "id": "article-3d8af1b514a9f89b7780d583",
+      "publishedAt": "2026-12-12T21:00:02Z",
+      "sourceId": "hacker-news",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-13T08:45:25+08:00",
+      "dateEvidence": "exact",
+      "id": "article-469832af935dfe7be1136aca",
+      "publishedAt": "2026-12-10T18:59:59Z",
+      "sourceId": "arxiv",
+      "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+      "url": "https://arxiv.org/abs/2612.17347v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-13T08:45:25+08:00",
+      "dateEvidence": "exact",
+      "id": "article-8762a18b680a97a8b26383c2",
+      "publishedAt": "2026-12-10T18:59:33Z",
+      "sourceId": "arxiv",
+      "title": "Agentic Video Motion Editing with Point Tracks",
+      "url": "https://arxiv.org/abs/2612.17336v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-13T08:45:25+08:00",
+      "dateEvidence": "exact",
+      "id": "article-1cda4130809761e4e0161d1c",
+      "publishedAt": "2026-12-10T18:59:30Z",
+      "sourceId": "arxiv",
+      "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+      "url": "https://arxiv.org/abs/2612.17333v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-13T08:45:25+08:00",
+      "dateEvidence": "exact",
+      "id": "article-631b451bc06ba17536d7a0bc",
+      "publishedAt": "2026-12-10T18:58:48Z",
+      "sourceId": "arxiv",
+      "title": "Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans",
+      "url": "https://arxiv.org/abs/2612.17326v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-13T08:45:25+08:00",
+      "dateEvidence": "exact",
+      "id": "article-734acac38209dd1fef453100",
+      "publishedAt": "2026-12-10T18:58:45Z",
+      "sourceId": "arxiv",
+      "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
+      "url": "https://arxiv.org/abs/2612.17324v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-13T08:45:25+08:00",
+      "dateEvidence": "exact",
+      "id": "article-2d1e8be01219880e6a46d9ed",
+      "publishedAt": "2026-12-10T18:58:23Z",
+      "sourceId": "arxiv",
+      "title": "Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse",
+      "url": "https://arxiv.org/abs/2612.17322v1"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-13T08:45:25+08:00",
+      "dateEvidence": "exact",
+      "id": "article-a5ed6fac6a9ad03844989979",
+      "publishedAt": "2026-12-07T13:04:51-08:00",
+      "sourceId": "product-hunt",
+      "title": "Echoes",
+      "url": "https://www.producthunt.com/products/echoes-4"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-13T08:45:25+08:00",
+      "dateEvidence": "exact",
+      "id": "article-904d6f809933b4ba4e763f30",
+      "publishedAt": "2026-11-24T19:48:08-08:00",
+      "sourceId": "product-hunt",
+      "title": "Veinote",
+      "url": "https://www.producthunt.com/products/veinote"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-13T08:45:25+08:00",
+      "dateEvidence": "exact",
+      "id": "article-0eed5207032788faccd2563e",
+      "publishedAt": "2026-12-06T21:59:50-08:00",
+      "sourceId": "product-hunt",
+      "title": "Hipshot",
+      "url": "https://www.producthunt.com/products/hipshot"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-13T08:45:25+08:00",
+      "dateEvidence": "exact",
+      "id": "article-105d9d1fab63273bacd330f3",
+      "publishedAt": "2026-12-07T17:59:27-08:00",
+      "sourceId": "product-hunt",
+      "title": "ScreenRide for Tesla",
+      "url": "https://www.producthunt.com/products/screenride-for-tesla"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-13T08:45:25+08:00",
+      "dateEvidence": "exact",
+      "id": "article-2ad33ddc088c59e62b1e71a7",
+      "publishedAt": "2026-12-11T13:25:35-08:00",
+      "sourceId": "product-hunt",
+      "title": "GPT-6.3 Astra",
+      "url": "https://www.producthunt.com/products/openai"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-13T08:45:25+08:00",
+      "dateEvidence": "exact",
+      "id": "article-d896edb57b9bd339f01f1a33",
+      "publishedAt": "2026-12-10T17:56:00-08:00",
+      "sourceId": "product-hunt",
+      "title": "Weaver",
+      "url": "https://www.producthunt.com/products/weaver-5"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-13T08:45:25+08:00",
+      "dateEvidence": "exact",
+      "id": "article-f91aa0ee969d96ccadf00740",
+      "publishedAt": "2026-12-02T10:04:17-08:00",
+      "sourceId": "product-hunt",
+      "title": "Amazon Trainium3SR",
+      "url": "https://www.producthunt.com/products/amazon-trainium3sr"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-13T08:45:25+08:00",
+      "dateEvidence": "exact",
+      "id": "article-d57ff747acd4c3e4e0b2d0a4",
+      "publishedAt": "2026-12-07T07:08:51-08:00",
+      "sourceId": "product-hunt",
+      "title": "Zetdva",
+      "url": "https://www.producthunt.com/products/zetdva"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-13T08:45:27+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-3904e3f9093b0594a6c87887",
+      "publishedAt": null,
+      "sourceId": "techmeme",
+      "title": "Sources: Google, one of Mercor's largest customers, has suspended work with the company; a source adds the decision was not related to Mercor's China business",
+      "url": "http://www.forbes.com/sites/rashishrivastava/2026/12/11/google-pauses-work-with-ai-data-labeler-mercor/"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-13T08:45:27+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-4ef720796ebbe42d65e518da",
+      "publishedAt": null,
+      "sourceId": "techmeme",
+      "title": "Mercor denies selling reasoning “traces” of frontier US models to Chinese labs, and says it's winding down its China business, which is <1% of its revenue",
+      "url": "http://www.economist.com/business/2026/12/10/china-may-have-found-a-new-way-to-steal-american-ai"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-13T08:45:27+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-1c0eef43140b1e988d8caf62",
+      "publishedAt": null,
+      "sourceId": "techmeme",
+      "title": "Character.AI has collected data on 190M users since 2021, and 100M+ of them may be under 18, according to a bankruptcy court-appointed privacy watchdog",
+      "url": "https://www.reuters.com/legal/litigation/characterai-may-have-chat-data-over-100-million-young-users-watchdog-says-2026-12-11/"
+    }
+  ],
+  "date": "2026-12-13",
+  "edition": {
+    "windowEnd": "2026-12-13T08:45:00+08:00",
+    "windowStart": "2026-12-12T08:45:00+08:00"
+  },
+  "generatedAt": "2026-12-13T08:45:31+08:00",
+  "schemaVersion": 2,
+  "sections": [
+    {
+      "accounts": [
+        {
+          "items": [],
+          "name": "APPSO",
+          "sourceUrl": "https://www.jintiankansha.me/column/vkfaNCM6Dc?type=recent",
+          "status": "今日未检出新文章",
+          "statusTone": "quiet"
+        },
+        {
+          "items": [],
+          "name": "数字生命卡兹克",
+          "sourceUrl": "https://www.jintiankansha.com/column/euZCfLlKpL?type=recent",
+          "status": "今日未检出新文章",
+          "statusTone": "quiet"
+        },
+        {
+          "items": [],
+          "name": "智东西",
+          "sourceUrl": "https://www.jintiankansha.com/column/BmcmLZE1td?type=recent",
+          "status": "今日未检出新文章",
+          "statusTone": "quiet"
+        },
+        {
+          "items": [],
+          "name": "花叔",
+          "sourceUrl": "https://www.jintiankansha.com/column/4hWcR0mvAj?type=recent",
+          "status": "今日未检出新文章",
+          "statusTone": "quiet"
+        }
+      ],
+      "capturedAt": "2026-12-13T08:45:01+08:00",
+      "id": "wechat-daily-posts",
+      "kind": "wechat",
+      "overview": "仅跟踪 APPSO、数字生命卡兹克、智东西、花叔；仅公开列表元数据，不使用后台阅读量。采集于 2026-12-13T08:45:01+08:00；相对时间以该采集时刻为准。",
+      "title": "🟢 重点公众号 · 每日推文"
+    },
+    {
+      "columns": [
+        "仓库",
+        "语言",
+        "今日增长",
+        "简介"
+      ],
+      "id": "github-trending",
+      "kind": "table",
+      "rows": [
+        [
+          {
+            "text": "mksglu/context-mode",
+            "url": "https://github.com/mksglu/context-mode"
+          },
+          "JavaScript",
+          "1,274",
+          "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, "
+        ],
+        [
+          {
+            "text": "zed-industries/gpui",
+            "url": "https://github.com/zed-industries/gpui"
+          },
+          "Rust",
+          "649",
+          "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀"
+        ],
+        [
+          {
+            "text": "langbot-app/LangBot",
+            "url": "https://github.com/langbot-app/LangBot"
+          },
+          "Python",
+          "927",
+          "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Ma"
+        ],
+        [
+          {
+            "text": "BaaRai/ARTEX",
+            "url": "https://github.com/BaaRai/ARTEX"
+          },
+          "Go",
+          "1,090",
+          "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0."
+        ],
+        [
+          {
+            "text": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+            "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2"
+          },
+          "Lua",
+          "108",
+          "未提供"
+        ],
+        [
+          {
+            "text": "cloudflare/security-audit-skill",
+            "url": "https://github.com/cloudflare/security-audit-skill"
+          },
+          "JavaScript",
+          "1,416",
+          "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings"
+        ]
+      ],
+      "title": "📈 GitHub 今日 Trending"
+    },
+    {
+      "id": "hacker-news",
+      "items": [
+        {
+          "meta": "发布 2026-12-13 · 104 互动/积分 · 70 评论",
+          "title": "OpenAI reportedly sees major revenue slowdown",
+          "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98"
+        }
+      ],
+      "kind": "links",
+      "title": "💬 Hacker News · 开发者热榜"
+    },
+    {
+      "id": "arxiv",
+      "items": [
+        {
+          "meta": "发布 2026-12-11",
+          "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+          "url": "https://arxiv.org/abs/2612.17347v1"
+        },
+        {
+          "meta": "发布 2026-12-11",
+          "title": "Agentic Video Motion Editing with Point Tracks",
+          "url": "https://arxiv.org/abs/2612.17336v1"
+        },
+        {
+          "meta": "发布 2026-12-11",
+          "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+          "url": "https://arxiv.org/abs/2612.17333v1"
+        },
+        {
+          "meta": "发布 2026-12-11",
+          "title": "Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans",
+          "url": "https://arxiv.org/abs/2612.17326v1"
+        }
+      ],
+      "kind": "links",
+      "title": "🧪 arXiv · AI 最新论文"
+    },
+    {
+      "id": "product-hunt",
+      "items": [
+        {
+          "meta": "发布 2026-12-08",
+          "title": "Echoes",
+          "url": "https://www.producthunt.com/products/echoes-4"
+        },
+        {
+          "meta": "发布 2026-11-25",
+          "title": "Veinote",
+          "url": "https://www.producthunt.com/products/veinote"
+        },
+        {
+          "meta": "发布 2026-12-07",
+          "title": "Hipshot",
+          "url": "https://www.producthunt.com/products/hipshot"
+        },
+        {
+          "meta": "发布 2026-12-08",
+          "title": "ScreenRide for Tesla",
+          "url": "https://www.producthunt.com/products/screenride-for-tesla"
+        },
+        {
+          "meta": "发布 2026-12-12",
+          "title": "GPT-6.3 Astra",
+          "url": "https://www.producthunt.com/products/openai"
+        },
+        {
+          "meta": "发布 2026-12-11",
+          "title": "Weaver",
+          "url": "https://www.producthunt.com/products/weaver-5"
+        }
+      ],
+      "kind": "links",
+      "title": "🚀 Product Hunt · 近期新品"
+    },
+    {
+      "id": "techmeme",
+      "items": [
+        {
+          "meta": "来源列表未提供可核验发布日期",
+          "title": "Sources: Google, one of Mercor's largest customers, has suspended work with the company; a source adds the decision was not related to Mercor's China business",
+          "url": "http://www.forbes.com/sites/rashishrivastava/2026/12/11/google-pauses-work-with-ai-data-labeler-mercor/"
+        },
+        {
+          "meta": "来源列表未提供可核验发布日期",
+          "title": "Mercor denies selling reasoning “traces” of frontier US models to Chinese labs, and says it's winding down its China business, which is <1% of its revenue",
+          "url": "http://www.economist.com/business/2026/12/10/china-may-have-found-a-new-way-to-steal-american-ai"
+        },
+        {
+          "meta": "来源列表未提供可核验发布日期",
+          "title": "Character.AI has collected data on 190M users since 2021, and 100M+ of them may be under 18, according to a bankruptcy court-appointed privacy watchdog",
+          "url": "https://www.reuters.com/legal/litigation/characterai-may-have-chat-data-over-100-million-young-users-watchdog-says-2026-12-11/"
+        }
+      ],
+      "kind": "links",
+      "title": "📰 Techmeme · 科技新闻聚合"
+    }
+  ],
+  "sources": [
+    {
+      "checkedAt": "2026-12-13T08:45:25+08:00",
+      "id": "github-trending",
+      "itemCount": 12,
+      "label": "📈 GitHub 今日 Trending",
+      "lastSuccessAt": "2026-12-13T08:45:25+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-13T08:45:25+08:00",
+      "id": "weekly-high-stars",
+      "itemCount": 0,
+      "label": "🌱 本周新建高星项目",
+      "lastSuccessAt": null,
+      "message": "来源要求验证或限制访问，已停止该来源",
+      "status": "unavailable"
+    },
+    {
+      "checkedAt": "2026-12-13T08:45:25+08:00",
+      "id": "hacker-news",
+      "itemCount": 1,
+      "label": "💬 Hacker News · 开发者热榜",
+      "lastSuccessAt": "2026-12-13T08:45:25+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-13T08:45:25+08:00",
+      "id": "arxiv",
+      "itemCount": 6,
+      "label": "🧪 arXiv · AI 最新论文",
+      "lastSuccessAt": "2026-12-13T08:45:25+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-13T08:45:25+08:00",
+      "id": "product-hunt",
+      "itemCount": 8,
+      "label": "🚀 Product Hunt · 近期新品",
+      "lastSuccessAt": "2026-12-13T08:45:25+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-13T08:45:25+08:00",
+      "id": "aihot",
+      "itemCount": 10,
+      "label": "🤖 aihot · AI 热点速递",
+      "lastSuccessAt": "2026-12-13T08:45:25+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-13T08:45:27+08:00",
+      "id": "techmeme",
+      "itemCount": 3,
+      "label": "📰 Techmeme · 科技新闻聚合",
+      "lastSuccessAt": "2026-12-13T08:45:27+08:00",
+      "message": "公开列表元数据；未提供日期的文章不推断发布时间。",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-13T08:45:21+08:00",
+      "id": "product-hunt-ranking",
+      "itemCount": 0,
+      "label": "🏆 Product Hunt · 热门产品 Top 10",
+      "lastSuccessAt": null,
+      "message": "正常浏览器暂时无法访问官方榜单，已停止该来源",
+      "status": "unavailable"
+    },
+    {
+      "checkedAt": "2026-12-13T08:45:01+08:00",
+      "id": "wechat-appso",
+      "itemCount": 0,
+      "label": "APPSO",
+      "lastSuccessAt": "2026-12-13T08:45:01+08:00",
+      "message": "今日未检出新文章",
+      "status": "empty"
+    },
+    {
+      "checkedAt": "2026-12-13T08:45:01+08:00",
+      "id": "wechat-kazike",
+      "itemCount": 0,
+      "label": "数字生命卡兹克",
+      "lastSuccessAt": "2026-12-13T08:45:01+08:00",
+      "message": "今日未检出新文章",
+      "status": "empty"
+    },
+    {
+      "checkedAt": "2026-12-13T08:45:01+08:00",
+      "id": "wechat-zhidx",
+      "itemCount": 0,
+      "label": "智东西",
+      "lastSuccessAt": "2026-12-13T08:45:01+08:00",
+      "message": "今日未检出新文章",
+      "status": "empty"
+    },
+    {
+      "checkedAt": "2026-12-13T08:45:01+08:00",
+      "id": "wechat-huashu",
+      "itemCount": 0,
+      "label": "花叔",
+      "lastSuccessAt": "2026-12-13T08:45:01+08:00",
+      "message": "今日未检出新文章",
+      "status": "empty"
+    }
+  ],
+  "tagline": "AI 和 IT 的无限可能",
+  "title": "xAIT 今日"
+}
