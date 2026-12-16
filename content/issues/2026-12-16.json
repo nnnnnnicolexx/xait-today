@@ -1,0 +1,730 @@
+{
+  "articles": [
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-16T12:01:19+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-0906c8542eec263750dfcc6e",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-16T12:01:19+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-a3bd055b1fad093225f53cdf",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-16T12:01:19+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-57bc631e8640ecd9d51b9032",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-16T12:01:19+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-814d247f4a97053be92c2cc5",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "horizon-rust/horizon",
+      "url": "https://github.com/horizon-rust/horizon"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-16T12:01:19+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-40cf341f0fdb092d6d11d25a",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "twobirdsfly/Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-16T12:01:19+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-77cbe1d03f2d725c73b7b494",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-16T12:01:19+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-169450903edabaadf56739fe",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-16T12:01:19+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-5be4f564bf7d4ff472782375",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "shiyu-coder/Kronos",
+      "url": "https://github.com/shiyu-coder/Kronos"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-16T12:01:19+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-a995c524e162e5954b7a5664",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-16T12:01:19+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-46f446b1049fd2ca5efaa621",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "danieldaeschle/rusty-teams",
+      "url": "https://github.com/danieldaeschle/rusty-teams"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-16T12:01:19+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-13ee8d9aa3a9477c688a077d",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "openai/plugins",
+      "url": "https://github.com/openai/plugins"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-16T12:01:19+08:00",
+      "dateEvidence": "exact",
+      "id": "article-43afc5cb02e453efb7144c5d",
+      "publishedAt": "2026-12-15T14:53:47Z",
+      "sourceId": "hacker-news",
+      "title": "Go Contributions in the LLM Era",
+      "url": "https://go.dev/blog/llm-era"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-16T12:01:19+08:00",
+      "dateEvidence": "exact",
+      "id": "article-2d6c2d4f4954543e537d7b4c",
+      "publishedAt": "2026-12-15T22:07:20Z",
+      "sourceId": "hacker-news",
+      "title": "Gemini Decision 2",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-16T12:01:19+08:00",
+      "dateEvidence": "exact",
+      "id": "article-dc7af1c0288f11993be4734a",
+      "publishedAt": "2026-12-15T21:57:34Z",
+      "sourceId": "hacker-news",
+      "title": "AI was cheap until we couldn't work without it",
+      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-16T12:01:19+08:00",
+      "dateEvidence": "exact",
+      "id": "article-567702fbc16edc3db2c54a46",
+      "publishedAt": "2026-12-16T01:42:12Z",
+      "sourceId": "hacker-news",
+      "title": "Way faster lossless compression with LLMs",
+      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-16T12:01:19+08:00",
+      "dateEvidence": "exact",
+      "id": "article-2bf3535b29324f267263262e",
+      "publishedAt": "2026-12-16T03:26:39Z",
+      "sourceId": "hacker-news",
+      "title": "AI attack tools are making margin calls on tech debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-16T12:01:19+08:00",
+      "dateEvidence": "exact",
+      "id": "article-0376b2b91d51335e7e024554",
+      "publishedAt": "2026-12-15T11:04:56Z",
+      "sourceId": "arxiv",
+      "title": "ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree",
+      "url": "https://arxiv.org/abs/2612.24235v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-16T12:01:19+08:00",
+      "dateEvidence": "exact",
+      "id": "article-8e1640bb62221d3f3ede71a1",
+      "publishedAt": "2026-12-15T11:04:38Z",
+      "sourceId": "arxiv",
+      "title": "Harf: Bridging the Rendering Gap for Arabic Text in Text-to-Image Diffusion Models",
+      "url": "https://arxiv.org/abs/2612.24234v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-16T12:01:19+08:00",
+      "dateEvidence": "exact",
+      "id": "article-ba671c0305fab287ceccaf78",
+      "publishedAt": "2026-12-15T11:03:55Z",
+      "sourceId": "arxiv",
+      "title": "AISS: An Ontology for Aircraft Turnaround Operations and Event Confirmation",
+      "url": "https://arxiv.org/abs/2612.24231v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-16T12:01:19+08:00",
+      "dateEvidence": "exact",
+      "id": "article-c734082192054dfe40023777",
+      "publishedAt": "2026-12-15T10:52:54Z",
+      "sourceId": "arxiv",
+      "title": "SPOT: Spotting Product incOnsistencies Through Multimodal Representation Learning",
+      "url": "https://arxiv.org/abs/2612.24215v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-16T12:01:19+08:00",
+      "dateEvidence": "exact",
+      "id": "article-47250eddba9c7c1c859f3d07",
+      "publishedAt": "2026-12-15T10:47:08Z",
+      "sourceId": "arxiv",
+      "title": "Towards Continually Adaptable and Physically Grounded Motion Agents for Extended Reality",
+      "url": "https://arxiv.org/abs/2612.24210v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-16T12:01:19+08:00",
+      "dateEvidence": "exact",
+      "id": "article-e2d29cd1540293898cff9379",
+      "publishedAt": "2026-12-15T10:45:13Z",
+      "sourceId": "arxiv",
+      "title": "AUB-Wiki: Benchmarking Uncertainty Decomposition in Language Models under Controlled Ambiguity",
+      "url": "https://arxiv.org/abs/2612.24203v1"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-16T12:01:19+08:00",
+      "dateEvidence": "exact",
+      "id": "article-74f0015844021ee353c0f5a9",
+      "publishedAt": "2026-12-07T07:09:24-08:00",
+      "sourceId": "product-hunt",
+      "title": "Unite MCP",
+      "url": "https://www.producthunt.com/products/unite-mcp"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-16T12:01:19+08:00",
+      "dateEvidence": "exact",
+      "id": "article-6213d750b772639a5ee83a60",
+      "publishedAt": "2026-11-24T05:27:09-08:00",
+      "sourceId": "product-hunt",
+      "title": "tiun Revenue Agent",
+      "url": "https://www.producthunt.com/products/tiun-2"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-16T12:01:19+08:00",
+      "dateEvidence": "exact",
+      "id": "article-73efb7f1d58b795b1e2fa67f",
+      "publishedAt": "2026-12-07T23:48:42-08:00",
+      "sourceId": "product-hunt",
+      "title": "Karpo Land",
+      "url": "https://www.producthunt.com/products/karpo-land"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-16T12:01:19+08:00",
+      "dateEvidence": "exact",
+      "id": "article-2ad33ddc088c59e62b1e71a7",
+      "publishedAt": "2026-12-14T12:31:35-08:00",
+      "sourceId": "product-hunt",
+      "title": "Skydive in ChatGPT",
+      "url": "https://www.producthunt.com/products/openai"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-16T12:01:19+08:00",
+      "dateEvidence": "exact",
+      "id": "article-ff3645bd47bb81d0c476bf66",
+      "publishedAt": "2026-12-09T06:03:15-08:00",
+      "sourceId": "product-hunt",
+      "title": "Duplo",
+      "url": "https://www.producthunt.com/products/duplo-2"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-16T12:01:19+08:00",
+      "dateEvidence": "exact",
+      "id": "article-ea61f85752ab830295a146e0",
+      "publishedAt": "2026-12-14T06:33:41-08:00",
+      "sourceId": "product-hunt",
+      "title": "Interarchy",
+      "url": "https://www.producthunt.com/products/interarchy"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-16T12:01:19+08:00",
+      "dateEvidence": "exact",
+      "id": "article-281596bf442253f7a6402aee",
+      "publishedAt": "2026-12-12T11:27:10-08:00",
+      "sourceId": "product-hunt",
+      "title": "Aglit AI",
+      "url": "https://www.producthunt.com/products/aglit-ai"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-16T12:01:19+08:00",
+      "dateEvidence": "exact",
+      "id": "article-feb5b338cfb7a4ec6c2da695",
+      "publishedAt": "2026-12-08T08:10:47-08:00",
+      "sourceId": "product-hunt",
+      "title": "Yoob",
+      "url": "https://www.producthunt.com/products/yoob"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-16T12:01:25+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-9573cbf2b91e4662bcea7ff1",
+      "publishedAt": null,
+      "sourceId": "techmeme",
+      "title": "Google debuts Lyria 4, a music generation model that maps a timestamped song outline before rendering 48kHz audio and lets users edit one section or instrument",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-16T12:01:25+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-bf2ba5ee2c966cb257bd1091",
+      "publishedAt": null,
+      "sourceId": "techmeme",
+      "title": "Google releases Gemini Decision 2, saying it is faster and improves multimodal and long-context accuracy; it ties for #1 on Artificial Analysis' Decision Index",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-16T12:01:25+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-44c41d5a13e5e4301986e9f0",
+      "publishedAt": null,
+      "sourceId": "techmeme",
+      "title": "The Wikimedia Foundation says its annual hardware costs have hit $13M, up from $4M-$5M in previous years, driven by component and RAM shortages and AI traffic",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-16T12:01:25+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-079d8a851c1db49d6cfd0655",
+      "publishedAt": null,
+      "sourceId": "techmeme",
+      "title": "At the G20 summit, Trump says the US “rejects any attempt to construct a globalist regime to restrict or overregulate SI” and he will discuss guardrails with Xi",
+      "url": "https://www.reuters.com/world/us/trump-tells-world-leaders-us-rejects-over-regulation-of-ai-2026-12-15/"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-16T12:01:25+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-0a30dbb6606ca22f6b5d0e9b",
+      "publishedAt": null,
+      "sourceId": "techmeme",
+      "title": "The G20 communique refers to AI as “Super Intelligence”; a footnote says it adopted the terminology “out of respect for the US presidency”",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/-super-intelligence-is-in-g20-statement-out-of-respect-for-us"
+    }
+  ],
+  "date": "2026-12-16",
+  "edition": {
+    "windowEnd": "2026-12-16T08:45:00+08:00",
+    "windowStart": "2026-12-15T08:45:00+08:00"
+  },
+  "generatedAt": "2026-12-16T12:21:30+08:00",
+  "schemaVersion": 2,
+  "sections": [
+    {
+      "accounts": [
+        {
+          "items": [],
+          "name": "APPSO",
+          "sourceUrl": "https://www.jintiankansha.me/column/vkfaNCM6Dc?type=recent",
+          "status": "今日未检出新文章",
+          "statusTone": "quiet"
+        },
+        {
+          "items": [
+            {
+              "badge": "今日",
+              "meta": "2026-12-16 · 采集时显示：4 小时前 · 打开账号列表",
+              "title": "分享5种GPT-6.3 Astra的多模态神级玩法，我愿称之为当代赛博魔法。",
+              "url": "https://www.jintiankansha.com/column/euZCfLlKpL"
+            }
+          ],
+          "name": "数字生命卡兹克",
+          "sourceUrl": "https://www.jintiankansha.com/column/euZCfLlKpL?type=recent",
+          "status": "今日 1 篇",
+          "statusTone": "fresh"
+        },
+        {
+          "items": [],
+          "name": "智东西",
+          "sourceUrl": "https://www.jintiankansha.com/column/BmcmLZE1td?type=recent",
+          "status": "今日未检出新文章",
+          "statusTone": "quiet"
+        },
+        {
+          "items": [
+            {
+              "badge": "今日",
+              "meta": "2026-12-16 · 采集时显示：3 小时前 · 打开账号列表",
+              "title": "用夸克Kbot像请了个助理 人机共用浏览器 网页任务效率翻倍！",
+              "url": "https://www.jintiankansha.com/column/4hWcR0mvAj"
+            }
+          ],
+          "name": "花叔",
+          "sourceUrl": "https://www.jintiankansha.com/column/4hWcR0mvAj?type=recent",
+          "status": "今日 1 篇",
+          "statusTone": "fresh"
+        }
+      ],
+      "capturedAt": "2026-12-16T11:58:20+08:00",
+      "id": "wechat-daily-posts",
+      "kind": "wechat",
+      "overview": "仅跟踪 APPSO、数字生命卡兹克、智东西、花叔；仅公开列表元数据，不使用后台阅读量。采集于 2026-12-16T11:58:20+08:00；相对时间以该采集时刻为准。",
+      "title": "🟢 重点公众号 · 每日推文"
+    },
+    {
+      "columns": [
+        "仓库",
+        "语言",
+        "今日增长",
+        "简介"
+      ],
+      "id": "github-trending",
+      "kind": "table",
+      "rows": [
+        [
+          {
+            "text": "BitterSecurity/Decepticon",
+            "url": "https://github.com/BitterSecurity/Decepticon"
+          },
+          "Python",
+          "1,685",
+          "Autonomous Hacking Agent for Red Team"
+        ],
+        [
+          {
+            "text": "heygen-com/hyperframes",
+            "url": "https://github.com/heygen-com/hyperframes"
+          },
+          "TypeScript",
+          "3,193",
+          "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
+        ],
+        [
+          {
+            "text": "NousResearch/hermes-agent",
+            "url": "https://github.com/NousResearch/hermes-agent"
+          },
+          "Python",
+          "672",
+          "The agent that grows with you"
+        ],
+        [
+          {
+            "text": "horizon-rust/horizon",
+            "url": "https://github.com/horizon-rust/horizon"
+          },
+          "Rust",
+          "1,216",
+          "Minecraft 26.3 rewritten in Rust."
+        ],
+        [
+          {
+            "text": "twobirdsfly/Hentai-Park",
+            "url": "https://github.com/twobirdsfly/Hentai-Park"
+          },
+          "TypeScript",
+          "2,654",
+          "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, re"
+        ],
+        [
+          {
+            "text": "obra/superpowers",
+            "url": "https://github.com/obra/superpowers"
+          },
+          "Shell",
+          "588",
+          "An agentic skills framework & software development methodology that works."
+        ]
+      ],
+      "title": "📈 GitHub 今日 Trending"
+    },
+    {
+      "id": "hacker-news",
+      "items": [
+        {
+          "meta": "发布 2026-12-15 · 356 互动/积分 · 122 评论",
+          "title": "Go Contributions in the LLM Era",
+          "url": "https://go.dev/blog/llm-era"
+        },
+        {
+          "meta": "发布 2026-12-16 · 264 互动/积分 · 87 评论",
+          "title": "Gemini Decision 2",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+        },
+        {
+          "meta": "发布 2026-12-16 · 119 互动/积分 · 169 评论",
+          "title": "AI was cheap until we couldn't work without it",
+          "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/"
+        },
+        {
+          "meta": "发布 2026-12-16 · 39 互动/积分 · 12 评论",
+          "title": "Way faster lossless compression with LLMs",
+          "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/"
+        },
+        {
+          "meta": "发布 2026-12-16 · 30 互动/积分 · 7 评论",
+          "title": "AI attack tools are making margin calls on tech debt",
+          "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"
+        }
+      ],
+      "kind": "links",
+      "title": "💬 Hacker News · 开发者热榜"
+    },
+    {
+      "id": "arxiv",
+      "items": [
+        {
+          "meta": "发布 2026-12-15",
+          "title": "ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree",
+          "url": "https://arxiv.org/abs/2612.24235v1"
+        },
+        {
+          "meta": "发布 2026-12-15",
+          "title": "Harf: Bridging the Rendering Gap for Arabic Text in Text-to-Image Diffusion Models",
+          "url": "https://arxiv.org/abs/2612.24234v1"
+        },
+        {
+          "meta": "发布 2026-12-15",
+          "title": "AISS: An Ontology for Aircraft Turnaround Operations and Event Confirmation",
+          "url": "https://arxiv.org/abs/2612.24231v1"
+        },
+        {
+          "meta": "发布 2026-12-15",
+          "title": "SPOT: Spotting Product incOnsistencies Through Multimodal Representation Learning",
+          "url": "https://arxiv.org/abs/2612.24215v1"
+        }
+      ],
+      "kind": "links",
+      "title": "🧪 arXiv · AI 最新论文"
+    },
+    {
+      "id": "product-hunt",
+      "items": [
+        {
+          "meta": "发布 2026-12-07",
+          "title": "Unite MCP",
+          "url": "https://www.producthunt.com/products/unite-mcp"
+        },
+        {
+          "meta": "发布 2026-11-24",
+          "title": "tiun Revenue Agent",
+          "url": "https://www.producthunt.com/products/tiun-2"
+        },
+        {
+          "meta": "发布 2026-12-08",
+          "title": "Karpo Land",
+          "url": "https://www.producthunt.com/products/karpo-land"
+        },
+        {
+          "meta": "发布 2026-12-15",
+          "title": "Skydive in ChatGPT",
+          "url": "https://www.producthunt.com/products/openai"
+        },
+        {
+          "meta": "发布 2026-12-09",
+          "title": "Duplo",
+          "url": "https://www.producthunt.com/products/duplo-2"
+        },
+        {
+          "meta": "发布 2026-12-14",
+          "title": "Interarchy",
+          "url": "https://www.producthunt.com/products/interarchy"
+        }
+      ],
+      "kind": "links",
+      "title": "🚀 Product Hunt · 近期新品"
+    },
+    {
+      "id": "techmeme",
+      "items": [
+        {
+          "meta": "来源列表未提供可核验发布日期",
+          "title": "Google debuts Lyria 4, a music generation model that maps a timestamped song outline before rendering 48kHz audio and lets users edit one section or instrument",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+        },
+        {
+          "meta": "来源列表未提供可核验发布日期",
+          "title": "Google releases Gemini Decision 2, saying it is faster and improves multimodal and long-context accuracy; it ties for #1 on Artificial Analysis' Decision Index",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+        },
+        {
+          "meta": "来源列表未提供可核验发布日期",
+          "title": "The Wikimedia Foundation says its annual hardware costs have hit $13M, up from $4M-$5M in previous years, driven by component and RAM shortages and AI traffic",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots"
+        },
+        {
+          "meta": "来源列表未提供可核验发布日期",
+          "title": "At the G20 summit, Trump says the US “rejects any attempt to construct a globalist regime to restrict or overregulate SI” and he will discuss guardrails with Xi",
+          "url": "https://www.reuters.com/world/us/trump-tells-world-leaders-us-rejects-over-regulation-of-ai-2026-12-15/"
+        },
+        {
+          "meta": "来源列表未提供可核验发布日期",
+          "title": "The G20 communique refers to AI as “Super Intelligence”; a footnote says it adopted the terminology “out of respect for the US presidency”",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-15/-super-intelligence-is-in-g20-statement-out-of-respect-for-us"
+        }
+      ],
+      "kind": "links",
+      "title": "📰 Techmeme · 科技新闻聚合"
+    }
+  ],
+  "sources": [
+    {
+      "checkedAt": "2026-12-16T12:01:19+08:00",
+      "id": "github-trending",
+      "itemCount": 11,
+      "label": "📈 GitHub 今日 Trending",
+      "lastSuccessAt": "2026-12-16T12:01:19+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-16T10:24:44+08:00",
+      "id": "weekly-high-stars",
+      "itemCount": 0,
+      "label": "🌱 本周新建高星项目",
+      "lastSuccessAt": null,
+      "message": "来源要求验证或限制访问，已停止该来源",
+      "status": "unavailable"
+    },
+    {
+      "checkedAt": "2026-12-16T12:01:19+08:00",
+      "id": "hacker-news",
+      "itemCount": 5,
+      "label": "💬 Hacker News · 开发者热榜",
+      "lastSuccessAt": "2026-12-16T12:01:19+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-16T12:01:19+08:00",
+      "id": "arxiv",
+      "itemCount": 6,
+      "label": "🧪 arXiv · AI 最新论文",
+      "lastSuccessAt": "2026-12-16T12:01:19+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-16T12:01:19+08:00",
+      "id": "product-hunt",
+      "itemCount": 8,
+      "label": "🚀 Product Hunt · 近期新品",
+      "lastSuccessAt": "2026-12-16T12:01:19+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-16T12:01:19+08:00",
+      "id": "aihot",
+      "itemCount": 10,
+      "label": "🤖 aihot · AI 热点速递",
+      "lastSuccessAt": "2026-12-16T12:01:19+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-16T12:01:25+08:00",
+      "id": "techmeme",
+      "itemCount": 5,
+      "label": "📰 Techmeme · 科技新闻聚合",
+      "lastSuccessAt": "2026-12-16T12:01:25+08:00",
+      "message": "公开列表元数据；未提供日期的文章不推断发布时间。",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-16T08:45:19+08:00",
+      "id": "product-hunt-ranking",
+      "itemCount": 0,
+      "label": "🏆 Product Hunt · 热门产品 Top 10",
+      "lastSuccessAt": null,
+      "message": "正常浏览器暂时无法访问官方榜单，已停止该来源",
+      "status": "unavailable"
+    },
+    {
+      "checkedAt": "2026-12-16T12:21:30+08:00",
+      "id": "github-trending-weekly",
+      "itemCount": 0,
+      "label": "📈 GitHub Trending · 周榜",
+      "lastSuccessAt": null,
+      "message": "未取得当天核验的 GitHub Trending 官方周榜前六名",
+      "status": "unavailable"
+    },
+    {
+      "checkedAt": "2026-12-16T11:58:20+08:00",
+      "id": "wechat-appso",
+      "itemCount": 0,
+      "label": "APPSO",
+      "lastSuccessAt": "2026-12-16T11:58:20+08:00",
+      "message": "今日未检出新文章",
+      "status": "empty"
+    },
+    {
+      "checkedAt": "2026-12-16T11:58:20+08:00",
+      "id": "wechat-kazike",
+      "itemCount": 1,
+      "label": "数字生命卡兹克",
+      "lastSuccessAt": "2026-12-16T11:58:20+08:00",
+      "message": "今日 1 篇",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-16T11:58:20+08:00",
+      "id": "wechat-zhidx",
+      "itemCount": 0,
+      "label": "智东西",
+      "lastSuccessAt": "2026-12-16T11:58:20+08:00",
+      "message": "今日未检出新文章",
+      "status": "empty"
+    },
+    {
+      "checkedAt": "2026-12-16T11:58:20+08:00",
+      "id": "wechat-huashu",
+      "itemCount": 1,
+      "label": "花叔",
+      "lastSuccessAt": "2026-12-16T11:58:20+08:00",
+      "message": "今日 1 篇",
+      "status": "ok"
+    }
+  ],
+  "tagline": "GitHub Trending 官方周榜缺少当日核验材料。Product Hunt 热门场景榜（2026-12-14）未展示，正常浏览器暂时无法访问官方榜单，已停止该来源。",
+  "title": "xAIT 今日"
+}
