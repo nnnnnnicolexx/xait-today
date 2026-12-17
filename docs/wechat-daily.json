@@ -9,17 +9,10 @@
     },
     {
       "account": "数字生命卡兹克",
-      "items": [
-        {
-          "badge": "今日",
-          "meta": "2026-12-16 · 采集时显示：4 小时前 · 打开账号列表",
-          "title": "分享5种GPT-6.3 Astra的多模态神级玩法，我愿称之为当代赛博魔法。",
-          "url": "https://www.jintiankansha.com/column/euZCfLlKpL"
-        }
-      ],
+      "items": [],
       "sourceUrl": "https://www.jintiankansha.com/column/euZCfLlKpL?type=recent",
-      "status": "今日 1 篇",
-      "statusTone": "fresh"
+      "status": "今日未检出新文章",
+      "statusTone": "quiet"
     },
     {
       "account": "智东西",
@@ -30,22 +23,15 @@
     },
     {
       "account": "花叔",
-      "items": [
-        {
-          "badge": "今日",
-          "meta": "2026-12-16 · 采集时显示：3 小时前 · 打开账号列表",
-          "title": "用夸克Kbot像请了个助理 人机共用浏览器 网页任务效率翻倍！",
-          "url": "https://www.jintiankansha.com/column/4hWcR0mvAj"
-        }
-      ],
+      "items": [],
       "sourceUrl": "https://www.jintiankansha.com/column/4hWcR0mvAj?type=recent",
-      "status": "今日 1 篇",
-      "statusTone": "fresh"
+      "status": "今日未检出新文章",
+      "statusTone": "quiet"
     }
   ],
-  "capturedAt": "2026-12-16T11:58:20+08:00",
-  "date": "2026-12-16",
-  "generatedAt": "2026-12-16T12:21:30+08:00",
+  "capturedAt": "2026-12-17T09:44:05+08:00",
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T09:50:44+08:00",
   "schemaVersion": 1,
-  "sourcePolicy": "仅跟踪 APPSO、数字生命卡兹克、智东西、花叔；仅公开列表元数据，不使用后台阅读量。采集于 2026-12-16T11:58:20+08:00；相对时间以该采集时刻为准。"
+  "sourcePolicy": "仅跟踪 APPSO、数字生命卡兹克、智东西、花叔；仅公开列表元数据，不使用后台阅读量。采集于 2026-12-17T09:44:05+08:00；相对时间以该采集时刻为准。"
 }
