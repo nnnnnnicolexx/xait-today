@@ -1,0 +1,863 @@
+{
+  "articles": [
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-19T08:52:16+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-a995c524e162e5954b7a5664",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-19T08:52:16+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-1feb5e249cd27d1bedc9d99c",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-19T08:52:16+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-13ee8d9aa3a9477c688a077d",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "openai/plugins",
+      "url": "https://github.com/openai/plugins"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-19T08:52:16+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-40e10c59695708b8ce99649a",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "php/php-src",
+      "url": "https://github.com/php/php-src"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-19T08:52:16+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-8936e9f62876ff4a58671cb5",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-19T08:52:16+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-2e48a81e01c864ac5d65a55f",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "commaai/openpilot",
+      "url": "https://github.com/commaai/openpilot"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-19T08:52:16+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-e17b7e2df1ac722e0f042cea",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-19T08:52:16+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-77cbe1d03f2d725c73b7b494",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-19T08:52:16+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-79fb335d5481f4a14226b5a4",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "unitycatalog/unitycatalog",
+      "url": "https://github.com/unitycatalog/unitycatalog"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-19T08:52:16+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-30c65d70b69c9caaab12371b",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-19T08:52:16+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-77a1ca723ca743d67bba9241",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "aquasecurity/trivy",
+      "url": "https://github.com/aquasecurity/trivy"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-19T08:52:16+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-aeb16e099606ad0de8d774bb",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "vllm-project/vllm-ascend",
+      "url": "https://github.com/vllm-project/vllm-ascend"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-19T08:52:16+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-4dccd95b633c1a731a26a023",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-19T08:52:16+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-a59892e318f5291584b35f60",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "anthropics/rattle",
+      "url": "https://github.com/anthropics/rattle"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-19T08:52:16+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-bfdcb502eeb39b1fcf9d21ca",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "saadkamal/opensky",
+      "url": "https://github.com/saadkamal/opensky"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-19T08:52:16+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-f6e759b638321ca8549b4223",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "lymvista/DeskDive",
+      "url": "https://github.com/lymvista/DeskDive"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-19T08:52:16+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-e0c9bb7663ce9da36f39fbcf",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "jonathanmuller/NoModem",
+      "url": "https://github.com/jonathanmuller/NoModem"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-19T08:52:16+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-429814e04f6e3fefe0306557",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "azakhary/humanoit",
+      "url": "https://github.com/azakhary/humanoit"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-19T08:52:16+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-41630bc91e2c145c218478d7",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "SirilLM/siri-llm",
+      "url": "https://github.com/SirilLM/siri-llm"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-19T08:52:16+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-812ac1d472897e2e7d5593fd",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "nexu-io/opentv",
+      "url": "https://github.com/nexu-io/opentv"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-19T08:52:16+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-36cc9a7fef393a2fc96bc9ac",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "cayden970207/nb3-pixel-character-craft",
+      "url": "https://github.com/cayden970207/nb3-pixel-character-craft"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-19T08:52:16+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-b6eb462176e465c3b669d14c",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "51bodila/101-percent-of-astra-6.3",
+      "url": "https://github.com/51bodila/101-percent-of-astra-6.3"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-19T08:52:16+08:00",
+      "dateEvidence": "exact",
+      "id": "article-bcb803b2fb323fac9a60d399",
+      "publishedAt": "2026-12-18T16:33:12Z",
+      "sourceId": "hacker-news",
+      "title": "Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-19T08:52:16+08:00",
+      "dateEvidence": "exact",
+      "id": "article-dae8a8fe2f00c80d9ff1500a",
+      "publishedAt": "2026-12-18T08:44:07Z",
+      "sourceId": "hacker-news",
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "url": "https://hamel.dev/blog/posts/benchmarks/"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-19T08:52:16+08:00",
+      "dateEvidence": "exact",
+      "id": "article-df9c52c9ba5bb9680b5d3c58",
+      "publishedAt": "2026-12-18T16:59:32Z",
+      "sourceId": "hacker-news",
+      "title": "Ask HN: What is the point of LICENCE in the AI age?",
+      "url": "https://news.ycombinator.com/item?id=50954030"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-19T08:52:16+08:00",
+      "dateEvidence": "exact",
+      "id": "article-b8fe4505f67cf80e5fa7b365",
+      "publishedAt": "2026-12-17T18:59:59Z",
+      "sourceId": "arxiv",
+      "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
+      "url": "https://arxiv.org/abs/2612.29450v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-19T08:52:16+08:00",
+      "dateEvidence": "exact",
+      "id": "article-08336f7045abe15765f69b1a",
+      "publishedAt": "2026-12-17T18:59:57Z",
+      "sourceId": "arxiv",
+      "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+      "url": "https://arxiv.org/abs/2612.29444v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-19T08:52:16+08:00",
+      "dateEvidence": "exact",
+      "id": "article-8296e9470f8ef6245b15224c",
+      "publishedAt": "2026-12-17T18:59:35Z",
+      "sourceId": "arxiv",
+      "title": "Joint Discrete Diffusion",
+      "url": "https://arxiv.org/abs/2612.29437v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-19T08:52:16+08:00",
+      "dateEvidence": "exact",
+      "id": "article-b52e12e04141109052ee2af8",
+      "publishedAt": "2026-12-17T18:58:00Z",
+      "sourceId": "arxiv",
+      "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+      "url": "https://arxiv.org/abs/2612.29424v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-19T08:52:16+08:00",
+      "dateEvidence": "exact",
+      "id": "article-948ba864ab33f724d3775e22",
+      "publishedAt": "2026-12-17T18:57:40Z",
+      "sourceId": "arxiv",
+      "title": "Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding",
+      "url": "https://arxiv.org/abs/2612.29421v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-19T08:52:16+08:00",
+      "dateEvidence": "exact",
+      "id": "article-15cb155abbaad3345d8cf7d7",
+      "publishedAt": "2026-12-17T18:56:59Z",
+      "sourceId": "arxiv",
+      "title": "Executable annotations of SAE features",
+      "url": "https://arxiv.org/abs/2612.29416v1"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-19T08:52:16+08:00",
+      "dateEvidence": "exact",
+      "id": "article-6995bee3d1bd9d7511ab45c0",
+      "publishedAt": "2026-12-17T06:27:12-08:00",
+      "sourceId": "product-hunt",
+      "title": "ulpaso",
+      "url": "https://www.producthunt.com/products/ulpaso-2"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-19T08:52:16+08:00",
+      "dateEvidence": "exact",
+      "id": "article-46999b57a8d31a6683ead62e",
+      "publishedAt": "2026-12-17T14:35:20-08:00",
+      "sourceId": "product-hunt",
+      "title": "Cubicles",
+      "url": "https://www.producthunt.com/products/cubicles-lol"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-19T08:52:16+08:00",
+      "dateEvidence": "exact",
+      "id": "article-bf5a8ac2c6546fbdd05828f8",
+      "publishedAt": "2026-12-17T18:10:14-08:00",
+      "sourceId": "product-hunt",
+      "title": "Revolte 2.0",
+      "url": "https://www.producthunt.com/products/revolte"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-19T08:52:16+08:00",
+      "dateEvidence": "exact",
+      "id": "article-140595fb8f2c74cd59274ac6",
+      "publishedAt": "2026-12-15T20:57:09-08:00",
+      "sourceId": "product-hunt",
+      "title": "B8Grid",
+      "url": "https://www.producthunt.com/products/b8grid"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-19T08:52:16+08:00",
+      "dateEvidence": "exact",
+      "id": "article-8b8b32c2d1db9a743c9e0cd5",
+      "publishedAt": "2026-12-17T05:48:13-08:00",
+      "sourceId": "product-hunt",
+      "title": "Inflow AI",
+      "url": "https://www.producthunt.com/products/meridian-16"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-19T08:52:16+08:00",
+      "dateEvidence": "exact",
+      "id": "article-240db89795fda9f6d9ae5c98",
+      "publishedAt": "2026-12-02T21:42:35-08:00",
+      "sourceId": "product-hunt",
+      "title": "Hintora",
+      "url": "https://www.producthunt.com/products/hintora"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-19T08:52:16+08:00",
+      "dateEvidence": "exact",
+      "id": "article-0a05477c4a54b8dcb57f95fd",
+      "publishedAt": "2026-12-16T05:17:06-08:00",
+      "sourceId": "product-hunt",
+      "title": "Gesit",
+      "url": "https://www.producthunt.com/products/gesit"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-19T08:52:16+08:00",
+      "dateEvidence": "exact",
+      "id": "article-29a07f7a249788e7c75829f7",
+      "publishedAt": "2026-12-17T18:41:46-08:00",
+      "sourceId": "product-hunt",
+      "title": "Drift: One Life",
+      "url": "https://www.producthunt.com/products/drift-one-life"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-19T08:52:18+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-423eeb396cc542fc5ce10b57",
+      "publishedAt": null,
+      "sourceId": "techmeme",
+      "title": "Google unveils Gemini Helium for high-volume workloads and complex tasks, saying it matches Hydrogen's top intelligence score with 40%+ fewer output tokens",
+      "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-19T08:52:18+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-cbffc8c206273517dd72e196",
+      "publishedAt": null,
+      "sourceId": "techmeme",
+      "title": "Gemini Helium costs $1.50/1M input and $7.50/1M output tokens, the same as Hydrogen; it is available in the Gemini app and API, AI Studio, Antigravity, and more",
+      "url": "https://www.thedeepview.com/articles/google-s-helium-brings-upgrades-to-everyday-ai"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-19T08:52:18+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-84e5f0045baab27e01b22d85",
+      "publishedAt": null,
+      "sourceId": "techmeme",
+      "title": "Artificial Analysis says Gemini Helium matches Claude Opus 5.5 on the Intelligence Index at ~32% of Opus's Cost per Task, scoring 5 points ahead of Hydrogen",
+      "url": "https://artificialanalysis.ai/articles/gemini-helium"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-19T08:52:18+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-67b1f2d14bb33850322f38c6",
+      "publishedAt": null,
+      "sourceId": "techmeme",
+      "title": "OpenAI launches GPT-Live-1.2, a voice model with native full-duplex video, letting it listen, speak, and see at the same time, in ChatGPT and the API",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-19T08:52:18+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-820bbe549d81cfc95c7c0c98",
+      "publishedAt": null,
+      "sourceId": "techmeme",
+      "title": "OpenAI says GPT-Live-1.2 powers live video and screen sharing in ChatGPT Plus, Pro, Business, and Enterprise, as well as voice in Codex and calls with Dots",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+    }
+  ],
+  "date": "2026-12-19",
+  "edition": {
+    "windowEnd": "2026-12-19T08:45:00+08:00",
+    "windowStart": "2026-12-18T08:45:00+08:00"
+  },
+  "generatedAt": "2026-12-19T08:52:19+08:00",
+  "schemaVersion": 2,
+  "sections": [
+    {
+      "accounts": [
+        {
+          "items": [],
+          "name": "APPSO",
+          "sourceUrl": "https://www.jintiankansha.me/column/vkfaNCM6Dc?type=recent",
+          "status": "今日未检出新文章",
+          "statusTone": "quiet"
+        },
+        {
+          "items": [],
+          "name": "数字生命卡兹克",
+          "sourceUrl": "https://www.jintiankansha.com/column/euZCfLlKpL?type=recent",
+          "status": "今日未检出新文章",
+          "statusTone": "quiet"
+        },
+        {
+          "items": [],
+          "name": "智东西",
+          "sourceUrl": "https://www.jintiankansha.com/column/BmcmLZE1td?type=recent",
+          "status": "今日未检出新文章",
+          "statusTone": "quiet"
+        },
+        {
+          "items": [],
+          "name": "花叔",
+          "sourceUrl": "https://www.jintiankansha.com/column/4hWcR0mvAj?type=recent",
+          "status": "今日未检出新文章",
+          "statusTone": "quiet"
+        }
+      ],
+      "capturedAt": "2026-12-19T08:50:05+08:00",
+      "id": "wechat-daily-posts",
+      "kind": "wechat",
+      "overview": "仅跟踪 APPSO、数字生命卡兹克、智东西、花叔；仅公开列表元数据，不使用后台阅读量。采集于 2026-12-19T08:50:05+08:00；相对时间以该采集时刻为准。",
+      "title": "🟢 重点公众号 · 每日推文"
+    },
+    {
+      "columns": [
+        "仓库",
+        "语言",
+        "今日增长",
+        "简介"
+      ],
+      "id": "github-trending",
+      "kind": "table",
+      "rows": [
+        [
+          {
+            "text": "mattpocock/skills",
+            "url": "https://github.com/mattpocock/skills"
+          },
+          "Shell",
+          "1,243",
+          "Skills for Real Engineers. Straight from my .agents directory."
+        ],
+        [
+          {
+            "text": "Leonxlnx/cinetic",
+            "url": "https://github.com/Leonxlnx/cinetic"
+          },
+          "TypeScript",
+          "677",
+          "Cinematic launch films and motion design from code, directed by your coding agent."
+        ],
+        [
+          {
+            "text": "openai/plugins",
+            "url": "https://github.com/openai/plugins"
+          },
+          "JavaScript",
+          "1,136",
+          "OpenAI Plugins"
+        ],
+        [
+          {
+            "text": "php/php-src",
+            "url": "https://github.com/php/php-src"
+          },
+          "C",
+          "24",
+          "The PHP Interpreter"
+        ],
+        [
+          {
+            "text": "google-gemini/gemini-skills",
+            "url": "https://github.com/google-gemini/gemini-skills"
+          },
+          "Python",
+          "718",
+          "Skills for the Gemini API, SDK and model/agent interactions"
+        ],
+        [
+          {
+            "text": "commaai/openpilot",
+            "url": "https://github.com/commaai/openpilot"
+          },
+          "Python",
+          "719",
+          "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars."
+        ]
+      ],
+      "title": "📈 GitHub 今日 Trending"
+    },
+    {
+      "columns": [
+        "仓库",
+        "语言",
+        "Star",
+        "简介"
+      ],
+      "id": "weekly-high-stars",
+      "kind": "table",
+      "rows": [
+        [
+          {
+            "text": "walidboulanouar/freefall",
+            "url": "https://github.com/walidboulanouar/freefall"
+          },
+          "Python",
+          "30661",
+          "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model."
+        ],
+        [
+          {
+            "text": "anthropics/rattle",
+            "url": "https://github.com/anthropics/rattle"
+          },
+          "Rust",
+          "8630",
+          "未提供"
+        ],
+        [
+          {
+            "text": "saadkamal/opensky",
+            "url": "https://github.com/saadkamal/opensky"
+          },
+          "JavaScript",
+          "5686",
+          "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and W"
+        ],
+        [
+          {
+            "text": "lymvista/DeskDive",
+            "url": "https://github.com/lymvista/DeskDive"
+          },
+          "Rust",
+          "3313",
+          "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP."
+        ],
+        [
+          {
+            "text": "jonathanmuller/NoModem",
+            "url": "https://github.com/jonathanmuller/NoModem"
+          },
+          "C",
+          "2401",
+          "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell sc"
+        ],
+        [
+          {
+            "text": "azakhary/humanoit",
+            "url": "https://github.com/azakhary/humanoit"
+          },
+          "JavaScript",
+          "2193",
+          "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation."
+        ]
+      ],
+      "title": "🌱 本周新建高星项目"
+    },
+    {
+      "id": "hacker-news",
+      "items": [
+        {
+          "meta": "发布 2026-12-19 · 596 互动/积分 · 478 评论",
+          "title": "Gemini Helium",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+        },
+        {
+          "meta": "发布 2026-12-18 · 473 互动/积分 · 174 评论",
+          "title": "Lies, Damned Lies, and AI Benchmarks",
+          "url": "https://hamel.dev/blog/posts/benchmarks/"
+        },
+        {
+          "meta": "发布 2026-12-19 · 135 互动/积分 · 202 评论",
+          "title": "Ask HN: What is the point of LICENCE in the AI age?",
+          "url": "https://news.ycombinator.com/item?id=50954030"
+        }
+      ],
+      "kind": "links",
+      "title": "💬 Hacker News · 开发者热榜"
+    },
+    {
+      "id": "arxiv",
+      "items": [
+        {
+          "meta": "发布 2026-12-18",
+          "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
+          "url": "https://arxiv.org/abs/2612.29450v1"
+        },
+        {
+          "meta": "发布 2026-12-18",
+          "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+          "url": "https://arxiv.org/abs/2612.29444v1"
+        },
+        {
+          "meta": "发布 2026-12-18",
+          "title": "Joint Discrete Diffusion",
+          "url": "https://arxiv.org/abs/2612.29437v1"
+        },
+        {
+          "meta": "发布 2026-12-18",
+          "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+          "url": "https://arxiv.org/abs/2612.29424v1"
+        }
+      ],
+      "kind": "links",
+      "title": "🧪 arXiv · AI 最新论文"
+    },
+    {
+      "id": "product-hunt",
+      "items": [
+        {
+          "meta": "发布 2026-12-17",
+          "title": "ulpaso",
+          "url": "https://www.producthunt.com/products/ulpaso-2"
+        },
+        {
+          "meta": "发布 2026-12-18",
+          "title": "Cubicles",
+          "url": "https://www.producthunt.com/products/cubicles-lol"
+        },
+        {
+          "meta": "发布 2026-12-18",
+          "title": "Revolte 2.0",
+          "url": "https://www.producthunt.com/products/revolte"
+        },
+        {
+          "meta": "发布 2026-12-16",
+          "title": "B8Grid",
+          "url": "https://www.producthunt.com/products/b8grid"
+        },
+        {
+          "meta": "发布 2026-12-17",
+          "title": "Inflow AI",
+          "url": "https://www.producthunt.com/products/meridian-16"
+        },
+        {
+          "meta": "发布 2026-12-03",
+          "title": "Hintora",
+          "url": "https://www.producthunt.com/products/hintora"
+        }
+      ],
+      "kind": "links",
+      "title": "🚀 Product Hunt · 近期新品"
+    },
+    {
+      "id": "techmeme",
+      "items": [
+        {
+          "meta": "来源列表未提供可核验发布日期",
+          "title": "Google unveils Gemini Helium for high-volume workloads and complex tasks, saying it matches Hydrogen's top intelligence score with 40%+ fewer output tokens",
+          "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
+        },
+        {
+          "meta": "来源列表未提供可核验发布日期",
+          "title": "Gemini Helium costs $1.50/1M input and $7.50/1M output tokens, the same as Hydrogen; it is available in the Gemini app and API, AI Studio, Antigravity, and more",
+          "url": "https://www.thedeepview.com/articles/google-s-helium-brings-upgrades-to-everyday-ai"
+        },
+        {
+          "meta": "来源列表未提供可核验发布日期",
+          "title": "Artificial Analysis says Gemini Helium matches Claude Opus 5.5 on the Intelligence Index at ~32% of Opus's Cost per Task, scoring 5 points ahead of Hydrogen",
+          "url": "https://artificialanalysis.ai/articles/gemini-helium"
+        },
+        {
+          "meta": "来源列表未提供可核验发布日期",
+          "title": "OpenAI launches GPT-Live-1.2, a voice model with native full-duplex video, letting it listen, speak, and see at the same time, in ChatGPT and the API",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+        },
+        {
+          "meta": "来源列表未提供可核验发布日期",
+          "title": "OpenAI says GPT-Live-1.2 powers live video and screen sharing in ChatGPT Plus, Pro, Business, and Enterprise, as well as voice in Codex and calls with Dots",
+          "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+        }
+      ],
+      "kind": "links",
+      "title": "📰 Techmeme · 科技新闻聚合"
+    }
+  ],
+  "sources": [
+    {
+      "checkedAt": "2026-12-19T08:52:16+08:00",
+      "id": "github-trending",
+      "itemCount": 12,
+      "label": "📈 GitHub 今日 Trending",
+      "lastSuccessAt": "2026-12-19T08:52:16+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-19T08:52:16+08:00",
+      "id": "weekly-high-stars",
+      "itemCount": 10,
+      "label": "🌱 本周新建高星项目",
+      "lastSuccessAt": "2026-12-19T08:52:16+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-19T08:52:16+08:00",
+      "id": "hacker-news",
+      "itemCount": 3,
+      "label": "💬 Hacker News · 开发者热榜",
+      "lastSuccessAt": "2026-12-19T08:52:16+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-19T08:52:16+08:00",
+      "id": "arxiv",
+      "itemCount": 6,
+      "label": "🧪 arXiv · AI 最新论文",
+      "lastSuccessAt": "2026-12-19T08:52:16+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-19T08:52:16+08:00",
+      "id": "product-hunt",
+      "itemCount": 8,
+      "label": "🚀 Product Hunt · 近期新品",
+      "lastSuccessAt": "2026-12-19T08:52:16+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-19T08:52:16+08:00",
+      "id": "aihot",
+      "itemCount": 10,
+      "label": "🤖 aihot · AI 热点速递",
+      "lastSuccessAt": "2026-12-19T08:52:16+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-19T08:52:18+08:00",
+      "id": "techmeme",
+      "itemCount": 5,
+      "label": "📰 Techmeme · 科技新闻聚合",
+      "lastSuccessAt": "2026-12-19T08:52:18+08:00",
+      "message": "公开列表元数据；未提供日期的文章不推断发布时间。",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-19T08:52:10+08:00",
+      "id": "product-hunt-ranking",
+      "itemCount": 0,
+      "label": "🏆 Product Hunt · 热门产品 Top 10",
+      "lastSuccessAt": null,
+      "message": "官方榜单与 MCP 核验结果不一致，已隐藏本期榜单",
+      "status": "unavailable"
+    },
+    {
+      "checkedAt": "2026-12-19T08:52:19+08:00",
+      "id": "github-trending-weekly",
+      "itemCount": 0,
+      "label": "📈 GitHub Trending · 周榜",
+      "lastSuccessAt": null,
+      "message": "未取得当天核验的 GitHub Trending 官方周榜前六名",
+      "status": "unavailable"
+    },
+    {
+      "checkedAt": "2026-12-19T08:50:05+08:00",
+      "id": "wechat-appso",
+      "itemCount": 0,
+      "label": "APPSO",
+      "lastSuccessAt": "2026-12-19T08:50:05+08:00",
+      "message": "今日未检出新文章",
+      "status": "empty"
+    },
+    {
+      "checkedAt": "2026-12-19T08:50:05+08:00",
+      "id": "wechat-kazike",
+      "itemCount": 0,
+      "label": "数字生命卡兹克",
+      "lastSuccessAt": "2026-12-19T08:50:05+08:00",
+      "message": "今日未检出新文章",
+      "status": "empty"
+    },
+    {
+      "checkedAt": "2026-12-19T08:50:05+08:00",
+      "id": "wechat-zhidx",
+      "itemCount": 0,
+      "label": "智东西",
+      "lastSuccessAt": "2026-12-19T08:50:05+08:00",
+      "message": "今日未检出新文章",
+      "status": "empty"
+    },
+    {
+      "checkedAt": "2026-12-19T08:50:05+08:00",
+      "id": "wechat-huashu",
+      "itemCount": 0,
+      "label": "花叔",
+      "lastSuccessAt": "2026-12-19T08:50:05+08:00",
+      "message": "今日未检出新文章",
+      "status": "empty"
+    }
+  ],
+  "tagline": "GitHub Trending 官方周榜缺少当日核验材料。Product Hunt 热门场景榜（2026-12-17）未展示，官方榜单与 MCP 核验结果不一致，已隐藏本期榜单。",
+  "title": "xAIT 今日"
+}

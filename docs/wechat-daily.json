@@ -9,17 +9,10 @@
     },
     {
       "account": "数字生命卡兹克",
-      "items": [
-        {
-          "badge": "今日",
-          "meta": "2026-12-18 · 采集时显示：45 分钟前 · 打开账号列表",
-          "title": "毫无保留地分享一下，我用GPT-6.3 Astra复原圆明园的完整工作流。",
-          "url": "https://www.jintiankansha.com/column/euZCfLlKpL"
-        }
-      ],
+      "items": [],
       "sourceUrl": "https://www.jintiankansha.com/column/euZCfLlKpL?type=recent",
-      "status": "今日 1 篇",
-      "statusTone": "fresh"
+      "status": "今日未检出新文章",
+      "statusTone": "quiet"
     },
     {
       "account": "智东西",
@@ -30,22 +23,15 @@
     },
     {
       "account": "花叔",
-      "items": [
-        {
-          "badge": "今日",
-          "meta": "2026-12-18 · 采集时显示：8 小时前 · 打开账号列表",
-          "title": "一文搞懂GPT-6.3 Astra为啥这么强！",
-          "url": "https://www.jintiankansha.com/column/4hWcR0mvAj"
-        }
-      ],
+      "items": [],
       "sourceUrl": "https://www.jintiankansha.com/column/4hWcR0mvAj?type=recent",
-      "status": "今日 1 篇",
-      "statusTone": "fresh"
+      "status": "今日未检出新文章",
+      "statusTone": "quiet"
     }
   ],
-  "capturedAt": "2026-12-18T08:46:52+08:00",
-  "date": "2026-12-18",
-  "generatedAt": "2026-12-18T08:47:47+08:00",
+  "capturedAt": "2026-12-19T08:50:05+08:00",
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T08:52:19+08:00",
   "schemaVersion": 1,
-  "sourcePolicy": "仅跟踪 APPSO、数字生命卡兹克、智东西、花叔；仅公开列表元数据，不使用后台阅读量。采集于 2026-12-18T08:46:52+08:00；相对时间以该采集时刻为准。"
+  "sourcePolicy": "仅跟踪 APPSO、数字生命卡兹克、智东西、花叔；仅公开列表元数据，不使用后台阅读量。采集于 2026-12-19T08:50:05+08:00；相对时间以该采集时刻为准。"
 }
