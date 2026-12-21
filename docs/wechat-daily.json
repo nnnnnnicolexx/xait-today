@@ -2,24 +2,45 @@
   "accounts": [
     {
       "account": "APPSO",
-      "items": [],
+      "items": [
+        {
+          "badge": "今日",
+          "meta": "2026-12-21 · 采集时显示：3 小时前 · 打开账号列表",
+          "title": "硅谷一夜爆发「反 Claude」运动，Anthropic 大型双标惹众怒",
+          "url": "https://www.jintiankansha.me/column/vkfaNCM6Dc"
+        }
+      ],
       "sourceUrl": "https://www.jintiankansha.me/column/vkfaNCM6Dc?type=recent",
-      "status": "今日未检出新文章",
-      "statusTone": "quiet"
+      "status": "今日 1 篇",
+      "statusTone": "fresh"
     },
     {
       "account": "数字生命卡兹克",
-      "items": [],
+      "items": [
+        {
+          "badge": "今日",
+          "meta": "2026-12-21 · 采集时显示：6 小时前 · 打开账号列表",
+          "title": "AI正在校园里，制造一种新的不公平。",
+          "url": "https://www.jintiankansha.com/column/euZCfLlKpL"
+        }
+      ],
       "sourceUrl": "https://www.jintiankansha.com/column/euZCfLlKpL?type=recent",
-      "status": "今日未检出新文章",
-      "statusTone": "quiet"
+      "status": "今日 1 篇",
+      "statusTone": "fresh"
     },
     {
       "account": "智东西",
-      "items": [],
+      "items": [
+        {
+          "badge": "今日",
+          "meta": "2026-12-21 · 采集时显示：3 小时前 · 打开账号列表",
+          "title": "Anthropic遭全球AI圈抵制48小时！马斯克喊话，杨立昆弃用，开源社区反击",
+          "url": "https://www.jintiankansha.com/column/BmcmLZE1td"
+        }
+      ],
       "sourceUrl": "https://www.jintiankansha.com/column/BmcmLZE1td?type=recent",
-      "status": "今日未检出新文章",
-      "statusTone": "quiet"
+      "status": "今日 1 篇",
+      "statusTone": "fresh"
     },
     {
       "account": "花叔",
@@ -29,9 +50,9 @@
       "statusTone": "quiet"
     }
   ],
-  "capturedAt": "2026-12-21T08:50:07+08:00",
+  "capturedAt": "2026-12-21T14:14:13+08:00",
   "date": "2026-12-21",
-  "generatedAt": "2026-12-21T08:51:28+08:00",
+  "generatedAt": "2026-12-21T14:14:34+08:00",
   "schemaVersion": 1,
-  "sourcePolicy": "仅跟踪 APPSO、数字生命卡兹克、智东西、花叔；仅公开列表元数据，不使用后台阅读量。采集于 2026-12-21T08:50:07+08:00；相对时间以该采集时刻为准。"
+  "sourcePolicy": "仅跟踪 APPSO、数字生命卡兹克、智东西、花叔；仅公开列表元数据，不使用后台阅读量。采集于 2026-12-21T14:14:13+08:00；相对时间以该采集时刻为准。"
 }
