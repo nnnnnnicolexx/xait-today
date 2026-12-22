@@ -2,7 +2,17 @@
   "articles": [
     {
       "category": "opensource",
-      "collectedAt": "2026-12-22T08:52:02+08:00",
+      "collectedAt": "2026-12-22T11:41:57+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-c28702dd314ab9b450366e8a",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-22T11:41:57+08:00",
       "dateEvidence": "unknown",
       "id": "article-1feb5e249cd27d1bedc9d99c",
       "publishedAt": null,
@@ -12,7 +22,7 @@
     },
     {
       "category": "opensource",
-      "collectedAt": "2026-12-22T08:52:02+08:00",
+      "collectedAt": "2026-12-22T11:41:57+08:00",
       "dateEvidence": "unknown",
       "id": "article-360681c8aeca5aa8727da0ca",
       "publishedAt": null,
@@ -22,7 +32,7 @@
     },
     {
       "category": "opensource",
-      "collectedAt": "2026-12-22T08:52:02+08:00",
+      "collectedAt": "2026-12-22T11:41:57+08:00",
       "dateEvidence": "unknown",
       "id": "article-fa1bbc1c324efc7bd046c366",
       "publishedAt": null,
@@ -32,7 +42,7 @@
     },
     {
       "category": "opensource",
-      "collectedAt": "2026-12-22T08:52:02+08:00",
+      "collectedAt": "2026-12-22T11:41:57+08:00",
       "dateEvidence": "unknown",
       "id": "article-317558733bae9ed069530e0c",
       "publishedAt": null,
@@ -42,7 +52,7 @@
     },
     {
       "category": "opensource",
-      "collectedAt": "2026-12-22T08:52:02+08:00",
+      "collectedAt": "2026-12-22T11:41:57+08:00",
       "dateEvidence": "unknown",
       "id": "article-30c65d70b69c9caaab12371b",
       "publishedAt": null,
@@ -52,7 +62,7 @@
     },
     {
       "category": "opensource",
-      "collectedAt": "2026-12-22T08:52:02+08:00",
+      "collectedAt": "2026-12-22T11:41:57+08:00",
       "dateEvidence": "unknown",
       "id": "article-4f443c4949954bef9758d2d8",
       "publishedAt": null,
@@ -62,7 +72,7 @@
     },
     {
       "category": "opensource",
-      "collectedAt": "2026-12-22T08:52:02+08:00",
+      "collectedAt": "2026-12-22T11:41:57+08:00",
       "dateEvidence": "unknown",
       "id": "article-dce83e197fc9d9a9872f5cab",
       "publishedAt": null,
@@ -72,7 +82,7 @@
     },
     {
       "category": "opensource",
-      "collectedAt": "2026-12-22T08:52:02+08:00",
+      "collectedAt": "2026-12-22T11:41:57+08:00",
       "dateEvidence": "unknown",
       "id": "article-27c38978e9fc7df0e337c8dc",
       "publishedAt": null,
@@ -82,7 +92,7 @@
     },
     {
       "category": "opensource",
-      "collectedAt": "2026-12-22T08:52:02+08:00",
+      "collectedAt": "2026-12-22T11:41:57+08:00",
       "dateEvidence": "unknown",
       "id": "article-1ee7f958927399e5287f56c5",
       "publishedAt": null,
@@ -92,7 +102,7 @@
     },
     {
       "category": "opensource",
-      "collectedAt": "2026-12-22T08:52:02+08:00",
+      "collectedAt": "2026-12-22T11:41:57+08:00",
       "dateEvidence": "unknown",
       "id": "article-6455c4c11079946c2fb67103",
       "publishedAt": null,
@@ -102,7 +112,7 @@
     },
     {
       "category": "opensource",
-      "collectedAt": "2026-12-22T08:52:02+08:00",
+      "collectedAt": "2026-12-22T11:41:57+08:00",
       "dateEvidence": "unknown",
       "id": "article-e4a718080fc2a2e948b7cc71",
       "publishedAt": null,
@@ -112,17 +122,7 @@
     },
     {
       "category": "opensource",
-      "collectedAt": "2026-12-22T08:52:02+08:00",
-      "dateEvidence": "unknown",
-      "id": "article-990cf99290a7a45124a61b9b",
-      "publishedAt": null,
-      "sourceId": "github-trending",
-      "title": "HiveForensics-AI/knolo-core",
-      "url": "https://github.com/HiveForensics-AI/knolo-core"
-    },
-    {
-      "category": "opensource",
-      "collectedAt": "2026-12-22T08:52:02+08:00",
+      "collectedAt": "2026-12-22T11:41:57+08:00",
       "dateEvidence": "unknown",
       "id": "article-a59892e318f5291584b35f60",
       "publishedAt": null,
@@ -132,7 +132,7 @@
     },
     {
       "category": "opensource",
-      "collectedAt": "2026-12-22T08:52:02+08:00",
+      "collectedAt": "2026-12-22T11:41:57+08:00",
       "dateEvidence": "unknown",
       "id": "article-37605f446882749a4642968b",
       "publishedAt": null,
@@ -142,7 +142,7 @@
     },
     {
       "category": "opensource",
-      "collectedAt": "2026-12-22T08:52:02+08:00",
+      "collectedAt": "2026-12-22T11:41:57+08:00",
       "dateEvidence": "unknown",
       "id": "article-e0c9bb7663ce9da36f39fbcf",
       "publishedAt": null,
@@ -152,7 +152,7 @@
     },
     {
       "category": "opensource",
-      "collectedAt": "2026-12-22T08:52:02+08:00",
+      "collectedAt": "2026-12-22T11:41:57+08:00",
       "dateEvidence": "unknown",
       "id": "article-edbbfd67b9d3a5f69012245f",
       "publishedAt": null,
@@ -162,7 +162,7 @@
     },
     {
       "category": "opensource",
-      "collectedAt": "2026-12-22T08:52:02+08:00",
+      "collectedAt": "2026-12-22T11:41:57+08:00",
       "dateEvidence": "unknown",
       "id": "article-0b807e9d335ea5c88374232e",
       "publishedAt": null,
@@ -172,7 +172,7 @@
     },
     {
       "category": "opensource",
-      "collectedAt": "2026-12-22T08:52:02+08:00",
+      "collectedAt": "2026-12-22T11:41:57+08:00",
       "dateEvidence": "unknown",
       "id": "article-41630bc91e2c145c218478d7",
       "publishedAt": null,
@@ -182,7 +182,7 @@
     },
     {
       "category": "opensource",
-      "collectedAt": "2026-12-22T08:52:02+08:00",
+      "collectedAt": "2026-12-22T11:41:57+08:00",
       "dateEvidence": "unknown",
       "id": "article-c100737bffe5da6804dc53b5",
       "publishedAt": null,
@@ -192,7 +192,7 @@
     },
     {
       "category": "opensource",
-      "collectedAt": "2026-12-22T08:52:02+08:00",
+      "collectedAt": "2026-12-22T11:41:57+08:00",
       "dateEvidence": "unknown",
       "id": "article-4922feeaecdc6c1e6479582f",
       "publishedAt": null,
@@ -202,7 +202,7 @@
     },
     {
       "category": "opensource",
-      "collectedAt": "2026-12-22T08:52:02+08:00",
+      "collectedAt": "2026-12-22T11:41:57+08:00",
       "dateEvidence": "unknown",
       "id": "article-714512a494e4734cf11b926b",
       "publishedAt": null,
@@ -212,7 +212,7 @@
     },
     {
       "category": "opensource",
-      "collectedAt": "2026-12-22T08:52:02+08:00",
+      "collectedAt": "2026-12-22T11:41:57+08:00",
       "dateEvidence": "unknown",
       "id": "article-9ba750d9b74d2f8e3535fb1a",
       "publishedAt": null,
@@ -222,7 +222,7 @@
     },
     {
       "category": "other",
-      "collectedAt": "2026-12-22T08:52:02+08:00",
+      "collectedAt": "2026-12-22T11:41:57+08:00",
       "dateEvidence": "exact",
       "id": "article-ce41fa668495d88bdf84b816",
       "publishedAt": "2026-12-21T19:52:37Z",
@@ -232,7 +232,17 @@
     },
     {
       "category": "other",
-      "collectedAt": "2026-12-22T08:52:02+08:00",
+      "collectedAt": "2026-12-22T11:41:57+08:00",
+      "dateEvidence": "exact",
+      "id": "article-723321fb1b6a352bd4966fda",
+      "publishedAt": "2026-12-22T00:09:39Z",
+      "sourceId": "hacker-news",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-22T11:41:57+08:00",
       "dateEvidence": "exact",
       "id": "article-7e279ea7e6cfebd80b980bb6",
       "publishedAt": "2026-12-21T22:56:11Z",
@@ -242,87 +252,67 @@
     },
     {
       "category": "research",
-      "collectedAt": "2026-12-22T08:52:02+08:00",
+      "collectedAt": "2026-12-22T11:41:57+08:00",
       "dateEvidence": "exact",
-      "id": "article-650e8e581ec1ecc683819bb4",
-      "publishedAt": "2026-12-18T18:53:37Z",
+      "id": "article-053fd3552d5a602c7fafc71c",
+      "publishedAt": "2026-12-20T11:42:11Z",
       "sourceId": "arxiv",
-      "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
-      "url": "https://arxiv.org/abs/2612.31345v1"
+      "title": "A Graded Delegation Architecture for Agentic Commerce",
+      "url": "https://arxiv.org/abs/2612.31368v1"
     },
     {
       "category": "research",
-      "collectedAt": "2026-12-22T08:52:02+08:00",
+      "collectedAt": "2026-12-22T11:41:57+08:00",
       "dateEvidence": "exact",
-      "id": "article-403fed8b8bcbc01b10d341eb",
-      "publishedAt": "2026-12-18T18:47:47Z",
+      "id": "article-a3818e385f288f6cc509da28",
+      "publishedAt": "2026-12-19T19:42:46Z",
       "sourceId": "arxiv",
-      "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
-      "url": "https://arxiv.org/abs/2612.31328v1"
+      "title": "How Software Will Get So Reliable With Proof",
+      "url": "https://arxiv.org/abs/2612.32531v1"
     },
     {
       "category": "research",
-      "collectedAt": "2026-12-22T08:52:02+08:00",
+      "collectedAt": "2026-12-22T11:41:57+08:00",
       "dateEvidence": "exact",
-      "id": "article-afee8d193468d516ebb71707",
-      "publishedAt": "2026-12-18T18:40:03Z",
+      "id": "article-0799ca39482f322060ac852b",
+      "publishedAt": "2026-12-19T19:39:28Z",
       "sourceId": "arxiv",
-      "title": "DispatchEvolve: Autonomous Policy Evolution for Industrial Ride-Hailing Dispatch Engines with Multi-Objective Constraints",
-      "url": "https://arxiv.org/abs/2612.31313v1"
+      "title": "PATH-GRPO: Placement-Aware Teacher Hinting for Data-Scarce Multi-Turn Agents",
+      "url": "https://arxiv.org/abs/2612.32529v1"
     },
     {
       "category": "research",
-      "collectedAt": "2026-12-22T08:52:02+08:00",
+      "collectedAt": "2026-12-22T11:41:57+08:00",
       "dateEvidence": "exact",
-      "id": "article-331fdf3cc5647e8f5dab592e",
-      "publishedAt": "2026-12-18T18:38:11Z",
+      "id": "article-765c2ae363eebd8c05d29520",
+      "publishedAt": "2026-12-19T19:09:42Z",
       "sourceId": "arxiv",
-      "title": "Can Misalignment Spiral out of Control in AI Agent Teams?",
-      "url": "https://arxiv.org/abs/2612.31309v1"
+      "title": "PPlug with Behavioral Vectors: Time-Aware Individual Simulation Beyond Static Personas",
+      "url": "https://arxiv.org/abs/2612.32516v1"
     },
     {
       "category": "research",
-      "collectedAt": "2026-12-22T08:52:02+08:00",
+      "collectedAt": "2026-12-22T11:41:57+08:00",
       "dateEvidence": "exact",
-      "id": "article-8762ee7fc33adfb4f8d76b7e",
-      "publishedAt": "2026-12-18T18:20:50Z",
+      "id": "article-64924f8dbeb94a28fa825af1",
+      "publishedAt": "2026-12-19T19:07:13Z",
       "sourceId": "arxiv",
-      "title": "QuotaAccept: Exact and Optimal Sequential Verification for Multi-Candidate Speculative Decoding",
-      "url": "https://arxiv.org/abs/2612.31275v1"
+      "title": "Interactive effects of seasonal-demand characteristics on manufacturing systems",
+      "url": "https://arxiv.org/abs/2612.32512v1"
     },
     {
       "category": "research",
-      "collectedAt": "2026-12-22T08:52:02+08:00",
+      "collectedAt": "2026-12-22T11:41:57+08:00",
       "dateEvidence": "exact",
-      "id": "article-76d39377c61ea77f87995c96",
-      "publishedAt": "2026-12-18T18:16:31Z",
+      "id": "article-46792a80552129bacb8bf622",
+      "publishedAt": "2026-12-19T19:04:15Z",
       "sourceId": "arxiv",
-      "title": "Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?",
-      "url": "https://arxiv.org/abs/2612.31265v1"
+      "title": "RACER2: Proving AI Kernels Equivalent Across Hardware Vendors",
+      "url": "https://arxiv.org/abs/2612.32508v1"
     },
     {
       "category": "products",
-      "collectedAt": "2026-12-22T08:52:02+08:00",
-      "dateEvidence": "exact",
-      "id": "article-6a6e01e9252d5f53a45cd50f",
-      "publishedAt": "2026-12-15T23:33:33-08:00",
-      "sourceId": "product-hunt",
-      "title": "OpenWaka",
-      "url": "https://www.producthunt.com/products/openwaka"
-    },
-    {
-      "category": "products",
-      "collectedAt": "2026-12-22T08:52:02+08:00",
-      "dateEvidence": "exact",
-      "id": "article-ec9f32bfa3b1eeb6f8f04b3d",
-      "publishedAt": "2026-12-15T06:00:11-08:00",
-      "sourceId": "product-hunt",
-      "title": "Boski",
-      "url": "https://www.producthunt.com/products/boski"
-    },
-    {
-      "category": "products",
-      "collectedAt": "2026-12-22T08:52:02+08:00",
+      "collectedAt": "2026-12-22T11:41:57+08:00",
       "dateEvidence": "exact",
       "id": "article-95ed8aee5794cbb39cc6ee61",
       "publishedAt": "2026-12-15T10:10:22-08:00",
@@ -332,27 +322,7 @@
     },
     {
       "category": "products",
-      "collectedAt": "2026-12-22T08:52:02+08:00",
-      "dateEvidence": "exact",
-      "id": "article-ace9fd2309cfc05c788e4987",
-      "publishedAt": "2026-12-20T06:19:48-08:00",
-      "sourceId": "product-hunt",
-      "title": "SEO MCP by Screpy",
-      "url": "https://www.producthunt.com/products/screpy"
-    },
-    {
-      "category": "products",
-      "collectedAt": "2026-12-22T08:52:02+08:00",
-      "dateEvidence": "exact",
-      "id": "article-daaaa53a59cd2675bbf4d1a0",
-      "publishedAt": "2026-12-07T05:24:00-08:00",
-      "sourceId": "product-hunt",
-      "title": "Take Take Take",
-      "url": "https://www.producthunt.com/products/take-take-take"
-    },
-    {
-      "category": "products",
-      "collectedAt": "2026-12-22T08:52:02+08:00",
+      "collectedAt": "2026-12-22T11:41:57+08:00",
       "dateEvidence": "exact",
       "id": "article-73ed2b1759de4785bc13f66e",
       "publishedAt": "2026-12-16T21:21:22-08:00",
@@ -362,27 +332,67 @@
     },
     {
       "category": "products",
-      "collectedAt": "2026-12-22T08:52:02+08:00",
+      "collectedAt": "2026-12-22T11:41:57+08:00",
       "dateEvidence": "exact",
-      "id": "article-a0e6683c02246799ce54f57e",
-      "publishedAt": "2026-12-20T20:19:55-08:00",
+      "id": "article-05c93c1d9c2bba45b5424f1a",
+      "publishedAt": "2026-12-20T19:57:32-08:00",
       "sourceId": "product-hunt",
-      "title": "A1152 Mouse Performance",
-      "url": "https://www.producthunt.com/products/a1152-mouse-performance"
+      "title": "Suno Spin",
+      "url": "https://www.producthunt.com/products/suno"
     },
     {
       "category": "products",
-      "collectedAt": "2026-12-22T08:52:02+08:00",
+      "collectedAt": "2026-12-22T11:41:57+08:00",
       "dateEvidence": "exact",
-      "id": "article-a9216531cd89be270039f8a2",
-      "publishedAt": "2026-12-20T13:28:27-08:00",
+      "id": "article-ec9f32bfa3b1eeb6f8f04b3d",
+      "publishedAt": "2026-12-15T06:00:11-08:00",
       "sourceId": "product-hunt",
-      "title": "Cape",
-      "url": "https://www.producthunt.com/products/cape-2"
+      "title": "Boski",
+      "url": "https://www.producthunt.com/products/boski"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-22T11:41:57+08:00",
+      "dateEvidence": "exact",
+      "id": "article-4895c98226104ce5164fb010",
+      "publishedAt": "2026-12-20T12:03:32-08:00",
+      "sourceId": "product-hunt",
+      "title": "WhatsUp",
+      "url": "https://www.producthunt.com/products/whatsup"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-22T11:41:57+08:00",
+      "dateEvidence": "exact",
+      "id": "article-67156ad728b67baa2608f00d",
+      "publishedAt": "2026-12-20T07:19:18-08:00",
+      "sourceId": "product-hunt",
+      "title": "Add to Sheets for Chrome",
+      "url": "https://www.producthunt.com/products/add-to-sheets"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-22T11:41:57+08:00",
+      "dateEvidence": "exact",
+      "id": "article-ace9fd2309cfc05c788e4987",
+      "publishedAt": "2026-12-20T06:19:48-08:00",
+      "sourceId": "product-hunt",
+      "title": "SEO MCP by Screpy",
+      "url": "https://www.producthunt.com/products/screpy"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-22T11:41:57+08:00",
+      "dateEvidence": "exact",
+      "id": "article-a7c6b91c34f1d6862a32b372",
+      "publishedAt": "2026-12-20T09:57:35-08:00",
+      "sourceId": "product-hunt",
+      "title": "Descript Expand Frame & Erase",
+      "url": "https://www.producthunt.com/products/descript"
     },
     {
       "category": "other",
-      "collectedAt": "2026-12-22T08:52:08+08:00",
+      "collectedAt": "2026-12-22T11:42:04+08:00",
       "dateEvidence": "unknown",
       "id": "article-970db8e3dd0d8cd42454faea",
       "publishedAt": null,
@@ -392,17 +402,7 @@
     },
     {
       "category": "other",
-      "collectedAt": "2026-12-22T08:52:08+08:00",
-      "dateEvidence": "unknown",
-      "id": "article-a845e91225aa3c1bc2d9d5cb",
-      "publishedAt": null,
-      "sourceId": "techmeme",
-      "title": "Claude Opus 5.6 and Sonnet 5.6 come with artifacts called 3D Builds, which let users edit and share 3D models that can be exported to standalone CAD software",
-      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
-    },
-    {
-      "category": "other",
-      "collectedAt": "2026-12-22T08:52:08+08:00",
+      "collectedAt": "2026-12-22T11:42:04+08:00",
       "dateEvidence": "unknown",
       "id": "article-45f5d14e5f5c30bbf341c75b",
       "publishedAt": null,
@@ -412,7 +412,7 @@
     },
     {
       "category": "other",
-      "collectedAt": "2026-12-22T08:52:08+08:00",
+      "collectedAt": "2026-12-22T11:42:04+08:00",
       "dateEvidence": "unknown",
       "id": "article-cca95ede95985d9d6f813d5e",
       "publishedAt": null,
@@ -422,13 +422,23 @@
     },
     {
       "category": "other",
-      "collectedAt": "2026-12-22T08:52:08+08:00",
+      "collectedAt": "2026-12-22T11:42:04+08:00",
       "dateEvidence": "unknown",
-      "id": "article-c75ce493a9f76b47789348fb",
+      "id": "article-a845e91225aa3c1bc2d9d5cb",
       "publishedAt": null,
       "sourceId": "techmeme",
-      "title": "OpenAI launches Voyager, an initiative to give select corporate and research partners like AMD and Epic early access to unreleased AI models like GPT-Ada",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-21/openai-to-offer-select-customers-access-to-powerful-unreleased-ai-models"
+      "title": "Claude Opus 5.6 and Sonnet 5.6 come with artifacts called 3D Builds, which let users edit and share 3D models that can be exported to standalone CAD software",
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-22T11:42:04+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-e3e93d205da9b297c547fc3c",
+      "publishedAt": null,
+      "sourceId": "techmeme",
+      "title": "House votes 331-0 to pass a chip export control package with AI Overwatch, MATCH, and Chip Security acts, sending it to Trump after unanimous Senate approval",
+      "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
     }
   ],
   "date": "2026-12-22",
@@ -436,7 +446,7 @@
     "windowEnd": "2026-12-22T08:45:00+08:00",
     "windowStart": "2026-12-21T08:45:00+08:00"
   },
-  "generatedAt": "2026-12-22T08:52:08+08:00",
+  "generatedAt": "2026-12-22T11:42:04+08:00",
   "schemaVersion": 2,
   "sections": [
     {
@@ -449,18 +459,25 @@
           "statusTone": "quiet"
         },
         {
-          "items": [],
+          "items": [
+            {
+              "badge": "今日",
+              "meta": "2026-12-22 · 采集时显示：5 小时前 · 打开账号列表",
+              "title": "OpenAI发布最强模型GPT-Ada，只是这一次，它不再属于所有人了。",
+              "url": "https://www.jintiankansha.com/column/euZCfLlKpL"
+            }
+          ],
           "name": "数字生命卡兹克",
           "sourceUrl": "https://www.jintiankansha.com/column/euZCfLlKpL?type=recent",
-          "status": "今日未检出新文章",
-          "statusTone": "quiet"
+          "status": "今日 1 篇",
+          "statusTone": "fresh"
         },
         {
           "items": [
             {
               "badge": "今日",
-              "meta": "2026-12-22 · 采集时显示：7 小时前 · 打开账号列表",
-              "title": "GPT-Ada一夜杀麻！芯片、机器人、游戏全被攻陷了",
+              "meta": "2026-12-22 · 采集时显示：2 小时前 · 打开账号列表",
+              "title": "凌晨，Claude新模型发布，锤爆GPT-6.3 Astra",
               "url": "https://www.jintiankansha.com/column/BmcmLZE1td"
             }
           ],
@@ -477,10 +494,10 @@
           "statusTone": "quiet"
         }
       ],
-      "capturedAt": "2026-12-22T08:50:25+08:00",
+      "capturedAt": "2026-12-22T11:41:41+08:00",
       "id": "wechat-daily-posts",
       "kind": "wechat",
-      "overview": "仅跟踪 APPSO、数字生命卡兹克、智东西、花叔；仅公开列表元数据，不使用后台阅读量。采集于 2026-12-22T08:50:25+08:00；相对时间以该采集时刻为准。",
+      "overview": "仅跟踪 APPSO、数字生命卡兹克、智东西、花叔；仅公开列表元数据，不使用后台阅读量。采集于 2026-12-22T11:41:41+08:00；相对时间以该采集时刻为准。",
       "title": "🟢 重点公众号 · 每日推文"
     },
     {
@@ -493,6 +510,15 @@
       "id": "github-trending",
       "kind": "table",
       "rows": [
+        [
+          {
+            "text": "sickn33/agentic-awesome-skills",
+            "url": "https://github.com/sickn33/agentic-awesome-skills"
+          },
+          "Python",
+          "753",
+          "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins."
+        ],
         [
           {
             "text": "Leonxlnx/cinetic",
@@ -537,15 +563,6 @@
           "Rust",
           "793",
           "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola."
-        ],
-        [
-          {
-            "text": "HKUDS/Vibe-Trading",
-            "url": "https://github.com/HKUDS/Vibe-Trading"
-          },
-          "Python",
-          "311",
-          "\"Vibe-Trading: Your Personal Trading Agent\""
         ]
       ],
       "title": "📈 GitHub 今日 Trending"
@@ -566,7 +583,7 @@
             "url": "https://github.com/anthropics/rattle"
           },
           "Rust",
-          "29734",
+          "30013",
           "未提供"
         ],
         [
@@ -575,7 +592,7 @@
             "url": "https://github.com/the-shop/mitnc"
           },
           "未提供",
-          "19548",
+          "19974",
           "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC"
         ],
         [
@@ -584,7 +601,7 @@
             "url": "https://github.com/jonathanmuller/NoModem"
           },
           "C",
-          "9548",
+          "9712",
           "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell sc"
         ],
         [
@@ -593,7 +610,7 @@
             "url": "https://github.com/Bndrwe/bob"
           },
           "Python",
-          "2818",
+          "2856",
           "3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One 1.11 MB file, no dependencies."
         ],
         [
@@ -602,7 +619,7 @@
             "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release"
           },
           "C++",
-          "2629",
+          "2842",
           "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides"
         ],
         [
@@ -611,7 +628,7 @@
             "url": "https://github.com/SirilLM/siri-llm"
           },
           "JavaScript",
-          "2508",
+          "2525",
           "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型"
         ]
       ],
@@ -621,12 +638,17 @@
       "id": "hacker-news",
       "items": [
         {
-          "meta": "发布 2026-12-22 · 366 互动/积分 · 43 评论",
+          "meta": "发布 2026-12-22 · 520 互动/积分 · 67 评论",
           "title": "Upload your agent logs to accelerate open-source LLM research",
           "url": "https://commontraces.org/"
         },
         {
-          "meta": "发布 2026-12-22 · 33 互动/积分 · 8 评论",
+          "meta": "发布 2026-12-22 · 154 互动/积分 · 36 评论",
+          "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+          "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+        },
+        {
+          "meta": "发布 2026-12-22 · 53 互动/积分 · 11 评论",
           "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
           "url": "https://iacr.org/policy/ai_statement.html"
         }
@@ -638,24 +660,24 @@
       "id": "arxiv",
       "items": [
         {
-          "meta": "发布 2026-12-19",
-          "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
-          "url": "https://arxiv.org/abs/2612.31345v1"
+          "meta": "发布 2026-12-20",
+          "title": "A Graded Delegation Architecture for Agentic Commerce",
+          "url": "https://arxiv.org/abs/2612.31368v1"
         },
         {
-          "meta": "发布 2026-12-19",
-          "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
-          "url": "https://arxiv.org/abs/2612.31328v1"
+          "meta": "发布 2026-12-20",
+          "title": "How Software Will Get So Reliable With Proof",
+          "url": "https://arxiv.org/abs/2612.32531v1"
         },
         {
-          "meta": "发布 2026-12-19",
-          "title": "DispatchEvolve: Autonomous Policy Evolution for Industrial Ride-Hailing Dispatch Engines with Multi-Objective Constraints",
-          "url": "https://arxiv.org/abs/2612.31313v1"
+          "meta": "发布 2026-12-20",
+          "title": "PATH-GRPO: Placement-Aware Teacher Hinting for Data-Scarce Multi-Turn Agents",
+          "url": "https://arxiv.org/abs/2612.32529v1"
         },
         {
-          "meta": "发布 2026-12-19",
-          "title": "Can Misalignment Spiral out of Control in AI Agent Teams?",
-          "url": "https://arxiv.org/abs/2612.31309v1"
+          "meta": "发布 2026-12-20",
+          "title": "PPlug with Behavioral Vectors: Time-Aware Individual Simulation Beyond Static Personas",
+          "url": "https://arxiv.org/abs/2612.32516v1"
         }
       ],
       "kind": "links",
@@ -666,8 +688,18 @@
       "items": [
         {
           "meta": "发布 2026-12-16",
-          "title": "OpenWaka",
-          "url": "https://www.producthunt.com/products/openwaka"
+          "title": "Tembo Bots",
+          "url": "https://www.producthunt.com/products/tembo-bots"
+        },
+        {
+          "meta": "发布 2026-12-17",
+          "title": "Lake Browser",
+          "url": "https://www.producthunt.com/products/lake-browser"
+        },
+        {
+          "meta": "发布 2026-12-21",
+          "title": "Suno Spin",
+          "url": "https://www.producthunt.com/products/suno"
         },
         {
           "meta": "发布 2026-12-15",
@@ -675,24 +707,14 @@
           "url": "https://www.producthunt.com/products/boski"
         },
         {
-          "meta": "发布 2026-12-16",
-          "title": "Tembo Bots",
-          "url": "https://www.producthunt.com/products/tembo-bots"
+          "meta": "发布 2026-12-21",
+          "title": "WhatsUp",
+          "url": "https://www.producthunt.com/products/whatsup"
         },
         {
           "meta": "发布 2026-12-20",
-          "title": "SEO MCP by Screpy",
-          "url": "https://www.producthunt.com/products/screpy"
-        },
-        {
-          "meta": "发布 2026-12-07",
-          "title": "Take Take Take",
-          "url": "https://www.producthunt.com/products/take-take-take"
-        },
-        {
-          "meta": "发布 2026-12-17",
-          "title": "Lake Browser",
-          "url": "https://www.producthunt.com/products/lake-browser"
+          "title": "Add to Sheets for Chrome",
+          "url": "https://www.producthunt.com/products/add-to-sheets"
         }
       ],
       "kind": "links",
@@ -708,11 +730,6 @@
         },
         {
           "meta": "来源列表未提供可核验发布日期",
-          "title": "Claude Opus 5.6 and Sonnet 5.6 come with artifacts called 3D Builds, which let users edit and share 3D models that can be exported to standalone CAD software",
-          "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
-        },
-        {
-          "meta": "来源列表未提供可核验发布日期",
           "title": "Anthropic says it delayed Opus 5.6 to strengthen biology safeguards; it will reroute some bio, cyber, cryptography, and LLM pretraining requests to older models",
           "url": "https://www.zdnet.com/innovation/anthropic-launches-opus-5-6-and-sonnet-5-6-despite-6-week-slowdown/"
         },
@@ -723,8 +740,13 @@
         },
         {
           "meta": "来源列表未提供可核验发布日期",
-          "title": "OpenAI launches Voyager, an initiative to give select corporate and research partners like AMD and Epic early access to unreleased AI models like GPT-Ada",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-21/openai-to-offer-select-customers-access-to-powerful-unreleased-ai-models"
+          "title": "Claude Opus 5.6 and Sonnet 5.6 come with artifacts called 3D Builds, which let users edit and share 3D models that can be exported to standalone CAD software",
+          "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
+        },
+        {
+          "meta": "来源列表未提供可核验发布日期",
+          "title": "House votes 331-0 to pass a chip export control package with AI Overwatch, MATCH, and Chip Security acts, sending it to Trump after unanimous Senate approval",
+          "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
         }
       ],
       "kind": "links",
@@ -808,65 +830,65 @@
   ],
   "sources": [
     {
-      "checkedAt": "2026-12-22T08:52:02+08:00",
+      "checkedAt": "2026-12-22T11:41:57+08:00",
       "id": "github-trending",
       "itemCount": 12,
       "label": "📈 GitHub 今日 Trending",
-      "lastSuccessAt": "2026-12-22T08:52:02+08:00",
+      "lastSuccessAt": "2026-12-22T11:41:57+08:00",
       "message": "公开来源采集成功",
       "status": "ok"
     },
     {
-      "checkedAt": "2026-12-22T08:52:02+08:00",
+      "checkedAt": "2026-12-22T11:41:57+08:00",
       "id": "weekly-high-stars",
       "itemCount": 10,
       "label": "🌱 本周新建高星项目",
-      "lastSuccessAt": "2026-12-22T08:52:02+08:00",
+      "lastSuccessAt": "2026-12-22T11:41:57+08:00",
       "message": "公开来源采集成功",
       "status": "ok"
     },
     {
-      "checkedAt": "2026-12-22T08:52:02+08:00",
+      "checkedAt": "2026-12-22T11:41:57+08:00",
       "id": "hacker-news",
-      "itemCount": 2,
+      "itemCount": 3,
       "label": "💬 Hacker News · 开发者热榜",
-      "lastSuccessAt": "2026-12-22T08:52:02+08:00",
+      "lastSuccessAt": "2026-12-22T11:41:57+08:00",
       "message": "公开来源采集成功",
       "status": "ok"
     },
     {
-      "checkedAt": "2026-12-22T08:52:02+08:00",
+      "checkedAt": "2026-12-22T11:41:57+08:00",
       "id": "arxiv",
       "itemCount": 6,
       "label": "🧪 arXiv · AI 最新论文",
-      "lastSuccessAt": "2026-12-22T08:52:02+08:00",
+      "lastSuccessAt": "2026-12-22T11:41:57+08:00",
       "message": "公开来源采集成功",
       "status": "ok"
     },
     {
-      "checkedAt": "2026-12-22T08:52:02+08:00",
+      "checkedAt": "2026-12-22T11:41:57+08:00",
       "id": "product-hunt",
       "itemCount": 8,
       "label": "🚀 Product Hunt · 近期新品",
-      "lastSuccessAt": "2026-12-22T08:52:02+08:00",
+      "lastSuccessAt": "2026-12-22T11:41:57+08:00",
       "message": "公开来源采集成功",
       "status": "ok"
     },
     {
-      "checkedAt": "2026-12-22T08:52:02+08:00",
+      "checkedAt": "2026-12-22T11:41:57+08:00",
       "id": "aihot",
       "itemCount": 10,
       "label": "🤖 aihot · AI 热点速递",
-      "lastSuccessAt": "2026-12-22T08:52:02+08:00",
+      "lastSuccessAt": "2026-12-22T11:41:57+08:00",
       "message": "公开来源采集成功",
       "status": "ok"
     },
     {
-      "checkedAt": "2026-12-22T08:52:08+08:00",
+      "checkedAt": "2026-12-22T11:42:04+08:00",
       "id": "techmeme",
       "itemCount": 5,
       "label": "📰 Techmeme · 科技新闻聚合",
-      "lastSuccessAt": "2026-12-22T08:52:08+08:00",
+      "lastSuccessAt": "2026-12-22T11:42:04+08:00",
       "message": "公开列表元数据；未提供日期的文章不推断发布时间。",
       "status": "ok"
     },
@@ -880,7 +902,7 @@
       "status": "partial"
     },
     {
-      "checkedAt": "2026-12-22T08:52:08+08:00",
+      "checkedAt": "2026-12-22T11:42:04+08:00",
       "id": "github-trending-weekly",
       "itemCount": 0,
       "label": "📈 GitHub Trending · 周榜",
@@ -889,38 +911,38 @@
       "status": "unavailable"
     },
     {
-      "checkedAt": "2026-12-22T08:50:25+08:00",
+      "checkedAt": "2026-12-22T11:41:41+08:00",
       "id": "wechat-appso",
       "itemCount": 0,
       "label": "APPSO",
-      "lastSuccessAt": "2026-12-22T08:50:25+08:00",
+      "lastSuccessAt": "2026-12-22T11:41:41+08:00",
       "message": "今日未检出新文章",
       "status": "empty"
     },
     {
-      "checkedAt": "2026-12-22T08:50:25+08:00",
+      "checkedAt": "2026-12-22T11:41:41+08:00",
       "id": "wechat-kazike",
-      "itemCount": 0,
-      "label": "数字生命卡兹克",
-      "lastSuccessAt": "2026-12-22T08:50:25+08:00",
-      "message": "今日未检出新文章",
-      "status": "empty"
-    },
-    {
-      "checkedAt": "2026-12-22T08:50:25+08:00",
-      "id": "wechat-zhidx",
       "itemCount": 1,
-      "label": "智东西",
-      "lastSuccessAt": "2026-12-22T08:50:25+08:00",
+      "label": "数字生命卡兹克",
+      "lastSuccessAt": "2026-12-22T11:41:41+08:00",
       "message": "今日 1 篇",
       "status": "ok"
     },
     {
-      "checkedAt": "2026-12-22T08:50:25+08:00",
+      "checkedAt": "2026-12-22T11:41:41+08:00",
+      "id": "wechat-zhidx",
+      "itemCount": 1,
+      "label": "智东西",
+      "lastSuccessAt": "2026-12-22T11:41:41+08:00",
+      "message": "今日 1 篇",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-22T11:41:41+08:00",
       "id": "wechat-huashu",
       "itemCount": 0,
       "label": "花叔",
-      "lastSuccessAt": "2026-12-22T08:50:25+08:00",
+      "lastSuccessAt": "2026-12-22T11:41:41+08:00",
       "message": "今日未检出新文章",
       "status": "empty"
     }

@@ -9,18 +9,25 @@
     },
     {
       "account": "数字生命卡兹克",
-      "items": [],
+      "items": [
+        {
+          "badge": "今日",
+          "meta": "2026-12-22 · 采集时显示：5 小时前 · 打开账号列表",
+          "title": "OpenAI发布最强模型GPT-Ada，只是这一次，它不再属于所有人了。",
+          "url": "https://www.jintiankansha.com/column/euZCfLlKpL"
+        }
+      ],
       "sourceUrl": "https://www.jintiankansha.com/column/euZCfLlKpL?type=recent",
-      "status": "今日未检出新文章",
-      "statusTone": "quiet"
+      "status": "今日 1 篇",
+      "statusTone": "fresh"
     },
     {
       "account": "智东西",
       "items": [
         {
           "badge": "今日",
-          "meta": "2026-12-22 · 采集时显示：7 小时前 · 打开账号列表",
-          "title": "GPT-Ada一夜杀麻！芯片、机器人、游戏全被攻陷了",
+          "meta": "2026-12-22 · 采集时显示：2 小时前 · 打开账号列表",
+          "title": "凌晨，Claude新模型发布，锤爆GPT-6.3 Astra",
           "url": "https://www.jintiankansha.com/column/BmcmLZE1td"
         }
       ],
@@ -36,9 +43,9 @@
       "statusTone": "quiet"
     }
   ],
-  "capturedAt": "2026-12-22T08:50:25+08:00",
+  "capturedAt": "2026-12-22T11:41:41+08:00",
   "date": "2026-12-22",
-  "generatedAt": "2026-12-22T08:52:08+08:00",
+  "generatedAt": "2026-12-22T11:42:04+08:00",
   "schemaVersion": 1,
-  "sourcePolicy": "仅跟踪 APPSO、数字生命卡兹克、智东西、花叔；仅公开列表元数据，不使用后台阅读量。采集于 2026-12-22T08:50:25+08:00；相对时间以该采集时刻为准。"
+  "sourcePolicy": "仅跟踪 APPSO、数字生命卡兹克、智东西、花叔；仅公开列表元数据，不使用后台阅读量。采集于 2026-12-22T11:41:41+08:00；相对时间以该采集时刻为准。"
 }
