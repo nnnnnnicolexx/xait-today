@@ -1,0 +1,906 @@
+{
+  "articles": [
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-23T08:46:02+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-ca1c55dd77f1b6edca9f1571",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "NVIDIA/NOCA",
+      "url": "https://github.com/NVIDIA/NOCA"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-23T08:46:02+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-360681c8aeca5aa8727da0ca",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "google/GNM",
+      "url": "https://github.com/google/GNM"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-23T08:46:02+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-e661f5ac5dc3ec16cbb267e7",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "deepseek-ai/3FS",
+      "url": "https://github.com/deepseek-ai/3FS"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-23T08:46:02+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-56049f5b40ed91e27ac5b5ab",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-23T08:46:02+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-d3a389f2d6f39f001f51385d",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "google/skills",
+      "url": "https://github.com/google/skills"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-23T08:46:02+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-4f443c4949954bef9758d2d8",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "HKUDS/Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-23T08:46:02+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-dce83e197fc9d9a9872f5cab",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "NVIDIA/garak",
+      "url": "https://github.com/NVIDIA/garak"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-23T08:46:02+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-c51b0f6796c1bd0fb331f0ba",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "google-research/harness2",
+      "url": "https://github.com/google-research/harness2"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-23T08:46:02+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-f7094707e7d46deb1e988839",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-23T08:46:02+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-fa1bbc1c324efc7bd046c366",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "openhackai/OpenHack",
+      "url": "https://github.com/openhackai/OpenHack"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-23T08:46:02+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-ef10d029b8739222fbaf8316",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "MengTo/Skills",
+      "url": "https://github.com/MengTo/Skills"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-23T08:46:02+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-6455c4c11079946c2fb67103",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "1jehuang/jcode",
+      "url": "https://github.com/1jehuang/jcode"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-23T08:46:02+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-a59892e318f5291584b35f60",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "anthropics/rattle",
+      "url": "https://github.com/anthropics/rattle"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-23T08:46:02+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-37605f446882749a4642968b",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "the-shop/mitnc",
+      "url": "https://github.com/the-shop/mitnc"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-23T08:46:02+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-e0c9bb7663ce9da36f39fbcf",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "jonathanmuller/NoModem",
+      "url": "https://github.com/jonathanmuller/NoModem"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-23T08:46:02+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-edbbfd67b9d3a5f69012245f",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "Bndrwe/bob",
+      "url": "https://github.com/Bndrwe/bob"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-23T08:46:02+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-bbaf0b8cf6b645b0e46f3076",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "21ar/open-ui",
+      "url": "https://github.com/21ar/open-ui"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-23T08:46:02+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-4922feeaecdc6c1e6479582f",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "julianpatrick73/Anime-AI-Image-Video-Generator",
+      "url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-23T08:46:02+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-714512a494e4734cf11b926b",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "khanhduytran0/3uFPSync",
+      "url": "https://github.com/khanhduytran0/3uFPSync"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-23T08:46:02+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-dff656116579f1c095537d04",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "Sudhendra/pretrain-index",
+      "url": "https://github.com/Sudhendra/pretrain-index"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-23T08:46:02+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-b6eb462176e465c3b669d14c",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "51bodila/101-percent-of-astra-6.3",
+      "url": "https://github.com/51bodila/101-percent-of-astra-6.3"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-23T08:46:02+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-903e444072ba362a87e9bf86",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "stefaniaeth2/uncensored-ai-photo-video-generator",
+      "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-23T08:46:02+08:00",
+      "dateEvidence": "exact",
+      "id": "article-3e5d7984b874c12cf7b8528b",
+      "publishedAt": "2026-12-22T15:58:09Z",
+      "sourceId": "hacker-news",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery/"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-23T08:46:02+08:00",
+      "dateEvidence": "exact",
+      "id": "article-de48c3129141a3e14705cdb1",
+      "publishedAt": "2026-12-22T19:28:08Z",
+      "sourceId": "hacker-news",
+      "title": "I do not consent to be governed by AI corporations",
+      "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-23T08:46:02+08:00",
+      "dateEvidence": "exact",
+      "id": "article-f8f2f6c7dc53ec11d109e37e",
+      "publishedAt": "2026-12-22T19:47:35Z",
+      "sourceId": "hacker-news",
+      "title": "Google got Gemini back to the frontier",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-23T08:46:02+08:00",
+      "dateEvidence": "exact",
+      "id": "article-47b48a07dfbd2cd00cecce1d",
+      "publishedAt": "2026-12-22T21:20:14Z",
+      "sourceId": "hacker-news",
+      "title": "Making AI represent knowledge more accurately using less space",
+      "url": "https://arxiv.org/abs/2612.32595"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-23T08:46:02+08:00",
+      "dateEvidence": "exact",
+      "id": "article-3836f3f9d613ecd719d387e0",
+      "publishedAt": "2026-12-23T00:28:03Z",
+      "sourceId": "hacker-news",
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "url": "https://news.ycombinator.com/item?id=51016411"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-23T08:46:02+08:00",
+      "dateEvidence": "exact",
+      "id": "article-bbc8f76d51b0989202047537",
+      "publishedAt": "2026-12-21T18:59:59Z",
+      "sourceId": "arxiv",
+      "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
+      "url": "https://arxiv.org/abs/2612.35528v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-23T08:46:02+08:00",
+      "dateEvidence": "exact",
+      "id": "article-3212345564965e50a969cac6",
+      "publishedAt": "2026-12-21T18:59:57Z",
+      "sourceId": "arxiv",
+      "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
+      "url": "https://arxiv.org/abs/2612.35527v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-23T08:46:02+08:00",
+      "dateEvidence": "exact",
+      "id": "article-e6abab0f4799b14c65153982",
+      "publishedAt": "2026-12-21T18:59:27Z",
+      "sourceId": "arxiv",
+      "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
+      "url": "https://arxiv.org/abs/2612.35519v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-23T08:46:02+08:00",
+      "dateEvidence": "exact",
+      "id": "article-b82446da295ecb85625de1c7",
+      "publishedAt": "2026-12-21T18:58:36Z",
+      "sourceId": "arxiv",
+      "title": "Signals and Limits of Black-Box Text Watermark Detection",
+      "url": "https://arxiv.org/abs/2612.35509v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-23T08:46:02+08:00",
+      "dateEvidence": "exact",
+      "id": "article-a800bb5c8a3541e7d4e39cbe",
+      "publishedAt": "2026-12-21T18:53:11Z",
+      "sourceId": "arxiv",
+      "title": "LLM Agents Can Beat Commercial EDA Tool from Scratch",
+      "url": "https://arxiv.org/abs/2612.35488v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-23T08:46:02+08:00",
+      "dateEvidence": "exact",
+      "id": "article-9b08502f442f6514ff574624",
+      "publishedAt": "2026-12-21T18:50:39Z",
+      "sourceId": "arxiv",
+      "title": "$R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver",
+      "url": "https://arxiv.org/abs/2612.35479v1"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-23T08:46:02+08:00",
+      "dateEvidence": "exact",
+      "id": "article-0c4477db676f23c0f30a7126",
+      "publishedAt": "2026-12-18T07:43:18-08:00",
+      "sourceId": "product-hunt",
+      "title": "Hinode",
+      "url": "https://www.producthunt.com/products/hinode"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-23T08:46:02+08:00",
+      "dateEvidence": "exact",
+      "id": "article-6b8a26439a35d9560231568a",
+      "publishedAt": "2026-12-21T12:08:49-08:00",
+      "sourceId": "product-hunt",
+      "title": "Claude Opus 5.6",
+      "url": "https://www.producthunt.com/products/claude"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-23T08:46:02+08:00",
+      "dateEvidence": "exact",
+      "id": "article-6514397320c9de581d2b5080",
+      "publishedAt": "2026-12-21T17:27:09-08:00",
+      "sourceId": "product-hunt",
+      "title": "Shell",
+      "url": "https://www.producthunt.com/products/shopify"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-23T08:46:02+08:00",
+      "dateEvidence": "exact",
+      "id": "article-a0bde4bbb58c9f1d19261914",
+      "publishedAt": "2026-12-17T02:20:25-08:00",
+      "sourceId": "product-hunt",
+      "title": "MotionUIKit",
+      "url": "https://www.producthunt.com/products/motionuikit"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-23T08:46:02+08:00",
+      "dateEvidence": "exact",
+      "id": "article-2ad33ddc088c59e62b1e71a7",
+      "publishedAt": "2026-12-21T06:55:25-08:00",
+      "sourceId": "product-hunt",
+      "title": "GPT-Ada",
+      "url": "https://www.producthunt.com/products/openai"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-23T08:46:02+08:00",
+      "dateEvidence": "exact",
+      "id": "article-1736ffdc723fa64c802edca8",
+      "publishedAt": "2026-12-17T23:16:33-08:00",
+      "sourceId": "product-hunt",
+      "title": "Call.md",
+      "url": "https://www.producthunt.com/products/call-md"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-23T08:46:02+08:00",
+      "dateEvidence": "exact",
+      "id": "article-2156ad46219725220f320deb",
+      "publishedAt": "2026-12-21T13:04:54-08:00",
+      "sourceId": "product-hunt",
+      "title": "Muse Network by Meta",
+      "url": "https://www.producthunt.com/products/muse-by-meta"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-23T08:46:02+08:00",
+      "dateEvidence": "exact",
+      "id": "article-be3fb4032ff05d378b8ad044",
+      "publishedAt": "2026-12-19T21:31:48-08:00",
+      "sourceId": "product-hunt",
+      "title": "Control: Remote Desktop",
+      "url": "https://www.producthunt.com/products/control-remote-desktop"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-23T08:46:05+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-ee1b2b5572e51ccdbff7164f",
+      "publishedAt": null,
+      "sourceId": "techmeme",
+      "title": "Report: Anthropic's frontier internal models could plausibly have sabotaged its oversight and model development pipeline undetected, if motivated to do so",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-23T08:46:05+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-935de13f62dcd0401dfd5d40",
+      "publishedAt": null,
+      "sourceId": "techmeme",
+      "title": "Anthropic says it finished training Model 8 on December 3 and details the results of its first 14-day “speed limit” waiting period aimed at slowing RSI",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-23T08:46:05+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-d4532dc3e47411b368c28036",
+      "publishedAt": null,
+      "sourceId": "techmeme",
+      "title": "Anthropic says ~50% of its AI R&D work hit Automation Level 4, where humans supervise while agents execute most tasks, in November, up from under 1% in February",
+      "url": "https://www.anthropic.com/research/ai-changing-ai-research"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-23T08:46:05+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-4a03f4f0f080d021d0bbafa8",
+      "publishedAt": null,
+      "sourceId": "techmeme",
+      "title": "People close to Anthropic say its pledge to “pace the frontier” is largely hollow, as it continues AI R&D that matters far more than the pre-training it delayed",
+      "url": "https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-23T08:46:05+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-b8c7ae57351d6af0ad7359e6",
+      "publishedAt": null,
+      "sourceId": "techmeme",
+      "title": "OpenAI says every research job involving inference now needs an approved safety case, enforced via its Control Room system, following the Hugging Face incident",
+      "url": "https://openai.com/index/openai-safety-cases-update"
+    }
+  ],
+  "date": "2026-12-23",
+  "edition": {
+    "windowEnd": "2026-12-23T08:45:00+08:00",
+    "windowStart": "2026-12-22T08:45:00+08:00"
+  },
+  "generatedAt": "2026-12-23T08:46:05+08:00",
+  "schemaVersion": 2,
+  "sections": [
+    {
+      "accounts": [
+        {
+          "items": [
+            {
+              "badge": "今日",
+              "meta": "2026-12-23 · 采集时显示：8 小时前 · 打开账号列表",
+              "title": "一手实测 Claude Opus 5.6， 我让它拍了一条史上 「AI 味」最冲的视频",
+              "url": "https://www.jintiankansha.me/column/vkfaNCM6Dc"
+            },
+            {
+              "badge": "今日",
+              "meta": "2026-12-23 · 采集时显示：8 小时前 · 打开账号列表",
+              "title": "AI圈神仙打架！李飞飞甩出3D王炸：像盖房子一样直接造世界",
+              "url": "https://www.jintiankansha.me/column/vkfaNCM6Dc"
+            }
+          ],
+          "name": "APPSO",
+          "sourceUrl": "https://www.jintiankansha.me/column/vkfaNCM6Dc?type=recent",
+          "status": "今日 2 篇",
+          "statusTone": "fresh"
+        },
+        {
+          "items": [],
+          "name": "数字生命卡兹克",
+          "sourceUrl": "https://www.jintiankansha.com/column/euZCfLlKpL?type=recent",
+          "status": "今日未检出新文章",
+          "statusTone": "quiet"
+        },
+        {
+          "items": [],
+          "name": "智东西",
+          "sourceUrl": "https://www.jintiankansha.com/column/BmcmLZE1td?type=recent",
+          "status": "今日未检出新文章",
+          "statusTone": "quiet"
+        },
+        {
+          "items": [],
+          "name": "花叔",
+          "sourceUrl": "https://www.jintiankansha.com/column/4hWcR0mvAj?type=recent",
+          "status": "今日未检出新文章",
+          "statusTone": "quiet"
+        }
+      ],
+      "capturedAt": "2026-12-23T08:45:11+08:00",
+      "id": "wechat-daily-posts",
+      "kind": "wechat",
+      "overview": "仅跟踪 APPSO、数字生命卡兹克、智东西、花叔；仅公开列表元数据，不使用后台阅读量。采集于 2026-12-23T08:45:11+08:00；相对时间以该采集时刻为准。",
+      "title": "🟢 重点公众号 · 每日推文"
+    },
+    {
+      "columns": [
+        "仓库",
+        "语言",
+        "今日增长",
+        "简介"
+      ],
+      "id": "github-trending",
+      "kind": "table",
+      "rows": [
+        [
+          {
+            "text": "NVIDIA/NOCA",
+            "url": "https://github.com/NVIDIA/NOCA"
+          },
+          "Python",
+          "2,518",
+          "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines."
+        ],
+        [
+          {
+            "text": "google/GNM",
+            "url": "https://github.com/google/GNM"
+          },
+          "Python",
+          "2,312",
+          "An open ecosystem of parametric human models and perception stacks, starting with GNM Head."
+        ],
+        [
+          {
+            "text": "deepseek-ai/3FS",
+            "url": "https://github.com/deepseek-ai/3FS"
+          },
+          "C++",
+          "568",
+          "A high-performance distributed file system designed to address the challenges of AI training and inference workloads."
+        ],
+        [
+          {
+            "text": "kalil0321/reverse-api-engineer",
+            "url": "https://github.com/kalil0321/reverse-api-engineer"
+          },
+          "Python",
+          "324",
+          "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
+        ],
+        [
+          {
+            "text": "google/skills",
+            "url": "https://github.com/google/skills"
+          },
+          "Python",
+          "117",
+          "Agent Skills for Google products and technologies"
+        ],
+        [
+          {
+            "text": "HKUDS/Vibe-Trading",
+            "url": "https://github.com/HKUDS/Vibe-Trading"
+          },
+          "Python",
+          "838",
+          "\"Vibe-Trading: Your Personal Trading Agent\""
+        ]
+      ],
+      "title": "📈 GitHub 今日 Trending"
+    },
+    {
+      "columns": [
+        "仓库",
+        "语言",
+        "Star",
+        "简介"
+      ],
+      "id": "weekly-high-stars",
+      "kind": "table",
+      "rows": [
+        [
+          {
+            "text": "anthropics/rattle",
+            "url": "https://github.com/anthropics/rattle"
+          },
+          "Rust",
+          "31515",
+          "未提供"
+        ],
+        [
+          {
+            "text": "the-shop/mitnc",
+            "url": "https://github.com/the-shop/mitnc"
+          },
+          "未提供",
+          "22010",
+          "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC"
+        ],
+        [
+          {
+            "text": "jonathanmuller/NoModem",
+            "url": "https://github.com/jonathanmuller/NoModem"
+          },
+          "C",
+          "10594",
+          "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell sc"
+        ],
+        [
+          {
+            "text": "Bndrwe/bob",
+            "url": "https://github.com/Bndrwe/bob"
+          },
+          "Python",
+          "3055",
+          "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies."
+        ],
+        [
+          {
+            "text": "21ar/open-ui",
+            "url": "https://github.com/21ar/open-ui"
+          },
+          "Swift",
+          "2703",
+          "未提供"
+        ],
+        [
+          {
+            "text": "julianpatrick73/Anime-AI-Image-Video-Generator",
+            "url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator"
+          },
+          "Python",
+          "2234",
+          "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/g"
+        ]
+      ],
+      "title": "🌱 本周新建高星项目"
+    },
+    {
+      "id": "hacker-news",
+      "items": [
+        {
+          "meta": "发布 2026-12-22 · 1266 互动/积分 · 256 评论",
+          "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+          "url": "https://mistral.ai/news/mistral-discovery/"
+        },
+        {
+          "meta": "发布 2026-12-23 · 354 互动/积分 · 144 评论",
+          "title": "I do not consent to be governed by AI corporations",
+          "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/"
+        },
+        {
+          "meta": "发布 2026-12-23 · 216 互动/积分 · 84 评论",
+          "title": "Google got Gemini back to the frontier",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/"
+        },
+        {
+          "meta": "发布 2026-12-23 · 51 互动/积分 · 8 评论",
+          "title": "Making AI represent knowledge more accurately using less space",
+          "url": "https://arxiv.org/abs/2612.32595"
+        },
+        {
+          "meta": "发布 2026-12-23 · 17 互动/积分 · 1 评论",
+          "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+          "url": "https://news.ycombinator.com/item?id=51016411"
+        }
+      ],
+      "kind": "links",
+      "title": "💬 Hacker News · 开发者热榜"
+    },
+    {
+      "id": "arxiv",
+      "items": [
+        {
+          "meta": "发布 2026-12-22",
+          "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
+          "url": "https://arxiv.org/abs/2612.35528v1"
+        },
+        {
+          "meta": "发布 2026-12-22",
+          "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
+          "url": "https://arxiv.org/abs/2612.35527v1"
+        },
+        {
+          "meta": "发布 2026-12-22",
+          "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
+          "url": "https://arxiv.org/abs/2612.35519v1"
+        },
+        {
+          "meta": "发布 2026-12-22",
+          "title": "Signals and Limits of Black-Box Text Watermark Detection",
+          "url": "https://arxiv.org/abs/2612.35509v1"
+        }
+      ],
+      "kind": "links",
+      "title": "🧪 arXiv · AI 最新论文"
+    },
+    {
+      "id": "product-hunt",
+      "items": [
+        {
+          "meta": "发布 2026-12-18",
+          "title": "Hinode",
+          "url": "https://www.producthunt.com/products/hinode"
+        },
+        {
+          "meta": "发布 2026-12-22",
+          "title": "Claude Opus 5.6",
+          "url": "https://www.producthunt.com/products/claude"
+        },
+        {
+          "meta": "发布 2026-12-22",
+          "title": "Shell",
+          "url": "https://www.producthunt.com/products/shopify"
+        },
+        {
+          "meta": "发布 2026-12-17",
+          "title": "MotionUIKit",
+          "url": "https://www.producthunt.com/products/motionuikit"
+        },
+        {
+          "meta": "发布 2026-12-21",
+          "title": "GPT-Ada",
+          "url": "https://www.producthunt.com/products/openai"
+        },
+        {
+          "meta": "发布 2026-12-18",
+          "title": "Call.md",
+          "url": "https://www.producthunt.com/products/call-md"
+        }
+      ],
+      "kind": "links",
+      "title": "🚀 Product Hunt · 近期新品"
+    },
+    {
+      "id": "techmeme",
+      "items": [
+        {
+          "meta": "来源列表未提供可核验发布日期",
+          "title": "Report: Anthropic's frontier internal models could plausibly have sabotaged its oversight and model development pipeline undetected, if motivated to do so",
+          "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+        },
+        {
+          "meta": "来源列表未提供可核验发布日期",
+          "title": "Anthropic says it finished training Model 8 on December 3 and details the results of its first 14-day “speed limit” waiting period aimed at slowing RSI",
+          "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
+        },
+        {
+          "meta": "来源列表未提供可核验发布日期",
+          "title": "Anthropic says ~50% of its AI R&D work hit Automation Level 4, where humans supervise while agents execute most tasks, in November, up from under 1% in February",
+          "url": "https://www.anthropic.com/research/ai-changing-ai-research"
+        },
+        {
+          "meta": "来源列表未提供可核验发布日期",
+          "title": "People close to Anthropic say its pledge to “pace the frontier” is largely hollow, as it continues AI R&D that matters far more than the pre-training it delayed",
+          "url": "https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research"
+        },
+        {
+          "meta": "来源列表未提供可核验发布日期",
+          "title": "OpenAI says every research job involving inference now needs an approved safety case, enforced via its Control Room system, following the Hugging Face incident",
+          "url": "https://openai.com/index/openai-safety-cases-update"
+        }
+      ],
+      "kind": "links",
+      "title": "📰 Techmeme · 科技新闻聚合"
+    }
+  ],
+  "sources": [
+    {
+      "checkedAt": "2026-12-23T08:46:02+08:00",
+      "id": "github-trending",
+      "itemCount": 12,
+      "label": "📈 GitHub 今日 Trending",
+      "lastSuccessAt": "2026-12-23T08:46:02+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-23T08:46:02+08:00",
+      "id": "weekly-high-stars",
+      "itemCount": 10,
+      "label": "🌱 本周新建高星项目",
+      "lastSuccessAt": "2026-12-23T08:46:02+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-23T08:46:02+08:00",
+      "id": "hacker-news",
+      "itemCount": 5,
+      "label": "💬 Hacker News · 开发者热榜",
+      "lastSuccessAt": "2026-12-23T08:46:02+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-23T08:46:02+08:00",
+      "id": "arxiv",
+      "itemCount": 6,
+      "label": "🧪 arXiv · AI 最新论文",
+      "lastSuccessAt": "2026-12-23T08:46:02+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-23T08:46:02+08:00",
+      "id": "product-hunt",
+      "itemCount": 8,
+      "label": "🚀 Product Hunt · 近期新品",
+      "lastSuccessAt": "2026-12-23T08:46:02+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-23T08:46:02+08:00",
+      "id": "aihot",
+      "itemCount": 10,
+      "label": "🤖 aihot · AI 热点速递",
+      "lastSuccessAt": "2026-12-23T08:46:02+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-23T08:46:05+08:00",
+      "id": "techmeme",
+      "itemCount": 5,
+      "label": "📰 Techmeme · 科技新闻聚合",
+      "lastSuccessAt": "2026-12-23T08:46:05+08:00",
+      "message": "公开列表元数据；未提供日期的文章不推断发布时间。",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-23T08:46:02+08:00",
+      "id": "product-hunt-ranking",
+      "itemCount": 0,
+      "label": "🏆 Product Hunt · 热门产品 Top 10",
+      "lastSuccessAt": null,
+      "message": "来源限制访问，已停止该来源",
+      "status": "unavailable"
+    },
+    {
+      "checkedAt": "2026-12-23T08:46:05+08:00",
+      "id": "github-trending-weekly",
+      "itemCount": 0,
+      "label": "📈 GitHub Trending · 周榜",
+      "lastSuccessAt": null,
+      "message": "未取得当天核验的 GitHub Trending 官方周榜前六名",
+      "status": "unavailable"
+    },
+    {
+      "checkedAt": "2026-12-23T08:45:11+08:00",
+      "id": "wechat-appso",
+      "itemCount": 2,
+      "label": "APPSO",
+      "lastSuccessAt": "2026-12-23T08:45:11+08:00",
+      "message": "今日 2 篇",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-23T08:45:11+08:00",
+      "id": "wechat-kazike",
+      "itemCount": 0,
+      "label": "数字生命卡兹克",
+      "lastSuccessAt": "2026-12-23T08:45:11+08:00",
+      "message": "今日未检出新文章",
+      "status": "empty"
+    },
+    {
+      "checkedAt": "2026-12-23T08:45:11+08:00",
+      "id": "wechat-zhidx",
+      "itemCount": 0,
+      "label": "智东西",
+      "lastSuccessAt": "2026-12-23T08:45:11+08:00",
+      "message": "今日未检出新文章",
+      "status": "empty"
+    },
+    {
+      "checkedAt": "2026-12-23T08:45:11+08:00",
+      "id": "wechat-huashu",
+      "itemCount": 0,
+      "label": "花叔",
+      "lastSuccessAt": "2026-12-23T08:45:11+08:00",
+      "message": "今日未检出新文章",
+      "status": "empty"
+    }
+  ],
+  "tagline": "GitHub Trending 官方周榜缺少当日核验材料。Product Hunt 热门场景榜（2026-12-21）未展示，来源限制访问，已停止该来源。",
+  "title": "xAIT 今日"
+}
