@@ -7,6 +7,7 @@ import hashlib
 import importlib.util
 import json
 from pathlib import Path
+import re
 import tempfile
 import unittest
 from unittest.mock import patch
@@ -209,6 +210,25 @@ class LanguageOverlayTests(unittest.TestCase):
         self.assertIn("#x-ai-signals .link-item", javascript)
         self.assertIn("本期第", javascript)
         self.assertIn("部分可用", javascript)
+
+    def test_archive_controls_and_status_templates_are_bilingual(self) -> None:
+        real_catalog_dir = REPOSITORY / "site" / "i18n"
+        with patch.object(xait, "ROOT", REPOSITORY), patch.object(xait, "I18N_DIR", real_catalog_dir):
+            catalog = xait.load_language_catalogs(required=True)["ui"]
+        labels = {
+            "章节快跳", "按月查看", "最新", "明细", "入选依据", "入选规则", "阅读说明",
+            "展开全文", "收起全文", "保留原文", "官方周榜缺少当日核验材料",
+            "热门场景榜（{date}）未展示", "已采集，{count} 条链接未通过安全检查",
+            "▲{score} · {count}评", "▲{score} · 1评",
+            *(f"{month}月" for month in range(1, 13)),
+            *(f"周{day}" for day in "一二三四五六日"),
+        }
+        for label in labels:
+            with self.subTest(label=label):
+                entry = catalog[label]
+                self.assertEqual(label, entry["zh"])
+                self.assertNotRegex(entry["en"], r"[\u3400-\u9fff]")
+                self.assertCountEqual(re.findall(r"\{\w+\}", label), re.findall(r"\{\w+\}", entry["en"]))
 
     def test_build_audits_controls_payload_and_keeps_public_json_unchanged(self) -> None:
         template = xait.TEMPLATE_PATH.read_text(encoding="utf-8")

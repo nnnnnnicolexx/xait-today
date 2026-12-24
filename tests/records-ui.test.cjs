@@ -268,8 +268,12 @@ if (process.env.XAIT_RECORDS_BROWSER_TEST === "1") {
     await page.goto(base);
     await page.waitForFunction(()=>!document.querySelector("#records-workspace").hidden);
     const sourceButton=page.locator("[data-save-project]").first();
+    const projectName=await sourceButton.getAttribute("data-project-title");
+    assert.ok(projectName);
+    assert.equal(await sourceButton.getAttribute("aria-label"),"收藏 "+projectName);
     await sourceButton.click();
     await page.waitForFunction(()=>document.querySelector("[data-save-project]").getAttribute("aria-pressed")==="true");
+    assert.equal(await sourceButton.getAttribute("aria-label"),"已收藏 "+projectName);
     await sourceButton.click();
     await page.locator("#records-editor").waitFor({state:"visible"});
     const capturedId=await page.locator("#records-edit-id").inputValue();
@@ -362,6 +366,8 @@ if (process.env.XAIT_RECORDS_BROWSER_TEST === "1") {
     assert.equal(await page.locator("#sidebar").evaluate(el=>getComputedStyle(el).visibility),"hidden");
     await page.locator('[data-language="en"]').click();
     await page.waitForFunction(()=>document.querySelector("#records-heading").textContent==="My projects");
+    const save=page.locator("[data-save-project]").first();
+    assert.equal(await save.getAttribute("aria-label"),"Save "+await save.getAttribute("data-project-title"));
     assert.match(await page.locator("#records-account").innerText(),/^Account:/);
     await page.waitForFunction(()=>!/[㐀-鿿]/.test(document.querySelector("#records-sync-state").textContent));
     assert.doesNotMatch(await page.locator("#records-feedback").innerText(),/[㐀-鿿]/);

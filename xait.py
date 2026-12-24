@@ -1369,7 +1369,7 @@ def _save_project_button(title: str, url: str, source: str, issue_date: Optional
     values = [html.escape(value, quote=True) for value in (title[:200], url, source, issue_date)]
     return ('<button class="project-save-button" type="button" data-save-project data-no-i18n '
             'data-project-title="{0}" data-project-url="{1}" data-project-source="{2}" '
-            'data-project-issue="{3}" aria-pressed="false" aria-label="收藏项目">'
+            'data-project-issue="{3}" aria-pressed="false" aria-label="收藏 {0}">'
             '<span data-save-label>收藏</span></button>').format(*values)
 
 
@@ -1379,7 +1379,13 @@ def _render_links(section: Dict[str, Any], issue_date: Optional[str] = None) -> 
     items: List[str] = []
     for item in section["items"]:
         title = _link(item["url"], item["title"]) if item.get("url") else "<span>{0}</span>".format(_escape_text(item["title"]))
-        meta = '<span class="link-meta">{0}</span>'.format(_escape_text(item["meta"])) if item.get("meta") else ""
+        metadata = item.get("meta") or ""
+        meta = '<span class="link-meta">{0}</span>'.format(_escape_text(metadata)) if metadata else ""
+        if section["id"] == "hacker-news":
+            score = (re.fullmatch(r"发布 [0-9-]+ · (\d+) 互动/积分 · (\d+) 评论", metadata)
+                     or re.fullmatch(r"（(\d+)↑ (\d+)💬）", metadata))
+            if score:
+                meta = '<span class="link-meta link-score">▲{0} · {1}评</span>'.format(*score.groups()) + meta
         save = _save_project_button(item["title"], item["url"], section["id"], issue_date) if item.get("url") else ""
         items.append('<li class="link-item">{0}{1}{2}</li>'.format(title, save, meta))
     return '<ul class="link-list">\n{0}\n</ul>'.format("\n".join(items))
@@ -1427,58 +1433,81 @@ def _render_product_hunt_ranking(section: Dict[str, Any], issue_date: Optional[s
     return header + '<ol class="ph-ranking-list">{0}</ol>'.format("".join(rows))
 
 
-def _render_table_cell(cell: Any, tag: str, label: Optional[str] = None) -> str:
-    if isinstance(cell, str):
-        body = _escape_text(cell)
-    else:
-        body = _link(cell["url"], cell["text"]) if cell.get("url") else _escape_text(cell["text"])
-    data_label = ' data-label="{0}"'.format(html.escape(label, quote=True)) if tag == "td" and label else ""
-    return "<{0}{1}>{2}</{0}>".format(tag, data_label, body)
+def _meter_value(cell: Any) -> Optional[int]:
+    text = cell if isinstance(cell, str) else cell["text"]
+    if re.fullmatch(r"\+?(?:[0-9]+|[0-9]{1,3}(?:,[0-9]{3})+)", text.strip()):
+        digits = text.strip().lstrip("+").replace(",", "")
+        if len(digits) <= 20:
+            return int(digits)
+    return None
+
+
+def _table_markup(columns: Sequence[str], rows: Sequence[str], extra_class: str = "") -> str:
+    head = "".join('<th scope="col" role="columnheader">{0}</th>'.format(_escape_text(col)) for col in columns)
+    return (
+        '<div class="table-wrap"><table class="data-table{0}" role="table">'
+        '<thead role="rowgroup"><tr role="row">{1}</tr></thead>'
+        '<tbody role="rowgroup">{2}</tbody></table></div>'
+    ).format(extra_class, head, "\n".join(rows))
 
 
 def _render_table(section: Dict[str, Any], issue_date: Optional[str] = None) -> str:
-    head = "".join(_render_table_cell(column, "th") for column in section["columns"])
-    rows = "\n".join(
-        "<tr>{0}</tr>".format("".join(
-            (_render_table_cell(cell, "td", column) if index != 0 or not isinstance(cell, dict) or not cell.get("url") else
-             _render_table_cell(cell, "td", column).replace("</td>", _save_project_button(cell["text"], cell["url"], section["id"], issue_date) + "</td>"))
-            for index, (column, cell) in enumerate(zip(section["columns"], row))
-        ))
-        for row in section["rows"]
-    )
-    return (
-        '<div class="table-wrap"><table class="data-table">'
-        "<thead><tr>{0}</tr></thead><tbody>{1}</tbody></table></div>"
-    ).format(head, rows)
+    columns = section["columns"]
+    maxima = {
+        index: max((_meter_value(row[index]) or 0 for row in section["rows"]), default=0)
+        for index, label in enumerate(columns) if label in {"今日增长", "Star"}
+    }
+    rows = []
+    for row in section["rows"]:
+        cells = []
+        for index, (column, cell) in enumerate(zip(columns, row)):
+            text = cell if isinstance(cell, str) else cell["text"]
+            url = cell.get("url") if isinstance(cell, dict) else None
+            body = _link(url, text) if url else _escape_text(text)
+            if index == 0 and url:
+                body += _save_project_button(text, url, section.get("id", ""), issue_date)
+            if index in maxima:
+                value, maximum = _meter_value(cell), maxima[index]
+                if value is not None:
+                    # Round to the closest tenth. Reserve the empty track for a real zero.
+                    level = max(1, (20 * value + maximum) // (2 * maximum)) if value else 0
+                    body = '<span class="metric" data-meter="{0}">{1}</span>'.format(level, body)
+            elif column == "简介":
+                body = '<span class="repo-description">{0}</span>'.format(body)
+            role = ' role="cell"' if section.get("id") else ""
+            cells.append('<td{0} data-label="{1}">{2}</td>'.format(role, html.escape(column, quote=True), body))
+        rows.append('<tr role="row">{0}</tr>'.format("".join(cells)))
+    return _table_markup(columns, rows)
 
 
 def _render_wechat(section: Dict[str, Any]) -> str:
     panels: List[str] = []
+    quiet: List[str] = []
     for account in section["accounts"]:
-        entries: List[str] = []
+        account_link = _link(account["sourceUrl"], account["name"], "wechat-account")
+        if not account["items"] and account["statusTone"] == "quiet":
+            quiet.append(account_link)
+            continue
+        entries = []
         for item in account["items"]:
             title = _link(item["url"], item["title"]) if item.get("url") else "<span>{0}</span>".format(_escape_text(item["title"]))
             entries.append(
-                '<li class="wechat-item"><span class="wechat-badge">{0}</span>'
-                '<span class="wechat-copy">{1}<span class="wechat-meta">{2}</span></span></li>'.format(
-                    _escape_text(item["badge"]), title, _escape_text(item["meta"])
+                '<li class="wechat-item"><span class="wechat-copy">{0}<span class="wechat-meta">{1}</span></span></li>'.format(
+                    title, _escape_text(item["meta"])
                 )
             )
-        item_html = '<ol class="wechat-list">{0}</ol>'.format("".join(entries)) if entries else '<div class="wechat-empty">当前快照没有公开文章</div>'
+        item_html = '<ol class="wechat-list">{0}</ol>'.format("".join(entries)) if entries else ""
         panels.append(
             '<section class="wechat-panel" aria-label="{0}每日推文">'
-            '<div class="wechat-panel-head"><span class="wechat-account">{0}</span>'
-            '<span class="wechat-state {1}">{2}</span></div>{3}'
-            '<div class="wechat-origin">{4}</div></section>'.format(
-                _escape_text(account["name"]),
-                html.escape(account["statusTone"], quote=True),
-                _escape_text(account["status"]),
-                item_html,
-                _link(account["sourceUrl"], "公开文章列表"),
+            '<div class="wechat-panel-head">{1}<span class="wechat-state {2}">{3}</span></div>{4}</section>'.format(
+                html.escape(account["name"], quote=True), account_link, html.escape(account["statusTone"], quote=True),
+                _escape_text(account["status"]), item_html,
             )
         )
-    return '<p class="wechat-overview">{0}</p><div class="wechat-grid">{1}</div>'.format(
-        _escape_text(section["overview"]), "".join(panels)
+    if quiet:
+        panels.append('<div class="wechat-quiet"><span>无新增</span> · {0}</div>'.format(" · ".join(quiet)))
+    return '<div class="wechat-grid">{0}</div><p class="wechat-overview">{1}</p>'.format(
+        "".join(panels), _escape_text(section["overview"])
     )
 
 
@@ -1541,35 +1570,50 @@ V2_SOURCE_MODULES = (
 )
 
 
-def render_editorial(issue: Dict[str, Any]) -> str:
-    """Render the v2 collection ledger and derived daily briefing only."""
-    if issue.get("schemaVersion") != 2:
-        return ""
-    issue = active_issue(issue)
+def _render_collection(issue: Dict[str, Any]) -> str:
+    tagline = '<p class="tagline">{0}</p>'.format(_escape_text(issue["tagline"]))
+    if issue["schemaVersion"] == 1:
+        return tagline
     status_labels = {"ok": "成功", "partial": "部分可用", "empty": "无新增", "unavailable": "不可用", "stale": "沿用旧快照", "not_run": "未运行"}
     counts = {status: sum(source["status"] == status for source in issue["sources"]) for status in status_labels}
-    summary = " / ".join("{0} {1}".format(label, counts[status]) for status, label in status_labels.items())
+    summary = " / ".join("{0} {1}".format(label, counts[status]) for status, label in status_labels.items() if counts[status])
     headings = ("来源", "状态", "检查时间", "最近成功", "条数", "说明")
     rows = []
     for source in issue["sources"]:
         values = (source["label"], status_labels[source["status"]], source["checkedAt"] or "未记录",
                   source["lastSuccessAt"] or "未记录", str(source["itemCount"]), source["message"] or "—")
-        rows.append('<tr>{0}</tr>'.format("".join(
-            '<td data-label="{0}">{1}</td>'.format(label, _escape_text(value)) for label, value in zip(headings, values)
+        rows.append('<tr role="row" data-status="{0}">{1}</tr>'.format(source["status"], "".join(
+            '<td role="cell" data-label="{0}">{1}</td>'.format(label, _escape_text(value)) for label, value in zip(headings, values)
         )))
     if not rows:
-        rows.append('<tr><td colspan="6">本期没有来源记录</td></tr>')
-    window = "{0} 至 {1}（北京时间；含起点，不含终点）".format(
-        _strict_datetime(issue["edition"]["windowStart"], "edition.windowStart").astimezone(CST).strftime("%Y-%m-%d %H:%M"),
-        _strict_datetime(issue["edition"]["windowEnd"], "edition.windowEnd").astimezone(CST).strftime("%Y-%m-%d %H:%M"),
-    )
-    collection = (
-        '<section class="section collection-status" id="collection-status"><h2>采集概况</h2>'
-        '<p class="collection-summary">{0}</p><p class="collection-window">{1}</p>'
-        '<details class="collection-details"><summary>查看来源状态与采集时间</summary>'
-        '<div class="table-wrap"><table class="data-table collection-table"><thead><tr>{2}</tr></thead>'
-        '<tbody>{3}</tbody></table></div></details></section>'
-    ).format(_escape_text(summary), _escape_text(window), "".join('<th scope="col">{0}</th>'.format(label) for label in headings), "".join(rows))
+        rows.append('<tr role="row"><td role="cell" colspan="6">本期没有来源记录</td></tr>')
+    start = _strict_datetime(issue["edition"]["windowStart"], "edition.windowStart").astimezone(CST)
+    end = _strict_datetime(issue["edition"]["windowEnd"], "edition.windowEnd").astimezone(CST)
+    window = "{0:%Y-%m-%d %H:%M} 至 {1:%Y-%m-%d %H:%M}（北京时间；含起点，不含终点）".format(start, end)
+    total = sum(source["itemCount"] for source in issue["sources"])
+    return (
+        '<section class="section collection-status" id="collection-status">'
+        '<details class="collection-details"><summary title="查看来源状态与采集时间">'
+        '<span>{0}/{1} <span>采集成功</span></span><span>{2} <span>条记录</span></span>'
+        '<span>{7:%H:%M} CST</span><span class="detail-link">明细</span></summary>'
+        '<div class="collection-panel"><h2>采集概况</h2>{3}'
+        '<p class="collection-summary">{4}</p><p class="collection-window">{5}</p>'
+        '{6}</div></details></section>'
+    ).format(counts["ok"], len(issue["sources"]), total, tagline, _escape_text(summary),
+             _escape_text(window), _table_markup(headings, rows, " collection-table"), end)
+
+
+def _source_title(title: str, compact: bool = False) -> str:
+    """Separate optional source symbols from the localizable label."""
+    symbol, _, name = title.partition(" ")
+    if symbol not in {"📈", "🌱", "📰", "💬", "🧪", "🚀", "🟢", "🏆"} or not name:
+        return _escape_text(title)
+    if compact:
+        return _escape_text(name.partition(" · ")[0])
+    return '<span class="source-symbol" aria-hidden="true">{0} </span>{1}'.format(symbol, _escape_text(name))
+
+
+def _render_brief(issue: Dict[str, Any]) -> str:
     sources = {source["id"]: source for source in issue["sources"]}
     category_labels = {"models": "模型", "products": "产品", "research": "研究", "tutorials": "教程", "industry": "行业", "opensource": "开源", "other": "综合"}
     cards = []
@@ -1577,13 +1621,15 @@ def render_editorial(issue: Dict[str, Any]) -> str:
         item = group["representative"]
         timestamp = _strict_datetime(item["publishedAt"], "article.publishedAt").astimezone(CST).strftime("%m-%d %H:%M")
         meta = '{0} · <time datetime="{1}">{2}</time>（北京时间） · {3}'.format(
-            _escape_text(sources[item["sourceId"]]["label"]), html.escape(item["publishedAt"], quote=True),
+            _source_title(sources[item["sourceId"]]["label"], compact=True), html.escape(item["publishedAt"], quote=True),
             timestamp, category_labels[item["category"]],
         )
-        body = '<h3>{0}</h3><p class="brief-meta">{1}</p>'.format(_link(group["url"], item["title"]), meta)
+        body = (
+            '<details class="brief-evidence"><summary class="brief-meta" title="入选依据">{0}</summary>'
+            '<p class="brief-reason">{1}</p></details><h3>{2}</h3>'
+        ).format(meta, _escape_text(group["reason"]), _link(group["url"], item["title"]))
         if item.get("summary"):
             body += '<p class="brief-summary">{0}</p>'.format(_escape_text(item["summary"]))
-        body += '<p class="brief-reason">{0}</p>'.format(_escape_text(group["reason"]))
         if group["relatedLinks"]:
             links = "".join('<li>{0}<span class="brief-related-source"> · {1}</span></li>'.format(
                 _link(link["url"], link["title"]), _escape_text(sources[link["sourceId"]]["label"])
@@ -1593,11 +1639,19 @@ def render_editorial(issue: Dict[str, Any]) -> str:
     brief_body = '<div class="brief-grid">{0}</div>'.format("".join(cards)) if cards else (
         '<p class="brief-empty">本期没有满足条件的今日必读。仅采用窗口内发布时间明确、采集成功且与 AI 相关的公开文章；日期不明或来源受限的内容请在按来源阅读中查看。</p>'
     )
-    briefing = (
-        '<section class="section today-brief" id="today-brief"><h2>今日必读</h2>'
-        '<p class="brief-policy">标题或摘要含 AI 相关词，按来源记录的发布时间排序，最多 5 条；每个代表来源最多 2 条，Hacker News 各频道共用额度。相同公开链接、明确原文链接或事件标识可合并；不按相似标题合并。来源收录时间不等同于原文首发时间。</p>{0}</section>'
+    return (
+        '<section class="section today-brief" id="today-brief" tabindex="-1">'
+        '<div class="brief-heading"><h2>今日必读</h2><details class="brief-rules"><summary>入选规则</summary>'
+        '<p class="brief-policy">标题或摘要含 AI 相关词，按来源记录的发布时间排序，最多 5 条；每个代表来源最多 2 条，Hacker News 各频道共用额度。相同公开链接、明确原文链接或事件标识可合并；不按相似标题合并。来源收录时间不等同于原文首发时间。</p></details></div>{0}</section>'
     ).format(brief_body)
-    return collection + "\n" + briefing
+
+
+def render_editorial(issue: Dict[str, Any]) -> str:
+    """Render the standalone v2 ledger and daily briefing."""
+    if issue.get("schemaVersion") != 2:
+        return ""
+    issue = active_issue(issue)
+    return _render_collection(issue) + "\n" + _render_brief(issue)
 
 
 def _section_visible(issue: Dict[str, Any], section: Dict[str, Any]) -> bool:
@@ -1627,92 +1681,119 @@ def _render_source_section(
         "module-source section-{0}{1}".format(section["kind"], " module-source-wide" if wide else "")
         if module else "section section-{0}".format(section["kind"])
     )
+    section_id = html.escape(section["id"], quote=True)
+    toggle = ""
+    if section["kind"] in {"table", "wechat"} or section["id"] in {"techmeme", "hacker-news", "product-hunt"}:
+        toggle = (
+            '<button type="button" class="source-expand" aria-expanded="false" '
+            'aria-controls="items-{0}" title="展开全文" aria-label="展开全文" hidden></button>'
+        ).format(section_id)
     return (
-        '          <section class="{0}" id="{1}">\n'
-        "            <{2}>{3}</{2}>\n"
-        '            <div class="content">{4}</div>\n'
-        "          </section>"
-    ).format(
-        classes,
-        html.escape(section["id"], quote=True),
-        heading,
-        _escape_text(section["title"]),
-        body,
+        '<section class="{0}" id="{1}" tabindex="-1">'
+        '<div class="source-heading"><{2}>{3}</{2}>{4}</div>'
+        '<div class="content" id="items-{1}">{5}</div></section>'
+    ).format(classes, section_id, heading, _source_title(section["title"]), toggle, body)
+
+
+CHAPTER_LABELS = {
+    "module-chinese-signals": "中文", "module-news-discussion": "资讯",
+    "module-products-opensource": "开源", "module-research": "论文",
+    "module-frontline-signals": "一线", "module-other": "其它",
+}
+
+
+def _render_reading(issue: Dict[str, Any]) -> Tuple[str, str]:
+    """Return navigation and reading surfaces from the same visible source list."""
+    visible = [section for section in issue["sections"] if _section_visible(issue, section)]
+    by_id = {section["id"]: section for section in visible}
+    chapters: List[Tuple[str, str, str]] = []
+    modules: Dict[str, str] = {}
+    editorial = issue["schemaVersion"] == 2
+
+    def source(section: Dict[str, Any], wide: bool = False) -> str:
+        return _render_source_section(section, "h3" if editorial else "h2", module=editorial,
+                                      wide=wide, issue_date=issue["date"])
+
+    if editorial:
+        chapters.append(("today-brief", "今日必读", "必读"))
+    # Recent launches fit alongside the accounts. Keep a product chapter even
+    # when launches are the only available product source.
+    launches = ""
+    if "product-hunt" in by_id and any(key in by_id for key in ("github-trending", "weekly-high-stars", PRODUCT_HUNT_RANKING_ID)):
+        launches = source(by_id.pop("product-hunt"))
+
+    for module_id, title, section_ids in (*V2_SOURCE_MODULES, ("module-other", "来源", ())):
+        members = [by_id.pop(key) for key in section_ids if key in by_id] if section_ids else list(by_id.values())
+        if not members:
+            continue
+        content = "\n".join(source(item, len(members) == 1 or item["id"] == PRODUCT_HUNT_RANKING_ID) for item in members)
+        if editorial:
+            modules[module_id] = (
+                '<section class="content-module" id="{0}" tabindex="-1"><h2 class="module-heading">{1}</h2>'
+                '<div class="module-grid">{2}</div></section>'
+            ).format(module_id, _escape_text(title), content)
+        else:
+            modules[module_id] = '<div class="legacy-group" id="{0}" tabindex="-1">{1}</div>'.format(module_id, content)
+        chapters.append((module_id, title, CHAPTER_LABELS[module_id]))
+
+    links = "".join(
+        '<a href="#{0}" title="{1}"><span>{2:02d}</span>{3}</a>'.format(key, title, index, label)
+        for index, (key, title, label) in enumerate(chapters, 1)
     )
+    nav = ('<nav class="reading-nav module-nav" aria-label="按来源跳转">'
+           '<div class="sidebar-label">章节快跳</div>{0}</nav>').format(links) if links else ""
+    news = modules.pop("module-news-discussion", "")
+    side = modules.pop("module-chinese-signals", "") + launches
+    if side:
+        side = '<div class="signal-side">{0}</div>'.format(side)
+    matrix = '<div class="signal-matrix">{0}{1}</div>'.format(news, side) if news or side else ""
+    body = matrix + "\n".join(modules.values())
+    if editorial:
+        body = (_render_brief(issue) + '<section class="section source-reading" id="source-reading">'
+                '<h2 class="visually-hidden">按来源阅读</h2>' + body + '</section>')
+    return nav, body
 
 
 def _render_sections(issue: Dict[str, Any]) -> str:
+    """Standalone public sections for language extraction and non-template callers."""
     issue = active_issue(issue)
-    visible_sections = [section for section in issue["sections"] if _section_visible(issue, section)]
-    if issue["schemaVersion"] == 1:
-        return "\n".join(_render_source_section(section, issue_date=issue["date"]) for section in visible_sections)
-
-    by_id = {section["id"]: section for section in visible_sections}
-    modules = []
-    module_nav = []
-    claimed: Set[str] = set()
-    for module_id, title, section_ids in V2_SOURCE_MODULES:
-        members = [by_id[section_id] for section_id in section_ids if section_id in by_id]
-        if not members:
-            continue
-        claimed.update(section["id"] for section in members)
-        module_nav.append('<a href="#{0}">{1}</a>'.format(module_id, _escape_text(title)))
-        modules.append(
-            '<section class="content-module" id="{0}"><h2 class="module-heading">{1}</h2>'
-            '<div class="module-grid">{2}</div></section>'.format(
-                module_id,
-                _escape_text(title),
-                "\n".join(
-                    _render_source_section(section, "h3", module=True,
-                                           wide=len(members) == 1 or section["id"] == PRODUCT_HUNT_RANKING_ID,
-                                           issue_date=issue["date"])
-                    for section in members
-                ),
-            )
-        )
-    remainder = [section for section in visible_sections if section["id"] not in claimed]
-    if remainder:
-        module_id, title = "module-other", "来源"
-        module_nav.append('<a href="#{0}">{1}</a>'.format(module_id, _escape_text(title)))
-        modules.append(
-            '<section class="content-module" id="{0}"><h2 class="module-heading">{1}</h2>'
-            '<div class="module-grid">{2}</div></section>'.format(
-                module_id,
-                _escape_text(title),
-                "\n".join(
-                    _render_source_section(section, "h3", module=True, wide=len(remainder) == 1, issue_date=issue["date"])
-                    for section in remainder
-                ),
-            )
-        )
-    nav = '<nav class="reading-nav module-nav" aria-label="按来源跳转">{0}</nav>'.format("".join(module_nav))
-    return (
-        render_editorial(issue)
-        + '\n<section class="section source-reading" id="source-reading"><h2>按来源阅读</h2>'
-        + nav + "\n" + "\n".join(modules) + "\n</section>"
-    )
+    nav, body = _render_reading(issue)
+    return (_render_collection(issue) if issue["schemaVersion"] == 2 else "") + nav + body
 
 
 def _render_history_links(dates: Sequence[str], selected: str, prefix: str) -> str:
-    lines: List[str] = []
-    for issue_date in reversed(dates):
-        active = " active" if issue_date == selected else ""
-        href = "{0}archive/{1}/".format(prefix, issue_date)
-        lines.append(
-            '      <a class="sidebar-link{0}" href="{1}"{2}>{3}</a>'.format(
-                active,
-                html.escape(href, quote=True),
-                ' aria-current="page"' if active else "",
-                issue_date,
+    months: Dict[str, List[str]] = {}
+    for day in reversed(dates):
+        weekday = "周" + "一二三四五六日"[Date.fromisoformat(day).weekday()]
+        active = day == selected
+        months.setdefault(day[:7], []).append(
+            '<a class="sidebar-link{0}" href="{1}archive/{2}/"{3}>{2}<span>{4}</span>{5}</a>'.format(
+                " active" if active else "", html.escape(prefix, quote=True), day,
+                ' aria-current="page"' if active else "", weekday,
+                '<strong>最新</strong>' if day == dates[-1] else "",
             )
         )
-    return "\n".join(lines)
+    tabs, groups = [], []
+    show_year = len({month[:4] for month in months}) > 1
+    for month, links in months.items():
+        pressed = month == selected[:7]
+        label = month if show_year else "{0}月".format(int(month[5:]))
+        tabs.append(
+            '<button type="button" aria-controls="month-{0}" aria-pressed="{1}" title="{0}">{2}</button>'.format(
+                month, "true" if pressed else "false", label)
+        )
+        groups.append('<div class="archive-month" id="month-{0}" aria-label="{0}">{1}</div>'.format(
+            month, "\n".join(links)))
+    return ('<div class="month-tabs" role="group" aria-label="按月查看" hidden>{0}</div>'
+            '<div class="archive-list">{1}</div>').format("".join(tabs), "\n".join(groups))
 
 
 def _render_page(
     template: str, issue: Dict[str, Any], dates: Sequence[str], is_home: bool,
     catalogs: Optional[Dict[str, Dict[str, Dict[str, str]]]] = None,
 ) -> str:
+    issue = active_issue(issue)
+    chapters, reading = _render_reading(issue)
     issue_date = issue["date"]
     prefix = "" if is_home else "../../"
     canonical = PUBLIC_BASE_URL if is_home else "{0}archive/{1}/".format(PUBLIC_BASE_URL, issue_date)
@@ -1729,8 +1810,11 @@ def _render_page(
         "{{ISSUE_LABEL}}": "最新一期" if is_home else "历史归档",
         "{{ISSUE_DATE}}": issue_date,
         "{{ISSUE_JSON_HREF}}": "{0}issues/{1}.json".format(prefix, issue_date),
-        "{{CARD_TAG}}": "最新一期" if is_home else "历史简报",
-        "{{SECTIONS}}": _render_sections(issue),
+        "{{ISSUE_NUMBER}}": "{0:03d}".format(dates.index(issue_date) + 1),
+        "{{ISSUE_COUNT}}": str(len(dates)),
+        "{{COLLECTION}}": _render_collection(issue),
+        "{{CHAPTER_LINKS}}": chapters,
+        "{{SECTIONS}}": reading,
         "{{GENERATED_AT}}": _escape_text(issue["generatedAt"]),
         "{{HEALTH_HREF}}": prefix + "health.json",
         "{{LANGUAGE_DATA}}": render_language_data(issue, catalogs) if "{{LANGUAGE_DATA}}" in template else "",

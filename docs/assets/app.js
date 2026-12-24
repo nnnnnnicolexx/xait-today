@@ -84,31 +84,9 @@
     safeWrite(THEME_KEY, selected);
   };
 
-  const applySidebar = (collapsed) => {
-    const sidebar = document.getElementById("sidebar");
-    const toggle = document.getElementById("sidebar-toggle");
-    if (!sidebar || !toggle) return;
-    sidebar.classList.toggle("collapsed", collapsed);
-    sidebar.inert = collapsed;
-    sidebar.setAttribute("aria-hidden", String(collapsed));
-    document.body.classList.toggle("sidebar-collapsed", collapsed);
-    toggle.textContent = collapsed ? "›" : "‹";
-    toggle.setAttribute("aria-expanded", String(!collapsed));
-    sidebarLabel();
-    safeWrite(SIDEBAR_KEY, collapsed ? "collapsed" : "expanded");
-  };
-
   document.querySelectorAll(".theme-btn").forEach((button) => {
     button.addEventListener("click", () => applyTheme(button.dataset.theme));
   });
-
-  const sidebarToggle = document.getElementById("sidebar-toggle");
-  if (sidebarToggle) {
-    sidebarToggle.addEventListener("click", () => {
-      const sidebar = document.getElementById("sidebar");
-      applySidebar(Boolean(sidebar && !sidebar.classList.contains("collapsed")));
-    });
-  }
 
   let savedTheme = safeRead(THEME_KEY);
   if (savedTheme === null) {
@@ -130,10 +108,119 @@
       safeRemove(PREVIOUS_SIDEBAR_KEY);
     }
   }
-  const compactViewport = window.matchMedia("(max-width: 840px)").matches;
-  // A desktop preference must never leave the archive drawer covering a phone
-  // viewport on load. Readers can still open it explicitly with the toggle.
-  applySidebar(compactViewport || savedSidebar === "collapsed");
+  const compactViewport = window.matchMedia("(max-width: 840px)");
+  const sidebar = document.getElementById("sidebar");
+  const sidebarToggle = document.getElementById("sidebar-toggle");
+  const backdrop = document.querySelector(".sidebar-backdrop");
+  const settings = document.querySelector(".settings-drawer");
+  const main = document.getElementById("main-content");
+
+  const applySidebar = (collapsed) => {
+    if (!sidebar || !sidebarToggle) return;
+    const overlay = compactViewport.matches && !collapsed;
+    sidebar.classList.toggle("collapsed", collapsed);
+    sidebar.inert = collapsed;
+    sidebar.setAttribute("aria-hidden", String(collapsed));
+    document.body.classList.toggle("sidebar-collapsed", collapsed);
+    document.body.classList.toggle("drawer-open", overlay);
+    if (backdrop) backdrop.hidden = !overlay;
+    if (main) main.inert = overlay;
+    sidebarToggle.setAttribute("aria-expanded", String(!collapsed));
+    sidebarLabel();
+  };
+  const setViewport = () => {
+    if (compactViewport.matches && sidebar && sidebar.contains(document.activeElement)) sidebarToggle.focus();
+    if (settings) settings.open = !compactViewport.matches;
+    applySidebar(compactViewport.matches || savedSidebar === "collapsed");
+  };
+  setViewport();
+  compactViewport.addEventListener("change", setViewport);
+  const closeDrawer = () => {
+    applySidebar(true);
+    sidebarToggle.focus({ preventScroll: true });
+  };
+  if (sidebarToggle && sidebar) sidebarToggle.addEventListener("click", () => {
+    const collapse = !sidebar.classList.contains("collapsed");
+    if (!compactViewport.matches) {
+      savedSidebar = collapse ? "collapsed" : "expanded";
+      safeWrite(SIDEBAR_KEY, savedSidebar);
+    }
+    applySidebar(collapse);
+    sidebarToggle.focus({ preventScroll: true });
+  });
+  if (backdrop) backdrop.addEventListener("click", closeDrawer);
+
+  // Scope dismissal to reader disclosures. A library form may contain unsaved work.
+  const openPanels = () => Array.from(document.querySelectorAll(
+    ".collection-details[open], .brief-rules[open], .settings-drawer[open]"
+  )).filter((panel) => panel !== settings || compactViewport.matches);
+  document.addEventListener("click", (event) => {
+    openPanels().forEach((panel) => {
+      if (!panel.contains(event.target)) panel.open = false;
+    });
+  });
+  document.addEventListener("keydown", (event) => {
+    if (event.key !== "Escape" || event.defaultPrevented || document.querySelector("dialog[open]")) return;
+    if (document.body.classList.contains("drawer-open")) {
+      closeDrawer();
+      return;
+    }
+    const panel = event.target.closest(".brief-event details[open]") || openPanels()[0];
+    if (panel) {
+      panel.open = false;
+      panel.querySelector("summary").focus();
+    }
+  });
+
+  const monthTabs = document.querySelector(".month-tabs");
+  if (monthTabs) {
+    const archive = document.querySelector(".archive-list");
+    const selectMonth = (selected) => {
+      monthTabs.querySelectorAll("button").forEach((button) => {
+        button.setAttribute("aria-pressed", String(button === selected));
+        document.getElementById(button.getAttribute("aria-controls")).hidden = button !== selected;
+      });
+      const current = archive.querySelector(".archive-month:not([hidden]) .active");
+      archive.scrollTop = current ? Math.max(0, current.offsetTop - archive.clientHeight / 2) : 0;
+    };
+    monthTabs.hidden = false;
+    monthTabs.querySelectorAll("button").forEach((button) => {
+      button.addEventListener("click", () => selectMonth(button));
+    });
+    selectMonth(monthTabs.querySelector('[aria-pressed="true"]'));
+  }
+
+  const chapters = Array.from(document.querySelectorAll(".module-nav a"));
+  const highlightChapter = () => {
+    const selected = chapters.find((link) => link.hash === location.hash) || chapters[0];
+    chapters.forEach((link) => {
+      if (link === selected) link.setAttribute("aria-current", "location");
+      else link.removeAttribute("aria-current");
+    });
+  };
+  chapters.forEach((link) => link.addEventListener("click", () => {
+    if (compactViewport.matches) applySidebar(true);
+    document.getElementById(link.hash.slice(1)).focus({ preventScroll: true });
+  }));
+  highlightChapter();
+  window.addEventListener("hashchange", highlightChapter);
+
+  const expandButtons = document.querySelectorAll(".source-expand");
+  const labelExpand = (button) => {
+    const label = uiText(button.getAttribute("aria-expanded") === "true" ? "收起全文" : "展开全文");
+    button.title = label;
+    button.setAttribute("aria-label", label);
+  };
+  expandButtons.forEach((button) => {
+    const source = button.closest("section");
+    source.classList.add("compact-source");
+    button.hidden = false;
+    button.addEventListener("click", () => {
+      const compact = source.classList.toggle("compact-source");
+      button.setAttribute("aria-expanded", String(!compact));
+      labelExpand(button);
+    });
+  });
 
   // Translation is an inert, build-time catalog. Only original text nodes and
   // descriptive attributes are changed: links, numbers, code and source data stay intact.
@@ -163,13 +250,13 @@
 
   const ignoredSelector = "script, style, template, code, pre, [data-no-i18n], #language-status";
   const metadataSelector = [
-    ".meta", ".tagline", ".issue-header", ".card-header", ".site-footer",
-    ".sidebar", ".collection-status", ".brief-meta", ".brief-reason", ".brief-policy",
-    ".brief-empty", ".brief-related summary", ".link-meta", "#x-ai-signals .link-item", ".x-signal-disclaimer", ".ph-ranking-meta", ".ph-ranking-note", ".ph-ranking-rank", ".ph-ranking-points", ".ph-ranking-insights", ".wechat-meta", ".wechat-badge",
-    ".wechat-state", ".wechat-origin", ".wechat-overview", ".wechat-item-badge", ".wechat-item-copy > span", ".social-meta", ".social-heat", ".social-rank-meta", ".social-rank-heat", ".social-rank-note", ".social-rank-date", ".social-rank-origin", ".social-rank-overview",
+    ".tagline", ".issue-header", ".site-footer", ".sidebar", ".collection-status",
+    ".brief-meta", ".brief-reason", ".brief-policy", ".brief-empty", ".brief-related-source",
+    ".brief-related summary", ".link-meta", "#x-ai-signals .link-item", ".x-signal-disclaimer",
+    ".ph-ranking-meta", ".ph-ranking-note", ".ph-ranking-rank", ".ph-ranking-points", ".ph-ranking-insights",
+    ".wechat-meta", ".wechat-state", ".wechat-overview", ".social-meta", ".social-heat",
     ".social-status", ".social-origin", ".social-overview", ".social-origin-details summary",
-    "#source-health", ".wechat-empty", ".social-empty", ".reading-nav", ".module-nav",
-    ".settings-summary", ".settings-label", ".section h2", ".module-heading", ".module-source h3",
+    "#source-health", ".social-empty", ".settings-summary", ".source-heading", ".module-heading",
     ".data-table th", ".theme-switcher", ".original-content-toggle", ".translation-notice"
   ].join(",");
   const textRecords = [];
@@ -178,11 +265,11 @@
   while ((textNode = walker.nextNode())) {
     const parent = textNode.parentElement;
     if (!parent || parent.closest(ignoredSelector) || !textNode.nodeValue.trim()) continue;
-    textRecords.push({ node: textNode, original: textNode.nodeValue, metadata: parent.tagName === "TITLE" || Boolean(parent.closest(metadataSelector)), heat: Boolean(parent.closest(".social-heat, .social-rank-heat")) });
+    textRecords.push({ node: textNode, original: textNode.nodeValue, metadata: parent.tagName === "TITLE" || Boolean(parent.closest(metadataSelector)), heat: Boolean(parent.closest(".social-heat")) });
   }
   const attributeRecords = [];
   document.querySelectorAll("[title], [aria-label], [data-label], meta[name='description'], meta[property='og:title'], meta[property='og:description']").forEach((element) => {
-    if (element.closest("script, style, template, code, pre") || element.id === "sidebar-toggle" || element.id === "sidebarToggle") return;
+    if (element.closest("script, style, template, code, pre, [data-save-project], .source-expand") || element.id === "sidebar-toggle" || element.id === "sidebarToggle") return;
     const attributes = element.tagName === "META" ? ["content"] : ["title", "aria-label", "data-label"];
     attributes.forEach((attribute) => {
       if (element.hasAttribute(attribute)) attributeRecords.push({ element, attribute, original: element.getAttribute(attribute) });
@@ -193,14 +280,19 @@
     if (language !== "en") return source;
     const exact = ownEntry(languageData.ui, source);
     if (exact && exact.en) return exact.en;
+    if (!/[\u3400-\u9fff]/u.test(source)) return source;
     let result = source;
     // These anchored formats describe UI metadata, never news prose or identifiers.
     const replacements = [
+      [/^已采集，(\d+) 条链接未通过安全检查$/, (_, count) =>
+        uiText("已采集，{count} 条链接未通过安全检查").replace("{count}", count)],
+      [/^▲([\d,]+) · ([\d,]+)评$/, (_, score, count) =>
+        uiText(count === "1" ? "▲{score} · 1评" : "▲{score} · {count}评").replace("{score}", score).replace("{count}", count)],
       [/^xAIT 今日( · \d{4}-\d{2}-\d{2})?$/, (_, suffix = "") => `xAIT Today${suffix}`],
       [/^本期第 (\d+) 位$/, (_, rank) => `Issue rank #${rank}`],
       [/^今日 (\d+) 篇$/, (_, count) => `${count} article${count === "1" ? "" : "s"} today`],
       [/^相关报道（(\d+)）$/, (_, count) => `Related coverage (${count})`],
-      [/^（北京时间） · (模型|产品|研究|教程|行业|开源|综合)$/, (_, category) => ` (China Standard Time, UTC+08:00) · ${uiText(category)}`],
+      [/^（北京时间） · (模型|产品|研究|教程|行业|开源|综合)$/, (_, category) => ` UTC+08:00 · ${uiText(category)}`],
       [/^采集于 ([^·]+?)(?: · (今日|最近))?$/, (_, date, badge) => `Collected on ${date}${badge ? ` · ${uiText(badge)}` : ""}`],
       [/^沿用 ([\d-]+)$/, (_, date) => `Previous snapshot from ${date}`],
       [/^公开快照生成于 (.+)$/, (_, date) => `Public snapshot generated at ${date}`],
@@ -221,6 +313,10 @@
       .sort(([left], [right]) => right.length - left.length);
     phrases.forEach(([text, entry]) => { result = result.split(text).join(entry.en); });
     result = result
+      // Some issue taglines join a weekly report and a dated ranking notice.
+      .replace(/热门场景榜（(\d{4}-\d{2}-\d{2})）未展示(，?)/g, (_, date, separator) =>
+        uiText("热门场景榜（{date}）未展示").replace("{date}", date) + (separator ? ". " : ""))
+      .replace(/。/g, ". ").trimEnd()
       .replace(/成功 (\d+)/g, "Success $1")
       .replace(/部分可用 (\d+)/g, "Partial $1")
       .replace(/无新增 (\d+)/g, "No new items $1")
@@ -253,7 +349,7 @@
         .replace(/评论/g, "comments")
         .replace(/积分/g, "points");
     } else {
-      result = result.replace(/(\d+) 评论(?=$| · )/g, "$1 comments");
+      result = result.replace(/(\d+) 评论(?=$| · )/g, (_, count) => count + (count === "1" ? " comment" : " comments"));
     }
     return result;
   };
@@ -263,7 +359,7 @@
     const ui = catalogEntry(languageData.ui, original);
     const content = catalogEntry(languageData.content, original);
     let translated = source;
-    if (ui) translated = ui[language] ? ui[language].trim() : source;
+    if (ui) translated = ui[language] || source;
     else if (content && !originalContent) translated = content[language] ? content[language].trim() : source;
     else if (metadata) translated = translateMetadata(source, heat);
     return original.slice(0, original.indexOf(source)) + translated + original.slice(original.indexOf(source) + source.length);
@@ -282,20 +378,20 @@
     const entry = catalogEntry(languageData.content, record.original);
     return !entry || !entry[language];
   });
+  // One marker per source keeps short rows readable. Keep the live count at item level.
   const fallbackRecords = [];
-  const appendFallback = (element, section) => {
+  document.querySelectorAll(".today-brief, .module-source, .legacy-group .section, .signal-side > .section").forEach((element) => {
+    const items = element.querySelectorAll(
+      ".brief-event, .wechat-copy, .social-copy, .link-item, .ph-ranking-item, .data-table tbody tr td:last-child"
+    );
+    const heading = element.querySelector(".source-heading, .brief-heading");
+    if (!heading) return;
     const badge = document.createElement("span");
-    badge.className = "translation-unavailable" + (section ? " translation-section-notice" : "");
+    badge.className = "translation-unavailable";
     badge.hidden = true;
-    if (section) {
-      const heading = element.querySelector("h2");
-      if (heading) heading.insertAdjacentElement("afterend", badge);
-      else element.appendChild(badge);
-    } else element.appendChild(badge);
-    fallbackRecords.push({ element, badge, section });
-  };
-  document.querySelectorAll(".brief-event, .wechat-copy, .wechat-item-copy, .social-copy, .social-rank-copy, .link-item, .ph-ranking-item, .section-table .data-table tbody tr td:last-child").forEach((element) => appendFallback(element, false));
-  document.querySelectorAll(".section-blocks:not(#source-health)").forEach((element) => appendFallback(element, true));
+    heading.appendChild(badge);
+    fallbackRecords.push({ items: items.length ? Array.from(items) : [element], badge });
+  });
 
   const updateLanguage = (selected, updateUrl = false) => {
     language = selected === "en" ? "en" : "zh";
@@ -314,12 +410,14 @@
       originalToggle.setAttribute("title", uiText("仅切换新闻内容，界面语言保持不变"));
     }
     let missing = 0;
-    fallbackRecords.forEach(({ element, badge, section }) => {
-      const show = !originalContent && untranslatedIn(element);
-      badge.hidden = !show;
-      badge.textContent = uiText(section ? "部分内容保留原文 · 暂无译文" : "原文 · 暂无译文");
-      if (show) missing += 1;
+    fallbackRecords.forEach(({ items, badge }) => {
+      const count = originalContent ? 0 : items.filter(untranslatedIn).length;
+      badge.hidden = count === 0;
+      badge.textContent = uiText("保留原文");
+      badge.title = uiText("部分内容保留原文 · 暂无译文");
+      missing += count;
     });
+    expandButtons.forEach(labelExpand);
     const notice = document.getElementById("translation-notice");
     if (notice) notice.textContent = uiText(originalContent ? "当前显示新闻原文；界面语言保持不变，来源链接始终保留。" : "译文由 AI 辅助预生成，仅供阅读参考；原文及来源链接始终保留。");
     const status = document.getElementById("language-status");

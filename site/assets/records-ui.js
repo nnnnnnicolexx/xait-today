@@ -289,9 +289,9 @@
       const available = Boolean(config && config.enabled && client && core());
       action.disabled = !available;
       action.setAttribute("aria-pressed", String(Boolean(existing)));
-      const label = action.querySelector("[data-save-label]");
-      if (label) label.textContent = t(existing ? "saved" : "save");
-      else action.textContent = t(existing ? "saved" : "save");
+      const label = action.querySelector("[data-save-label]") || action;
+      label.textContent = t(existing ? "saved" : "save");
+      action.setAttribute("aria-label", label.textContent + " " + action.dataset.projectTitle);
       action.title = t(available ? (existing ? "edit" : "saveProject") : "unconfigured");
     });
   }
