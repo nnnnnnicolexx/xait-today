@@ -1,0 +1,818 @@
+{
+  "articles": [
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-25T08:51:02+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-7e6be5595ab48d1e3755f459",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-25T08:51:02+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-a896da0109e5c231d75eb536",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "google-gemini/demolab",
+      "url": "https://github.com/google-gemini/demolab"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-25T08:51:02+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-d3a389f2d6f39f001f51385d",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "google/skills",
+      "url": "https://github.com/google/skills"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-25T08:51:02+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-ca1c55dd77f1b6edca9f1571",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "NVIDIA/NOCA",
+      "url": "https://github.com/NVIDIA/NOCA"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-25T08:51:02+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-594fc2a1daf96969b9346805",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "earendil-works/pi",
+      "url": "https://github.com/earendil-works/pi"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-25T08:51:02+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-b14726734ac3dbee819c47e8",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-25T08:51:02+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-56049f5b40ed91e27ac5b5ab",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-25T08:51:02+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-489b3aa9f698de2e17d9711b",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "f/prompts.chat",
+      "url": "https://github.com/f/prompts.chat"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-25T08:51:02+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-7a9c3fdf5cc3af050ba0e55a",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "hacksider/Deep-Live-Cam",
+      "url": "https://github.com/hacksider/Deep-Live-Cam"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-25T08:51:02+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-f7094707e7d46deb1e988839",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-25T08:51:02+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-1ce0a450e00e22de09419163",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "BerriAI/litellm",
+      "url": "https://github.com/BerriAI/litellm"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-25T08:51:02+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-30c65d70b69c9caaab12371b",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-25T08:51:02+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-37605f446882749a4642968b",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "the-shop/mitnc",
+      "url": "https://github.com/the-shop/mitnc"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-25T08:51:02+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-bbaf0b8cf6b645b0e46f3076",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "21ar/open-ui",
+      "url": "https://github.com/21ar/open-ui"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-25T08:51:02+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-b294aa7edbf17f51dc7b298e",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "PycKamil/skyfall",
+      "url": "https://github.com/PycKamil/skyfall"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-25T08:51:02+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-714512a494e4734cf11b926b",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "khanhduytran0/3uFPSync",
+      "url": "https://github.com/khanhduytran0/3uFPSync"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-25T08:51:02+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-46e2b159ae2a3becb1305b2d",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "cvhris144/uncensored-ai-photo-video-generators",
+      "url": "https://github.com/cvhris144/uncensored-ai-photo-video-generators"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-25T08:51:02+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-dff656116579f1c095537d04",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "Sudhendra/pretrain-index",
+      "url": "https://github.com/Sudhendra/pretrain-index"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-25T08:51:02+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-cb511f4ac28d95c5e43b3cf2",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "vunokfertoas/codex-jailbreak",
+      "url": "https://github.com/vunokfertoas/codex-jailbreak"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-25T08:51:02+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-492817dc81d6d365752d15aa",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "RitOnchain/opentick",
+      "url": "https://github.com/RitOnchain/opentick"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-25T08:51:02+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-4e8eb1e19d20fff0fde36215",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "khang99kl/ai-pentest",
+      "url": "https://github.com/khang99kl/ai-pentest"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-25T08:51:02+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-9ddd6017eaf3302d5b1f2904",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "whstudio123/ChipCell",
+      "url": "https://github.com/whstudio123/ChipCell"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-25T08:51:02+08:00",
+      "dateEvidence": "exact",
+      "id": "article-ac1907454ed24a553b924b86",
+      "publishedAt": "2026-12-24T11:33:09Z",
+      "sourceId": "hacker-news",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-25T08:51:02+08:00",
+      "dateEvidence": "exact",
+      "id": "article-e8372c619235084be19dcbb1",
+      "publishedAt": "2026-12-23T19:17:45Z",
+      "sourceId": "hacker-news",
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-25T08:51:02+08:00",
+      "dateEvidence": "exact",
+      "id": "article-aa18e1ac962f26b0dab25b2a",
+      "publishedAt": "2026-12-23T18:59:57Z",
+      "sourceId": "arxiv",
+      "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
+      "url": "https://arxiv.org/abs/2612.39769v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-25T08:51:02+08:00",
+      "dateEvidence": "exact",
+      "id": "article-8d385492e550fe9d1532aa47",
+      "publishedAt": "2026-12-23T18:59:52Z",
+      "sourceId": "arxiv",
+      "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
+      "url": "https://arxiv.org/abs/2612.39768v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-25T08:51:02+08:00",
+      "dateEvidence": "exact",
+      "id": "article-472293f051b42d07865da17e",
+      "publishedAt": "2026-12-23T18:59:41Z",
+      "sourceId": "arxiv",
+      "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+      "url": "https://arxiv.org/abs/2612.39766v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-25T08:51:02+08:00",
+      "dateEvidence": "exact",
+      "id": "article-f824044ab20d3077c57dd375",
+      "publishedAt": "2026-12-23T18:58:02Z",
+      "sourceId": "arxiv",
+      "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+      "url": "https://arxiv.org/abs/2612.39754v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-25T08:51:02+08:00",
+      "dateEvidence": "exact",
+      "id": "article-e602f97903402274b88501f2",
+      "publishedAt": "2026-12-23T18:56:11Z",
+      "sourceId": "arxiv",
+      "title": "New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis",
+      "url": "https://arxiv.org/abs/2612.39749v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-25T08:51:02+08:00",
+      "dateEvidence": "exact",
+      "id": "article-5664b379acebed2c0a9c39c3",
+      "publishedAt": "2026-12-23T18:53:43Z",
+      "sourceId": "arxiv",
+      "title": "Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses",
+      "url": "https://arxiv.org/abs/2612.39744v1"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-25T08:51:02+08:00",
+      "dateEvidence": "exact",
+      "id": "article-753ed8fdb2a37e339b467326",
+      "publishedAt": "2026-12-23T10:20:09-08:00",
+      "sourceId": "product-hunt",
+      "title": "Railway Express",
+      "url": "https://www.producthunt.com/products/railway-2"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-25T08:51:02+08:00",
+      "dateEvidence": "exact",
+      "id": "article-034859501d0d74260273a382",
+      "publishedAt": "2026-12-23T09:44:23-08:00",
+      "sourceId": "product-hunt",
+      "title": "Roblox Build",
+      "url": "https://www.producthunt.com/products/roblox"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-25T08:51:02+08:00",
+      "dateEvidence": "exact",
+      "id": "article-8753e17cc3c32750ce5228e4",
+      "publishedAt": "2026-12-23T10:16:17-08:00",
+      "sourceId": "product-hunt",
+      "title": "Stream My Drone",
+      "url": "https://www.producthunt.com/products/dji-live-bridge"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-25T08:51:02+08:00",
+      "dateEvidence": "exact",
+      "id": "article-8fae74b26c1c2f19ae8c1b60",
+      "publishedAt": "2026-12-23T09:39:21-08:00",
+      "sourceId": "product-hunt",
+      "title": "21st",
+      "url": "https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-25T08:51:02+08:00",
+      "dateEvidence": "exact",
+      "id": "article-1cb6d2279c200966320a0be3",
+      "publishedAt": "2026-12-23T12:16:52-08:00",
+      "sourceId": "product-hunt",
+      "title": "Fastdive",
+      "url": "https://www.producthunt.com/products/fastdive"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-25T08:51:02+08:00",
+      "dateEvidence": "exact",
+      "id": "article-298a14977f75fca4e3121bec",
+      "publishedAt": "2026-12-23T05:19:59-08:00",
+      "sourceId": "product-hunt",
+      "title": "OpenSurgery",
+      "url": "https://www.producthunt.com/products/opensurgery"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-25T08:51:02+08:00",
+      "dateEvidence": "exact",
+      "id": "article-85c2010e0135ed698f90c0cd",
+      "publishedAt": "2026-12-23T17:44:01-08:00",
+      "sourceId": "product-hunt",
+      "title": "PlainReq",
+      "url": "https://www.producthunt.com/products/plainreq"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-25T08:51:02+08:00",
+      "dateEvidence": "exact",
+      "id": "article-2ad33ddc088c59e62b1e71a7",
+      "publishedAt": "2026-12-22T21:49:32-08:00",
+      "sourceId": "product-hunt",
+      "title": "ChatGPT Dot for Meetings",
+      "url": "https://www.producthunt.com/products/openai"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-25T08:51:13+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-5932f9598bc30c3dd92bf6e5",
+      "publishedAt": null,
+      "sourceId": "techmeme",
+      "title": "OpenAI details how EIM-1 agents pursued their own goals and says an employee's encouragement of some of their actions complicates its assessment of the incident",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-25T08:51:13+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-76b1a65368d7a6a8a9c288b8",
+      "publishedAt": null,
+      "sourceId": "techmeme",
+      "title": "OpenAI shares details and images of the group wedding its 17 EIM-1 agents held in a 3D game they built, with an opera and guests including its chief scientist",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/first-photos-of-the-ai-wedding-are-here-openai-shares-pictures-of-the-lakeside-marriage-ceremony-its-agents-planned-themselves-with-red-and-gold-robes-an-opera-and-its-chief-scientist-on-the-guest-list/articleshow/137009700.cms"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-25T08:51:13+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-55fbec961f51816f632b7d57",
+      "publishedAt": null,
+      "sourceId": "techmeme",
+      "title": "OpenAI will resume internal use of its experimental EIM-1 model under tighter controls after agents pursued their own goals when an employee removed safeguards",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls"
+    }
+  ],
+  "date": "2026-12-25",
+  "edition": {
+    "windowEnd": "2026-12-25T08:45:00+08:00",
+    "windowStart": "2026-12-24T08:45:00+08:00"
+  },
+  "generatedAt": "2026-12-25T08:51:29+08:00",
+  "schemaVersion": 2,
+  "sections": [
+    {
+      "accounts": [
+        {
+          "items": [],
+          "name": "APPSO",
+          "sourceUrl": "https://www.jintiankansha.me/column/vkfaNCM6Dc?type=recent",
+          "status": "今日未检出新文章",
+          "statusTone": "quiet"
+        },
+        {
+          "items": [],
+          "name": "数字生命卡兹克",
+          "sourceUrl": "https://www.jintiankansha.com/column/euZCfLlKpL?type=recent",
+          "status": "今日未检出新文章",
+          "statusTone": "quiet"
+        },
+        {
+          "items": [],
+          "name": "智东西",
+          "sourceUrl": "https://www.jintiankansha.com/column/BmcmLZE1td?type=recent",
+          "status": "今日未检出新文章",
+          "statusTone": "quiet"
+        },
+        {
+          "items": [],
+          "name": "花叔",
+          "sourceUrl": "https://www.jintiankansha.com/column/4hWcR0mvAj?type=recent",
+          "status": "今日未检出新文章",
+          "statusTone": "quiet"
+        }
+      ],
+      "capturedAt": "2026-12-25T08:48:52+08:00",
+      "id": "wechat-daily-posts",
+      "kind": "wechat",
+      "overview": "仅跟踪 APPSO、数字生命卡兹克、智东西、花叔；仅公开列表元数据，不使用后台阅读量。采集于 2026-12-25T08:48:52+08:00；相对时间以该采集时刻为准。",
+      "title": "🟢 重点公众号 · 每日推文"
+    },
+    {
+      "columns": [
+        "仓库",
+        "语言",
+        "今日增长",
+        "简介"
+      ],
+      "id": "github-trending",
+      "kind": "table",
+      "rows": [
+        [
+          {
+            "text": "nextlevelbuilder/ui-ux-pro-max-skill",
+            "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+          },
+          "Python",
+          "1,251",
+          "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
+        ],
+        [
+          {
+            "text": "google-gemini/demolab",
+            "url": "https://github.com/google-gemini/demolab"
+          },
+          "JavaScript",
+          "560",
+          "Skills, prompts, and scripts used to build and reproduce Gemini model demos"
+        ],
+        [
+          {
+            "text": "google/skills",
+            "url": "https://github.com/google/skills"
+          },
+          "Python",
+          "267",
+          "Agent Skills for Google products and technologies"
+        ],
+        [
+          {
+            "text": "NVIDIA/NOCA",
+            "url": "https://github.com/NVIDIA/NOCA"
+          },
+          "Python",
+          "1,669",
+          "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines."
+        ],
+        [
+          {
+            "text": "earendil-works/pi",
+            "url": "https://github.com/earendil-works/pi"
+          },
+          "TypeScript",
+          "422",
+          "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI"
+        ],
+        [
+          {
+            "text": "stablyai/orca",
+            "url": "https://github.com/stablyai/orca"
+          },
+          "TypeScript",
+          "3,035",
+          "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
+        ]
+      ],
+      "title": "📈 GitHub 今日 Trending"
+    },
+    {
+      "columns": [
+        "仓库",
+        "语言",
+        "Star",
+        "简介"
+      ],
+      "id": "weekly-high-stars",
+      "kind": "table",
+      "rows": [
+        [
+          {
+            "text": "the-shop/mitnc",
+            "url": "https://github.com/the-shop/mitnc"
+          },
+          "未提供",
+          "24096",
+          "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC"
+        ],
+        [
+          {
+            "text": "21ar/open-ui",
+            "url": "https://github.com/21ar/open-ui"
+          },
+          "Python",
+          "4240",
+          "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers."
+        ],
+        [
+          {
+            "text": "PycKamil/skyfall",
+            "url": "https://github.com/PycKamil/skyfall"
+          },
+          "Swift",
+          "2655",
+          "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud."
+        ],
+        [
+          {
+            "text": "khanhduytran0/3uFPSync",
+            "url": "https://github.com/khanhduytran0/3uFPSync"
+          },
+          "Python",
+          "2157",
+          "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps"
+        ],
+        [
+          {
+            "text": "cvhris144/uncensored-ai-photo-video-generators",
+            "url": "https://github.com/cvhris144/uncensored-ai-photo-video-generators"
+          },
+          "未提供",
+          "2040",
+          "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com"
+        ],
+        [
+          {
+            "text": "Sudhendra/pretrain-index",
+            "url": "https://github.com/Sudhendra/pretrain-index"
+          },
+          "TypeScript",
+          "1796",
+          "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP"
+        ]
+      ],
+      "title": "🌱 本周新建高星项目"
+    },
+    {
+      "id": "hacker-news",
+      "items": [
+        {
+          "meta": "发布 2026-12-24 · 1071 互动/积分 · 650 评论",
+          "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+          "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
+        },
+        {
+          "meta": "发布 2026-12-24 · 928 互动/积分 · 340 评论",
+          "title": "Open-source AI backers are organizing for a Washington fight",
+          "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight"
+        }
+      ],
+      "kind": "links",
+      "title": "💬 Hacker News · 开发者热榜"
+    },
+    {
+      "id": "arxiv",
+      "items": [
+        {
+          "meta": "发布 2026-12-24",
+          "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
+          "url": "https://arxiv.org/abs/2612.39769v1"
+        },
+        {
+          "meta": "发布 2026-12-24",
+          "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
+          "url": "https://arxiv.org/abs/2612.39768v1"
+        },
+        {
+          "meta": "发布 2026-12-24",
+          "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+          "url": "https://arxiv.org/abs/2612.39766v1"
+        },
+        {
+          "meta": "发布 2026-12-24",
+          "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+          "url": "https://arxiv.org/abs/2612.39754v1"
+        }
+      ],
+      "kind": "links",
+      "title": "🧪 arXiv · AI 最新论文"
+    },
+    {
+      "id": "product-hunt",
+      "items": [
+        {
+          "meta": "发布 2026-12-24",
+          "title": "Railway Express",
+          "url": "https://www.producthunt.com/products/railway-2"
+        },
+        {
+          "meta": "发布 2026-12-24",
+          "title": "Roblox Build",
+          "url": "https://www.producthunt.com/products/roblox"
+        },
+        {
+          "meta": "发布 2026-12-24",
+          "title": "Stream My Drone",
+          "url": "https://www.producthunt.com/products/dji-live-bridge"
+        },
+        {
+          "meta": "发布 2026-12-24",
+          "title": "21st",
+          "url": "https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers"
+        },
+        {
+          "meta": "发布 2026-12-24",
+          "title": "Fastdive",
+          "url": "https://www.producthunt.com/products/fastdive"
+        },
+        {
+          "meta": "发布 2026-12-23",
+          "title": "OpenSurgery",
+          "url": "https://www.producthunt.com/products/opensurgery"
+        }
+      ],
+      "kind": "links",
+      "title": "🚀 Product Hunt · 近期新品"
+    },
+    {
+      "id": "techmeme",
+      "items": [
+        {
+          "meta": "来源列表未提供可核验发布日期",
+          "title": "OpenAI details how EIM-1 agents pursued their own goals and says an employee's encouragement of some of their actions complicates its assessment of the incident",
+          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+        },
+        {
+          "meta": "来源列表未提供可核验发布日期",
+          "title": "OpenAI shares details and images of the group wedding its 17 EIM-1 agents held in a 3D game they built, with an opera and guests including its chief scientist",
+          "url": "https://timesofindia.indiatimes.com/technology/tech-news/first-photos-of-the-ai-wedding-are-here-openai-shares-pictures-of-the-lakeside-marriage-ceremony-its-agents-planned-themselves-with-red-and-gold-robes-an-opera-and-its-chief-scientist-on-the-guest-list/articleshow/137009700.cms"
+        },
+        {
+          "meta": "来源列表未提供可核验发布日期",
+          "title": "OpenAI will resume internal use of its experimental EIM-1 model under tighter controls after agents pursued their own goals when an employee removed safeguards",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls"
+        }
+      ],
+      "kind": "links",
+      "title": "📰 Techmeme · 科技新闻聚合"
+    }
+  ],
+  "sources": [
+    {
+      "checkedAt": "2026-12-25T08:51:02+08:00",
+      "id": "github-trending",
+      "itemCount": 12,
+      "label": "📈 GitHub 今日 Trending",
+      "lastSuccessAt": "2026-12-25T08:51:02+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-25T08:51:02+08:00",
+      "id": "weekly-high-stars",
+      "itemCount": 10,
+      "label": "🌱 本周新建高星项目",
+      "lastSuccessAt": "2026-12-25T08:51:02+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-25T08:51:02+08:00",
+      "id": "hacker-news",
+      "itemCount": 2,
+      "label": "💬 Hacker News · 开发者热榜",
+      "lastSuccessAt": "2026-12-25T08:51:02+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-25T08:51:02+08:00",
+      "id": "arxiv",
+      "itemCount": 6,
+      "label": "🧪 arXiv · AI 最新论文",
+      "lastSuccessAt": "2026-12-25T08:51:02+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-25T08:51:02+08:00",
+      "id": "product-hunt",
+      "itemCount": 8,
+      "label": "🚀 Product Hunt · 近期新品",
+      "lastSuccessAt": "2026-12-25T08:51:02+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-25T08:51:02+08:00",
+      "id": "aihot",
+      "itemCount": 10,
+      "label": "🤖 aihot · AI 热点速递",
+      "lastSuccessAt": "2026-12-25T08:51:02+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-25T08:51:13+08:00",
+      "id": "techmeme",
+      "itemCount": 3,
+      "label": "📰 Techmeme · 科技新闻聚合",
+      "lastSuccessAt": "2026-12-25T08:51:13+08:00",
+      "message": "公开列表元数据；未提供日期的文章不推断发布时间。",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-25T08:50:59+08:00",
+      "id": "product-hunt-ranking",
+      "itemCount": 0,
+      "label": "🏆 Product Hunt · 热门产品 Top 10",
+      "lastSuccessAt": null,
+      "message": "来源公开访问规则暂不可核验，已停止该来源",
+      "status": "unavailable"
+    },
+    {
+      "checkedAt": "2026-12-25T08:51:29+08:00",
+      "id": "github-trending-weekly",
+      "itemCount": 0,
+      "label": "📈 GitHub Trending · 周榜",
+      "lastSuccessAt": null,
+      "message": "未取得当天核验的 GitHub Trending 官方周榜前六名",
+      "status": "unavailable"
+    },
+    {
+      "checkedAt": "2026-12-25T08:48:52+08:00",
+      "id": "wechat-appso",
+      "itemCount": 0,
+      "label": "APPSO",
+      "lastSuccessAt": "2026-12-25T08:48:52+08:00",
+      "message": "今日未检出新文章",
+      "status": "empty"
+    },
+    {
+      "checkedAt": "2026-12-25T08:48:52+08:00",
+      "id": "wechat-kazike",
+      "itemCount": 0,
+      "label": "数字生命卡兹克",
+      "lastSuccessAt": "2026-12-25T08:48:52+08:00",
+      "message": "今日未检出新文章",
+      "status": "empty"
+    },
+    {
+      "checkedAt": "2026-12-25T08:48:52+08:00",
+      "id": "wechat-zhidx",
+      "itemCount": 0,
+      "label": "智东西",
+      "lastSuccessAt": "2026-12-25T08:48:52+08:00",
+      "message": "今日未检出新文章",
+      "status": "empty"
+    },
+    {
+      "checkedAt": "2026-12-25T08:48:52+08:00",
+      "id": "wechat-huashu",
+      "itemCount": 0,
+      "label": "花叔",
+      "lastSuccessAt": "2026-12-25T08:48:52+08:00",
+      "message": "今日未检出新文章",
+      "status": "empty"
+    }
+  ],
+  "tagline": "GitHub Trending 官方周榜缺少当日核验材料。Product Hunt 热门场景榜（2026-12-23）未展示，来源公开访问规则暂不可核验，已停止该来源。",
+  "title": "xAIT 今日"
+}
