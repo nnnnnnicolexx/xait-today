@@ -58,7 +58,13 @@ class ReaderLayoutTests(unittest.TestCase):
             home = index == len(issues)
             day = issue["date"]
             with self.subTest(day=day, home=home):
-                page = ReaderPage(xait._render_page(template, issue, dates, home, catalogs))
+                markup = xait._render_page(template, issue, dates, home, catalogs)
+                page = ReaderPage(markup)
+                # Missing-board notices must be readable without expanding details.
+                tagline = '<p class="tagline">{}</p>'.format(xait._escape_text(issue["tagline"]))
+                self.assertEqual(markup.count(tagline), 1)
+                header_end = markup.index("</div>", markup.index('<div class="issue-header">'))
+                self.assertTrue(markup[header_end + len("</div>"):].lstrip().startswith(tagline))
                 nodes = [node for group in page.tags.values() for node in group]
                 self.assertNotIn("style", page.tags)
                 self.assertFalse(any("style" in node for node in nodes))

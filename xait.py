@@ -1592,11 +1592,11 @@ def _render_collection(issue: Dict[str, Any]) -> str:
     window = "{0:%Y-%m-%d %H:%M} 至 {1:%Y-%m-%d %H:%M}（北京时间；含起点，不含终点）".format(start, end)
     total = sum(source["itemCount"] for source in issue["sources"])
     return (
-        '<section class="section collection-status" id="collection-status">'
+        '{3}<section class="section collection-status" id="collection-status">'
         '<details class="collection-details"><summary title="查看来源状态与采集时间">'
         '<span>{0}/{1} <span>采集成功</span></span><span>{2} <span>条记录</span></span>'
         '<span>{7:%H:%M} CST</span><span class="detail-link">明细</span></summary>'
-        '<div class="collection-panel"><h2>采集概况</h2>{3}'
+        '<div class="collection-panel"><h2>采集概况</h2>'
         '<p class="collection-summary">{4}</p><p class="collection-window">{5}</p>'
         '{6}</div></details></section>'
     ).format(counts["ok"], len(issue["sources"]), total, tagline, _escape_text(summary),
