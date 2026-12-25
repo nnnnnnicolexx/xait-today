@@ -1382,10 +1382,16 @@ def _render_links(section: Dict[str, Any], issue_date: Optional[str] = None) -> 
         metadata = item.get("meta") or ""
         meta = '<span class="link-meta">{0}</span>'.format(_escape_text(metadata)) if metadata else ""
         if section["id"] == "hacker-news":
-            score = (re.fullmatch(r"发布 [0-9-]+ · (\d+) 互动/积分 · (\d+) 评论", metadata)
-                     or re.fullmatch(r"（(\d+)↑ (\d+)💬）", metadata))
-            if score:
-                meta = '<span class="link-meta link-score">▲{0} · {1}评</span>'.format(*score.groups()) + meta
+            dated_score = re.fullmatch(r"(发布 [0-9-]+) · (\d+) 互动/积分 · (\d+) 评论", metadata)
+            legacy_score = None if dated_score else re.fullmatch(r"（(\d+)↑ (\d+)💬）", metadata)
+            if dated_score:
+                date_part, pts, cmts = dated_score.groups()
+                meta = (
+                    '<span class="link-meta link-score">▲{0} · {1}评</span>'
+                    '<span class="link-meta">{2}</span>'
+                ).format(pts, cmts, _escape_text(date_part))
+            elif legacy_score:
+                meta = '<span class="link-meta link-score">▲{0} · {1}评</span>'.format(*legacy_score.groups())
         save = _save_project_button(item["title"], item["url"], section["id"], issue_date) if item.get("url") else ""
         items.append('<li class="link-item">{0}{1}{2}</li>'.format(title, save, meta))
     return '<ul class="link-list">\n{0}\n</ul>'.format("\n".join(items))
@@ -1682,17 +1688,11 @@ def _render_source_section(
         if module else "section section-{0}".format(section["kind"])
     )
     section_id = html.escape(section["id"], quote=True)
-    toggle = ""
-    if section["kind"] in {"table", "wechat"} or section["id"] in {"techmeme", "hacker-news", "product-hunt"}:
-        toggle = (
-            '<button type="button" class="source-expand" aria-expanded="false" '
-            'aria-controls="items-{0}" title="展开全文" aria-label="展开全文" hidden></button>'
-        ).format(section_id)
     return (
         '<section class="{0}" id="{1}" tabindex="-1">'
-        '<div class="source-heading"><{2}>{3}</{2}>{4}</div>'
-        '<div class="content" id="items-{1}">{5}</div></section>'
-    ).format(classes, section_id, heading, _source_title(section["title"]), toggle, body)
+        '<div class="source-heading"><{2}>{3}</{2}></div>'
+        '<div class="content" id="items-{1}">{4}</div></section>'
+    ).format(classes, section_id, heading, _source_title(section["title"]), body)
 
 
 CHAPTER_LABELS = {

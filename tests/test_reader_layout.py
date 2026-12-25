@@ -108,3 +108,11 @@ class ReaderLayoutTests(unittest.TestCase):
         button = xait._save_project_button(name, "https://github.com/example/project", "github-trending", "2026-10-07")
         self.assertIn('aria-label="收藏 ' + escape(name) + '"', button)
         self.assertEqual("收藏 " + name, ReaderPage(button).tags["button"][0]["aria-label"])
+
+    def test_news_and_descriptions_are_never_clamped_or_truncated(self):
+        css = (ROOT / "site" / "assets" / "app.css").read_text(encoding="utf-8")
+        js = (ROOT / "site" / "assets" / "app.js").read_text(encoding="utf-8")
+        self.assertNotIn("line-clamp", css)
+        self.assertNotIn("text-overflow: ellipsis", css)
+        self.assertNotIn("compact-source", css)
+        self.assertNotIn("compact-source", js)

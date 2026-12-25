@@ -205,23 +205,6 @@
   highlightChapter();
   window.addEventListener("hashchange", highlightChapter);
 
-  const expandButtons = document.querySelectorAll(".source-expand");
-  const labelExpand = (button) => {
-    const label = uiText(button.getAttribute("aria-expanded") === "true" ? "收起全文" : "展开全文");
-    button.title = label;
-    button.setAttribute("aria-label", label);
-  };
-  expandButtons.forEach((button) => {
-    const source = button.closest("section");
-    source.classList.add("compact-source");
-    button.hidden = false;
-    button.addEventListener("click", () => {
-      const compact = source.classList.toggle("compact-source");
-      button.setAttribute("aria-expanded", String(!compact));
-      labelExpand(button);
-    });
-  });
-
   // Translation is an inert, build-time catalog. Only original text nodes and
   // descriptive attributes are changed: links, numbers, code and source data stay intact.
   const payload = document.getElementById("xait-language-data");
@@ -269,7 +252,7 @@
   }
   const attributeRecords = [];
   document.querySelectorAll("[title], [aria-label], [data-label], meta[name='description'], meta[property='og:title'], meta[property='og:description']").forEach((element) => {
-    if (element.closest("script, style, template, code, pre, [data-save-project], .source-expand") || element.id === "sidebar-toggle" || element.id === "sidebarToggle") return;
+    if (element.closest("script, style, template, code, pre, [data-save-project]") || element.id === "sidebar-toggle" || element.id === "sidebarToggle") return;
     const attributes = element.tagName === "META" ? ["content"] : ["title", "aria-label", "data-label"];
     attributes.forEach((attribute) => {
       if (element.hasAttribute(attribute)) attributeRecords.push({ element, attribute, original: element.getAttribute(attribute) });
@@ -417,7 +400,6 @@
       badge.title = uiText("部分内容保留原文 · 暂无译文");
       missing += count;
     });
-    expandButtons.forEach(labelExpand);
     const notice = document.getElementById("translation-notice");
     if (notice) notice.textContent = uiText(originalContent ? "当前显示新闻原文；界面语言保持不变，来源链接始终保留。" : "译文由 AI 辅助预生成，仅供阅读参考；原文及来源链接始终保留。");
     const status = document.getElementById("language-status");
