@@ -1,0 +1,910 @@
+{
+  "articles": [
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-27T08:51:18+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-adb33612ff3f34f41a75e930",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-27T08:51:18+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-655db28ae3ac31df6872fd5e",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-27T08:51:18+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-7e6be5595ab48d1e3755f459",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-27T08:51:18+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-c989157a343b8275242f19e5",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "google/or-tools",
+      "url": "https://github.com/google/or-tools"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-27T08:51:18+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-56049f5b40ed91e27ac5b5ab",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-27T08:51:18+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-e3f75aa9357949c0161164c0",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "anthropics/claude-code-action",
+      "url": "https://github.com/anthropics/claude-code-action"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-27T08:51:18+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-0c5488b91fcfd112e96b6471",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-27T08:51:18+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-f7094707e7d46deb1e988839",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-27T08:51:18+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-a896da0109e5c231d75eb536",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "google-gemini/demolab",
+      "url": "https://github.com/google-gemini/demolab"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-27T08:51:18+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-a2ec2743e4468d40529d2f10",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "future-agi/future-agi",
+      "url": "https://github.com/future-agi/future-agi"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-27T08:51:18+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-4420d85e49b9fb08bb6ef9e7",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "sergebulaev/linkedin-skills",
+      "url": "https://github.com/sergebulaev/linkedin-skills"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-27T08:51:18+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-8d288e076e2711212f4f04f0",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "meta/astryx",
+      "url": "https://github.com/meta/astryx"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-27T08:51:18+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-16e0a637e4f2c30dcbe4c2f5",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "fursonek/smooth",
+      "url": "https://github.com/fursonek/smooth"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-27T08:51:18+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-3d58b627594bcc006abdff28",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "yetone/alma",
+      "url": "https://github.com/yetone/alma"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-27T08:51:18+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-bbaf0b8cf6b645b0e46f3076",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "21ar/open-ui",
+      "url": "https://github.com/21ar/open-ui"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-27T08:51:18+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-16c43b54cdc71f219c475014",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "anomalyco/bloodshot",
+      "url": "https://github.com/anomalyco/bloodshot"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-27T08:51:18+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-58adfc4d7d904e04e825cf00",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "arezoumarita2-spec/ai-image-video-generators-no-filter",
+      "url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-27T08:51:18+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-1701f33261d24f452971a940",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "context-dot-dev/blood-browser",
+      "url": "https://github.com/context-dot-dev/blood-browser"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-27T08:51:18+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-cb511f4ac28d95c5e43b3cf2",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "vunokfertoas/codex-jailbreak",
+      "url": "https://github.com/vunokfertoas/codex-jailbreak"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-27T08:51:18+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-c7872b7339b6727c2e86c8fc",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "pingdotgg/t3os",
+      "url": "https://github.com/pingdotgg/t3os"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-27T08:51:18+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-ff5d3eafb5a5141b00ba4161",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "jualatikah/rob",
+      "url": "https://github.com/jualatikah/rob"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-27T08:51:18+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-9ddd6017eaf3302d5b1f2904",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "whstudio123/ChipCell",
+      "url": "https://github.com/whstudio123/ChipCell"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-27T08:51:18+08:00",
+      "dateEvidence": "exact",
+      "id": "article-5072a7320b516aa7f50fc3d4",
+      "publishedAt": "2026-12-26T16:19:19Z",
+      "sourceId": "hacker-news",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-27T08:51:18+08:00",
+      "dateEvidence": "exact",
+      "id": "article-f8387d92fa01c385b8b71d97",
+      "publishedAt": "2026-12-26T06:21:09Z",
+      "sourceId": "hacker-news",
+      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-27T08:51:18+08:00",
+      "dateEvidence": "exact",
+      "id": "article-56afad9ea15f8c3a863c9dba",
+      "publishedAt": "2026-12-24T18:59:54Z",
+      "sourceId": "arxiv",
+      "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+      "url": "https://arxiv.org/abs/2612.41455v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-27T08:51:18+08:00",
+      "dateEvidence": "exact",
+      "id": "article-8f89290e78c2168f5c94799c",
+      "publishedAt": "2026-12-24T18:59:52Z",
+      "sourceId": "arxiv",
+      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+      "url": "https://arxiv.org/abs/2612.41454v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-27T08:51:18+08:00",
+      "dateEvidence": "exact",
+      "id": "article-62b9c200439999b2abcdadfc",
+      "publishedAt": "2026-12-24T18:59:37Z",
+      "sourceId": "arxiv",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "url": "https://arxiv.org/abs/2612.41450v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-27T08:51:18+08:00",
+      "dateEvidence": "exact",
+      "id": "article-9f906c229dd2ddd36db10943",
+      "publishedAt": "2026-12-24T18:59:21Z",
+      "sourceId": "arxiv",
+      "title": "Strongly Language-Centric Causal World Models",
+      "url": "https://arxiv.org/abs/2612.41447v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-27T08:51:18+08:00",
+      "dateEvidence": "exact",
+      "id": "article-5640ec53f941b35593162d3b",
+      "publishedAt": "2026-12-24T18:58:11Z",
+      "sourceId": "arxiv",
+      "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+      "url": "https://arxiv.org/abs/2612.41437v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-27T08:51:18+08:00",
+      "dateEvidence": "exact",
+      "id": "article-069eb46942cb707619f90eff",
+      "publishedAt": "2026-12-24T18:57:07Z",
+      "sourceId": "arxiv",
+      "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+      "url": "https://arxiv.org/abs/2612.41435v1"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-27T08:51:18+08:00",
+      "dateEvidence": "exact",
+      "id": "article-2ad33ddc088c59e62b1e71a7",
+      "publishedAt": "2026-12-21T12:51:09-08:00",
+      "sourceId": "product-hunt",
+      "title": "GPT-6.2 Cyber",
+      "url": "https://www.producthunt.com/products/openai"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-27T08:51:18+08:00",
+      "dateEvidence": "exact",
+      "id": "article-f4ca26d3a2b475d846fbd249",
+      "publishedAt": "2026-12-25T04:39:59-08:00",
+      "sourceId": "product-hunt",
+      "title": "Google Flow Agent",
+      "url": "https://www.producthunt.com/products/google-flow"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-27T08:51:18+08:00",
+      "dateEvidence": "exact",
+      "id": "article-fc7296d2009b040a4db2b6ab",
+      "publishedAt": "2026-12-15T09:55:40-08:00",
+      "sourceId": "product-hunt",
+      "title": "Figma for ChatGPT",
+      "url": "https://www.producthunt.com/products/figma"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-27T08:51:18+08:00",
+      "dateEvidence": "exact",
+      "id": "article-c7900c6c95f22e260862b0bf",
+      "publishedAt": "2026-12-23T11:42:12-08:00",
+      "sourceId": "product-hunt",
+      "title": "Vercel Racing Club",
+      "url": "https://www.producthunt.com/products/vercel"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-27T08:51:18+08:00",
+      "dateEvidence": "exact",
+      "id": "article-0a3d79e5e30008ca2cc487d4",
+      "publishedAt": "2026-12-22T20:26:12-08:00",
+      "sourceId": "product-hunt",
+      "title": "Second Brain for AI 4.2",
+      "url": "https://www.producthunt.com/products/second-brain-cloudflare"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-27T08:51:18+08:00",
+      "dateEvidence": "exact",
+      "id": "article-51821b4d6e9fd05a60214155",
+      "publishedAt": "2026-12-24T20:18:39-08:00",
+      "sourceId": "product-hunt",
+      "title": "SolidCraft",
+      "url": "https://www.producthunt.com/products/solidcraft"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-27T08:51:18+08:00",
+      "dateEvidence": "exact",
+      "id": "article-fd99741d6d33f9708fcdc60f",
+      "publishedAt": "2026-12-25T11:48:52-08:00",
+      "sourceId": "product-hunt",
+      "title": "Google Stitch Skills",
+      "url": "https://www.producthunt.com/products/stitch-by-google"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-27T08:51:18+08:00",
+      "dateEvidence": "exact",
+      "id": "article-81f8c82b39d3140dca62a2e0",
+      "publishedAt": "2026-12-23T08:50:35-08:00",
+      "sourceId": "product-hunt",
+      "title": "Loglane",
+      "url": "https://www.producthunt.com/products/polylane"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-27T08:51:22+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-1873827ec94101ba920a4a96",
+      "publishedAt": null,
+      "sourceId": "techmeme",
+      "title": "AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source's dying; the bottom will fall out of the software industry",
+      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-27T08:51:22+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-3f1e32fee4fe760b963bc0e1",
+      "publishedAt": null,
+      "sourceId": "techmeme",
+      "title": "Investigation: hackers behind North Korea's FaceStealer scheme, tied by the FBI to $400M+ in crypto theft, used US AI tools to write malware and lure targets",
+      "url": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b?st=6SzTEH&reflink=desktopwebshare_permalink"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-27T08:51:22+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-8750636adcd86cbd0387a46e",
+      "publishedAt": null,
+      "sourceId": "techmeme",
+      "title": "Study: GPT, Gemini, and Claude gave safe initial medical advice in 96% of 360 simulated chats, but dropped the advice in 83% of those when patients pushed back",
+      "url": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-27T08:51:22+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-172a6ee10b178766c5bd1eaf",
+      "publishedAt": null,
+      "sourceId": "techmeme",
+      "title": "Small businesses are increasingly creating promotional materials using AI; Canva found 74% of consumers lost interest in brands that felt overly AI-generated",
+      "url": "https://www.ft.com/content/943156e1-08c8-4ff7-8a09-3590a8ab4f9e"
+    }
+  ],
+  "date": "2026-12-27",
+  "edition": {
+    "windowEnd": "2026-12-27T08:45:00+08:00",
+    "windowStart": "2026-12-26T08:45:00+08:00"
+  },
+  "generatedAt": "2026-12-27T08:51:25+08:00",
+  "schemaVersion": 2,
+  "sections": [
+    {
+      "accounts": [
+        {
+          "items": [],
+          "name": "APPSO",
+          "sourceUrl": "https://www.jintiankansha.me/column/vkfaNCM6Dc?type=recent",
+          "status": "今日未检出新文章",
+          "statusTone": "quiet"
+        },
+        {
+          "items": [],
+          "name": "数字生命卡兹克",
+          "sourceUrl": "https://www.jintiankansha.com/column/euZCfLlKpL?type=recent",
+          "status": "今日未检出新文章",
+          "statusTone": "quiet"
+        },
+        {
+          "items": [],
+          "name": "智东西",
+          "sourceUrl": "https://www.jintiankansha.com/column/BmcmLZE1td?type=recent",
+          "status": "今日未检出新文章",
+          "statusTone": "quiet"
+        },
+        {
+          "items": [],
+          "name": "花叔",
+          "sourceUrl": "https://www.jintiankansha.com/column/4hWcR0mvAj?type=recent",
+          "status": "今日未检出新文章",
+          "statusTone": "quiet"
+        }
+      ],
+      "capturedAt": "2026-12-27T08:49:48+08:00",
+      "id": "wechat-daily-posts",
+      "kind": "wechat",
+      "overview": "仅跟踪 APPSO、数字生命卡兹克、智东西、花叔；仅公开列表元数据，不使用后台阅读量。采集于 2026-12-27T08:49:48+08:00；相对时间以该采集时刻为准。",
+      "title": "🟢 重点公众号 · 每日推文"
+    },
+    {
+      "columns": [
+        "仓库",
+        "语言",
+        "今日增长",
+        "简介"
+      ],
+      "id": "github-trending",
+      "kind": "table",
+      "rows": [
+        [
+          {
+            "text": "Thysrael/Horizon",
+            "url": "https://github.com/Thysrael/Horizon"
+          },
+          "Python",
+          "1,276",
+          "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达"
+        ],
+        [
+          {
+            "text": "0x0funky/agent-sprite-forge",
+            "url": "https://github.com/0x0funky/agent-sprite-forge"
+          },
+          "Python",
+          "512",
+          "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
+        ],
+        [
+          {
+            "text": "nextlevelbuilder/ui-ux-pro-max-skill",
+            "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+          },
+          "Python",
+          "1,299",
+          "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
+        ],
+        [
+          {
+            "text": "google/or-tools",
+            "url": "https://github.com/google/or-tools"
+          },
+          "C++",
+          "207",
+          "Google's Operations Research tools:"
+        ],
+        [
+          {
+            "text": "kalil0321/reverse-api-engineer",
+            "url": "https://github.com/kalil0321/reverse-api-engineer"
+          },
+          "Python",
+          "1,380",
+          "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
+        ],
+        [
+          {
+            "text": "anthropics/claude-code-action",
+            "url": "https://github.com/anthropics/claude-code-action"
+          },
+          "TypeScript",
+          "253",
+          "未提供"
+        ]
+      ],
+      "title": "📈 GitHub 今日 Trending"
+    },
+    {
+      "columns": [
+        "仓库",
+        "语言",
+        "Star",
+        "简介"
+      ],
+      "id": "weekly-high-stars",
+      "kind": "table",
+      "rows": [
+        [
+          {
+            "text": "fursonek/smooth",
+            "url": "https://github.com/fursonek/smooth"
+          },
+          "Rust",
+          "6268",
+          "A bar, home panel, Start and window switcher for Windows 11, written in Rust"
+        ],
+        [
+          {
+            "text": "yetone/alma",
+            "url": "https://github.com/yetone/alma"
+          },
+          "Go",
+          "6147",
+          "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
+        ],
+        [
+          {
+            "text": "21ar/open-ui",
+            "url": "https://github.com/21ar/open-ui"
+          },
+          "Python",
+          "4983",
+          "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers."
+        ],
+        [
+          {
+            "text": "anomalyco/bloodshot",
+            "url": "https://github.com/anomalyco/bloodshot"
+          },
+          "C",
+          "2942",
+          "A code-first film studio written in Blood"
+        ],
+        [
+          {
+            "text": "arezoumarita2-spec/ai-image-video-generators-no-filter",
+            "url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter"
+          },
+          "未提供",
+          "2095",
+          "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com"
+        ],
+        [
+          {
+            "text": "context-dot-dev/blood-browser",
+            "url": "https://github.com/context-dot-dev/blood-browser"
+          },
+          "JavaScript",
+          "2095",
+          "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file"
+        ]
+      ],
+      "title": "🌱 本周新建高星项目"
+    },
+    {
+      "id": "hacker-news",
+      "items": [
+        {
+          "meta": "发布 2026-12-27 · 747 互动/积分 · 319 评论",
+          "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+        },
+        {
+          "meta": "发布 2026-12-26 · 179 互动/积分 · 191 评论",
+          "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+          "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F"
+        }
+      ],
+      "kind": "links",
+      "title": "💬 Hacker News · 开发者热榜"
+    },
+    {
+      "id": "arxiv",
+      "items": [
+        {
+          "meta": "发布 2026-12-25",
+          "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+          "url": "https://arxiv.org/abs/2612.41455v1"
+        },
+        {
+          "meta": "发布 2026-12-25",
+          "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+          "url": "https://arxiv.org/abs/2612.41454v1"
+        },
+        {
+          "meta": "发布 2026-12-25",
+          "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+          "url": "https://arxiv.org/abs/2612.41450v1"
+        },
+        {
+          "meta": "发布 2026-12-25",
+          "title": "Strongly Language-Centric Causal World Models",
+          "url": "https://arxiv.org/abs/2612.41447v1"
+        }
+      ],
+      "kind": "links",
+      "title": "🧪 arXiv · AI 最新论文"
+    },
+    {
+      "id": "product-hunt",
+      "items": [
+        {
+          "meta": "发布 2026-12-22",
+          "title": "GPT-6.2 Cyber",
+          "url": "https://www.producthunt.com/products/openai"
+        },
+        {
+          "meta": "发布 2026-12-25",
+          "title": "Google Flow Agent",
+          "url": "https://www.producthunt.com/products/google-flow"
+        },
+        {
+          "meta": "发布 2026-12-16",
+          "title": "Figma for ChatGPT",
+          "url": "https://www.producthunt.com/products/figma"
+        },
+        {
+          "meta": "发布 2026-12-24",
+          "title": "Vercel Racing Club",
+          "url": "https://www.producthunt.com/products/vercel"
+        },
+        {
+          "meta": "发布 2026-12-23",
+          "title": "Second Brain for AI 4.2",
+          "url": "https://www.producthunt.com/products/second-brain-cloudflare"
+        },
+        {
+          "meta": "发布 2026-12-25",
+          "title": "SolidCraft",
+          "url": "https://www.producthunt.com/products/solidcraft"
+        }
+      ],
+      "kind": "links",
+      "title": "🚀 Product Hunt · 近期新品"
+    },
+    {
+      "id": "techmeme",
+      "items": [
+        {
+          "meta": "来源列表未提供可核验发布日期",
+          "title": "AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source's dying; the bottom will fall out of the software industry",
+          "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era"
+        },
+        {
+          "meta": "来源列表未提供可核验发布日期",
+          "title": "Investigation: hackers behind North Korea's FaceStealer scheme, tied by the FBI to $400M+ in crypto theft, used US AI tools to write malware and lure targets",
+          "url": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b?st=6SzTEH&reflink=desktopwebshare_permalink"
+        },
+        {
+          "meta": "来源列表未提供可核验发布日期",
+          "title": "Study: GPT, Gemini, and Claude gave safe initial medical advice in 96% of 360 simulated chats, but dropped the advice in 83% of those when patients pushed back",
+          "url": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients"
+        },
+        {
+          "meta": "来源列表未提供可核验发布日期",
+          "title": "Small businesses are increasingly creating promotional materials using AI; Canva found 74% of consumers lost interest in brands that felt overly AI-generated",
+          "url": "https://www.ft.com/content/943156e1-08c8-4ff7-8a09-3590a8ab4f9e"
+        }
+      ],
+      "kind": "links",
+      "title": "📰 Techmeme · 科技新闻聚合"
+    },
+    {
+      "id": "product-hunt-ranking",
+      "items": [
+        {
+          "description": "Bring users back when your AI agent needs their OK",
+          "editorialCategory": "ai-workflows",
+          "rank": 1,
+          "title": "Pushary for Partners",
+          "url": "https://www.producthunt.com/products/pushary"
+        },
+        {
+          "description": "Compile TypeScript and JavaScript to native executables",
+          "rank": 2,
+          "title": "Bun 1.5",
+          "url": "https://www.producthunt.com/products/bun-4"
+        },
+        {
+          "description": "Your Product Hunt HQ: early stats, insights and dashboards",
+          "rank": 3,
+          "title": "Hunted Space 3",
+          "url": "https://www.producthunt.com/products/hunted-space"
+        },
+        {
+          "description": "Frontier 26B reasoning in 4.8GB",
+          "rank": 4,
+          "title": "Neutrino-2",
+          "url": "https://www.producthunt.com/products/neutrino-2"
+        },
+        {
+          "description": "Evaluate agent trajectories with answers tied to evidence",
+          "rank": 5,
+          "title": "LangChain raven-1",
+          "url": "https://www.producthunt.com/products/langchain"
+        },
+        {
+          "description": "Turn the creative work you repeat into a one-click tool",
+          "rank": 6,
+          "title": "Apps in ElevenCreative",
+          "url": "https://www.producthunt.com/products/elevencreative-by-elevenlabs"
+        },
+        {
+          "description": "Type on your Mac by moving your lips, no microphone",
+          "rank": 7,
+          "title": "Comilla",
+          "url": "https://www.producthunt.com/products/comilla"
+        },
+        {
+          "description": "Persistent file storage for AI agents without a sandbox",
+          "editorialCategory": "ai-workflows",
+          "rank": 8,
+          "title": "Vercel Drives",
+          "url": "https://www.producthunt.com/products/vercel"
+        },
+        {
+          "description": "Generate realistic sound for games, videos and animations",
+          "rank": 9,
+          "title": "Sound Generation in ChatGPT and Codex",
+          "url": "https://www.producthunt.com/products/chatgpt"
+        },
+        {
+          "description": "Open-source voice assistant that lives in your Mac's notch",
+          "rank": 10,
+          "title": "Hey Mint",
+          "url": "https://www.producthunt.com/products/hey-mint"
+        }
+      ],
+      "kind": "links",
+      "ranking": {
+        "captureMethod": "public-page",
+        "capturedAt": "2026-12-27T08:50:43+08:00",
+        "date": "2026-12-25",
+        "scope": "featured",
+        "timezone": "America/Los_Angeles",
+        "url": "https://www.producthunt.com/leaderboard/daily/2026/12/25"
+      },
+      "title": "🏆 Product Hunt · 热门产品 Top 10"
+    }
+  ],
+  "sources": [
+    {
+      "checkedAt": "2026-12-27T08:51:18+08:00",
+      "id": "github-trending",
+      "itemCount": 12,
+      "label": "📈 GitHub 今日 Trending",
+      "lastSuccessAt": "2026-12-27T08:51:18+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-27T08:51:18+08:00",
+      "id": "weekly-high-stars",
+      "itemCount": 10,
+      "label": "🌱 本周新建高星项目",
+      "lastSuccessAt": "2026-12-27T08:51:18+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-27T08:51:18+08:00",
+      "id": "hacker-news",
+      "itemCount": 2,
+      "label": "💬 Hacker News · 开发者热榜",
+      "lastSuccessAt": "2026-12-27T08:51:18+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-27T08:51:18+08:00",
+      "id": "arxiv",
+      "itemCount": 6,
+      "label": "🧪 arXiv · AI 最新论文",
+      "lastSuccessAt": "2026-12-27T08:51:18+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-27T08:51:18+08:00",
+      "id": "product-hunt",
+      "itemCount": 8,
+      "label": "🚀 Product Hunt · 近期新品",
+      "lastSuccessAt": "2026-12-27T08:51:18+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-27T08:51:18+08:00",
+      "id": "aihot",
+      "itemCount": 10,
+      "label": "🤖 aihot · AI 热点速递",
+      "lastSuccessAt": "2026-12-27T08:51:18+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-27T08:51:22+08:00",
+      "id": "techmeme",
+      "itemCount": 4,
+      "label": "📰 Techmeme · 科技新闻聚合",
+      "lastSuccessAt": "2026-12-27T08:51:22+08:00",
+      "message": "公开列表元数据；未提供日期的文章不推断发布时间。",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-27T08:50:43+08:00",
+      "id": "product-hunt-ranking",
+      "itemCount": 10,
+      "label": "🏆 Product Hunt · 热门产品 Top 10",
+      "lastSuccessAt": "2026-12-27T08:50:43+08:00",
+      "message": "已核验官方公开日榜 Top 10，部分产品链接或积分未展示。热门场景取自各产品的官方简介，按 Featured 日榜原始名次展示（America/Los_Angeles）",
+      "status": "partial"
+    },
+    {
+      "checkedAt": "2026-12-27T08:51:25+08:00",
+      "id": "github-trending-weekly",
+      "itemCount": 0,
+      "label": "📈 GitHub Trending · 周榜",
+      "lastSuccessAt": null,
+      "message": "未取得当天核验的 GitHub Trending 官方周榜前六名",
+      "status": "unavailable"
+    },
+    {
+      "checkedAt": "2026-12-27T08:49:48+08:00",
+      "id": "wechat-appso",
+      "itemCount": 0,
+      "label": "APPSO",
+      "lastSuccessAt": "2026-12-27T08:49:48+08:00",
+      "message": "今日未检出新文章",
+      "status": "empty"
+    },
+    {
+      "checkedAt": "2026-12-27T08:49:48+08:00",
+      "id": "wechat-kazike",
+      "itemCount": 0,
+      "label": "数字生命卡兹克",
+      "lastSuccessAt": "2026-12-27T08:49:48+08:00",
+      "message": "今日未检出新文章",
+      "status": "empty"
+    },
+    {
+      "checkedAt": "2026-12-27T08:49:48+08:00",
+      "id": "wechat-zhidx",
+      "itemCount": 0,
+      "label": "智东西",
+      "lastSuccessAt": "2026-12-27T08:49:48+08:00",
+      "message": "今日未检出新文章",
+      "status": "empty"
+    },
+    {
+      "checkedAt": "2026-12-27T08:49:48+08:00",
+      "id": "wechat-huashu",
+      "itemCount": 0,
+      "label": "花叔",
+      "lastSuccessAt": "2026-12-27T08:49:48+08:00",
+      "message": "今日未检出新文章",
+      "status": "empty"
+    }
+  ],
+  "tagline": "GitHub Trending 官方周榜缺少当日核验材料。",
+  "title": "xAIT 今日"
+}
