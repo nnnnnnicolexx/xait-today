@@ -1,0 +1,245 @@
+{
+  "articles": [
+    {
+      "category": "other",
+      "collectedAt": "2026-12-28T08:55:01+08:00",
+      "dateEvidence": "exact",
+      "id": "article-c4dba0babc42c8bd7dec8710",
+      "publishedAt": "2026-12-27T09:16:39Z",
+      "sourceId": "hacker-news",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "url": "https://www.nippon.com/en/articles/-/58275"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-28T08:55:01+08:00",
+      "dateEvidence": "exact",
+      "id": "article-7ed98ba7a510e77c8b905f71",
+      "publishedAt": "2026-12-27T13:29:24Z",
+      "sourceId": "hacker-news",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-28T08:55:01+08:00",
+      "dateEvidence": "exact",
+      "id": "article-9d85521d5ac7761fa4474993",
+      "publishedAt": "2026-12-27T19:28:49Z",
+      "sourceId": "hacker-news",
+      "title": "AI debt insurance cost surges to record level",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-28T08:55:01+08:00",
+      "dateEvidence": "exact",
+      "id": "article-03aac917a829cfd2d55bb95a",
+      "publishedAt": "2026-12-27T21:24:28Z",
+      "sourceId": "hacker-news",
+      "title": "US AI Compute to More Than Quintuple by 2028",
+      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028"
+    }
+  ],
+  "date": "2026-12-28",
+  "edition": {
+    "windowEnd": "2026-12-28T08:45:00+08:00",
+    "windowStart": "2026-12-27T08:45:00+08:00"
+  },
+  "generatedAt": "2026-12-28T08:55:29+08:00",
+  "schemaVersion": 2,
+  "sections": [
+    {
+      "accounts": [
+        {
+          "items": [],
+          "name": "APPSO",
+          "sourceUrl": "https://www.jintiankansha.me/column/vkfaNCM6Dc?type=recent",
+          "status": "今日未检出新文章",
+          "statusTone": "quiet"
+        },
+        {
+          "items": [
+            {
+              "badge": "今日",
+              "meta": "2026-12-28 · 采集时显示：55 分钟前 · 打开账号列表",
+              "title": "2027年的AI影视创作，我看到了三种不同的未来。",
+              "url": "https://www.jintiankansha.com/column/euZCfLlKpL"
+            }
+          ],
+          "name": "数字生命卡兹克",
+          "sourceUrl": "https://www.jintiankansha.com/column/euZCfLlKpL?type=recent",
+          "status": "今日 1 篇",
+          "statusTone": "fresh"
+        },
+        {
+          "items": [],
+          "name": "智东西",
+          "sourceUrl": "https://www.jintiankansha.com/column/BmcmLZE1td?type=recent",
+          "status": "今日未检出新文章",
+          "statusTone": "quiet"
+        },
+        {
+          "items": [],
+          "name": "花叔",
+          "sourceUrl": "https://www.jintiankansha.com/column/4hWcR0mvAj?type=recent",
+          "status": "今日未检出新文章",
+          "statusTone": "quiet"
+        }
+      ],
+      "capturedAt": "2026-12-28T08:51:30+08:00",
+      "id": "wechat-daily-posts",
+      "kind": "wechat",
+      "overview": "仅跟踪 APPSO、数字生命卡兹克、智东西、花叔；仅公开列表元数据，不使用后台阅读量。采集于 2026-12-28T08:51:30+08:00；相对时间以该采集时刻为准。",
+      "title": "🟢 重点公众号 · 每日推文"
+    },
+    {
+      "id": "hacker-news",
+      "items": [
+        {
+          "meta": "发布 2026-12-27 · 504 互动/积分 · 249 评论",
+          "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+          "url": "https://www.nippon.com/en/articles/-/58275"
+        },
+        {
+          "meta": "发布 2026-12-27 · 345 互动/积分 · 274 评论",
+          "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+          "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
+        },
+        {
+          "meta": "发布 2026-12-28 · 169 互动/积分 · 91 评论",
+          "title": "AI debt insurance cost surges to record level",
+          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de"
+        },
+        {
+          "meta": "发布 2026-12-28 · 62 互动/积分 · 63 评论",
+          "title": "US AI Compute to More Than Quintuple by 2028",
+          "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028"
+        }
+      ],
+      "kind": "links",
+      "title": "💬 Hacker News · 开发者热榜"
+    }
+  ],
+  "sources": [
+    {
+      "checkedAt": "2026-12-28T08:55:01+08:00",
+      "id": "github-trending",
+      "itemCount": 0,
+      "label": "📈 GitHub 今日 Trending",
+      "lastSuccessAt": null,
+      "message": "公开来源安全连接校验失败，已停止该来源",
+      "status": "unavailable"
+    },
+    {
+      "checkedAt": "2026-12-28T08:55:01+08:00",
+      "id": "weekly-high-stars",
+      "itemCount": 0,
+      "label": "🌱 本周新建高星项目",
+      "lastSuccessAt": null,
+      "message": "公开来源安全连接校验失败，已停止该来源",
+      "status": "unavailable"
+    },
+    {
+      "checkedAt": "2026-12-28T08:55:01+08:00",
+      "id": "hacker-news",
+      "itemCount": 4,
+      "label": "💬 Hacker News · 开发者热榜",
+      "lastSuccessAt": "2026-12-28T08:55:01+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-28T08:55:01+08:00",
+      "id": "arxiv",
+      "itemCount": 0,
+      "label": "🧪 arXiv · AI 最新论文",
+      "lastSuccessAt": null,
+      "message": "公开来源安全连接校验失败，已停止该来源",
+      "status": "unavailable"
+    },
+    {
+      "checkedAt": "2026-12-28T08:55:01+08:00",
+      "id": "product-hunt",
+      "itemCount": 0,
+      "label": "🚀 Product Hunt · 近期新品",
+      "lastSuccessAt": null,
+      "message": "公开来源安全连接校验失败，已停止该来源",
+      "status": "unavailable"
+    },
+    {
+      "checkedAt": "2026-12-28T08:55:01+08:00",
+      "id": "aihot",
+      "itemCount": 0,
+      "label": "🤖 aihot · AI 热点速递",
+      "lastSuccessAt": null,
+      "message": "公开来源安全连接校验失败，已停止该来源",
+      "status": "unavailable"
+    },
+    {
+      "checkedAt": "2026-12-28T08:55:29+08:00",
+      "id": "techmeme",
+      "itemCount": 0,
+      "label": "📰 Techmeme · 科技新闻聚合",
+      "lastSuccessAt": null,
+      "message": "公开来源连接失败或超时。",
+      "status": "unavailable"
+    },
+    {
+      "checkedAt": "2026-12-28T08:54:01+08:00",
+      "id": "product-hunt-ranking",
+      "itemCount": 0,
+      "label": "🏆 Product Hunt · 热门产品 Top 10",
+      "lastSuccessAt": null,
+      "message": "来源公开访问规则暂不可核验，已停止该来源",
+      "status": "unavailable"
+    },
+    {
+      "checkedAt": "2026-12-28T08:55:29+08:00",
+      "id": "github-trending-weekly",
+      "itemCount": 0,
+      "label": "📈 GitHub Trending · 周榜",
+      "lastSuccessAt": null,
+      "message": "未取得当天核验的 GitHub Trending 官方周榜前六名",
+      "status": "unavailable"
+    },
+    {
+      "checkedAt": "2026-12-28T08:51:30+08:00",
+      "id": "wechat-appso",
+      "itemCount": 0,
+      "label": "APPSO",
+      "lastSuccessAt": "2026-12-28T08:51:30+08:00",
+      "message": "今日未检出新文章",
+      "status": "empty"
+    },
+    {
+      "checkedAt": "2026-12-28T08:51:30+08:00",
+      "id": "wechat-kazike",
+      "itemCount": 1,
+      "label": "数字生命卡兹克",
+      "lastSuccessAt": "2026-12-28T08:51:30+08:00",
+      "message": "今日 1 篇",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-28T08:51:30+08:00",
+      "id": "wechat-zhidx",
+      "itemCount": 0,
+      "label": "智东西",
+      "lastSuccessAt": "2026-12-28T08:51:30+08:00",
+      "message": "今日未检出新文章",
+      "status": "empty"
+    },
+    {
+      "checkedAt": "2026-12-28T08:51:30+08:00",
+      "id": "wechat-huashu",
+      "itemCount": 0,
+      "label": "花叔",
+      "lastSuccessAt": "2026-12-28T08:51:30+08:00",
+      "message": "今日未检出新文章",
+      "status": "empty"
+    }
+  ],
+  "tagline": "GitHub Trending 官方周榜缺少当日核验材料。Product Hunt 热门场景榜（2026-12-26）未展示，来源公开访问规则暂不可核验，已停止该来源。",
+  "title": "xAIT 今日"
+}
