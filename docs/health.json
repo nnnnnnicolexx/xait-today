@@ -1,7 +1,7 @@
 {
   "buildMode": "offline",
-  "generatedAt": "2026-12-30T08:46:35+08:00",
-  "issueCount": 104,
+  "generatedAt": "2026-12-31T08:54:23+08:00",
+  "issueCount": 105,
   "issueSha256": {
     "2026-09-01": "8d90ab5753eca19cf135287cab1c76877dc4e3c9e66161c85ae69dec1a8e4b37",
     "2026-09-02": "4f6005ad89bb01e73d63a7f84fbc70f7637eaa5e37c077646189415f3908c5ac",
@@ -106,9 +106,10 @@
     "2026-12-27": "44e17e11f0d46667d712859046c3215658c6d4b664ecdc6aed3793982b1ef1cc",
     "2026-12-28": "32403dbcf6694604e01046cce4ebfc248a9eee77901fd1ef9c57bd7c2f007056",
     "2026-12-29": "d9791a09d75599eab4f5dc8cfb95616fdd9f2d6781b1537e75a13b967205cc66",
-    "2026-12-30": "92b8c7b88b619a09f07bccad7e7dcdd1b6f9b121c47e8549a2bc914e9bb63650"
+    "2026-12-30": "92b8c7b88b619a09f07bccad7e7dcdd1b6f9b121c47e8549a2bc914e9bb63650",
+    "2026-12-31": "8d4690c5c8abd2d956fbc9e601b57ee95022e661b8cae2918fc1f84b773bbf64"
   },
-  "latest": "2026-12-30",
+  "latest": "2026-12-31",
   "schemaVersion": 1,
   "status": "ok"
 }

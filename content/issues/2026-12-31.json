@@ -1,0 +1,939 @@
+{
+  "articles": [
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-31T08:54:12+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-da82b4caee88e06f7977de05",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-31T08:54:12+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-655db28ae3ac31df6872fd5e",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-31T08:54:12+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-a995c524e162e5954b7a5664",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-31T08:54:12+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-253edb70bdc2190256b02f21",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "OpenBMB/VoxCPM",
+      "url": "https://github.com/OpenBMB/VoxCPM"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-31T08:54:12+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-71d636020b7b25612e3e1d8d",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-31T08:54:12+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-0906c8542eec263750dfcc6e",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-31T08:54:12+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-039a7f0507ad0f9e87da88fe",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "infiniflow/ragflow",
+      "url": "https://github.com/infiniflow/ragflow"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-31T08:54:12+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-ba786d04d191409178178519",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "thisnick/agent-wechat",
+      "url": "https://github.com/thisnick/agent-wechat"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-31T08:54:12+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-dfbb37a46f16b25751c567c5",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "coreyhaines31/marketingskills",
+      "url": "https://github.com/coreyhaines31/marketingskills"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-31T08:54:12+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-90553b36ca8bb82f49aae5bc",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-31T08:54:12+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-4852cde1be2da736e9c66b4e",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-31T08:54:12+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-77cbe1d03f2d725c73b7b494",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-31T08:54:12+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-16c43b54cdc71f219c475014",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "anomalyco/bloodshot",
+      "url": "https://github.com/anomalyco/bloodshot"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-31T08:54:12+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-1701f33261d24f452971a940",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "context-dot-dev/blood-browser",
+      "url": "https://github.com/context-dot-dev/blood-browser"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-31T08:54:12+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-2c6ac08ea7d9d8877dbca90a",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "zhinea/tinydroid",
+      "url": "https://github.com/zhinea/tinydroid"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-31T08:54:12+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-f4d00dfb925b73f0f220e782",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "everettjf/PocketNT",
+      "url": "https://github.com/everettjf/PocketNT"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-31T08:54:12+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-09310b1d9f65c4701bad287a",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "NarYuki/Droidmony",
+      "url": "https://github.com/NarYuki/Droidmony"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-31T08:54:12+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-47baf1f47d12c9eb53bcf55e",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "constantterm/gln",
+      "url": "https://github.com/constantterm/gln"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-31T08:54:12+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-826d0600f45a45bd56420908",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "rysana-os/ftlc",
+      "url": "https://github.com/rysana-os/ftlc"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-31T08:54:12+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-f082fe234190ef3a532f7317",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "andrew-babo/gflow4ai",
+      "url": "https://github.com/andrew-babo/gflow4ai"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-31T08:54:12+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-dfab6b62b6159743c5f96042",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "DeadInternetStudios/wet-pixels",
+      "url": "https://github.com/DeadInternetStudios/wet-pixels"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2026-12-31T08:54:12+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-846bcca0a555670323dae865",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "brocketdesign/cat-cursor",
+      "url": "https://github.com/brocketdesign/cat-cursor"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-31T08:54:12+08:00",
+      "dateEvidence": "exact",
+      "id": "article-e46cd45ac358eeb05123c2a9",
+      "publishedAt": "2026-12-30T16:38:29Z",
+      "sourceId": "hacker-news",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "url": "https://www.jonathanlhuang.com/llms/"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-31T08:54:12+08:00",
+      "dateEvidence": "exact",
+      "id": "article-4721c9e8aa08218d82aa1574",
+      "publishedAt": "2026-12-30T18:09:34Z",
+      "sourceId": "hacker-news",
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-31T08:54:12+08:00",
+      "dateEvidence": "exact",
+      "id": "article-7b105200135feb7ed8cf76ce",
+      "publishedAt": "2026-12-30T23:16:43Z",
+      "sourceId": "hacker-news",
+      "title": "The Most Important Question of the Post-AI Era",
+      "url": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-31T08:54:12+08:00",
+      "dateEvidence": "exact",
+      "id": "article-233bfc0d951b2311abb63c55",
+      "publishedAt": "2026-12-29T18:59:37Z",
+      "sourceId": "arxiv",
+      "title": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
+      "url": "https://arxiv.org/abs/2612.47187v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-31T08:54:12+08:00",
+      "dateEvidence": "exact",
+      "id": "article-1b5f2575e2dc5c978868af72",
+      "publishedAt": "2026-12-29T18:53:44Z",
+      "sourceId": "arxiv",
+      "title": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
+      "url": "https://arxiv.org/abs/2612.47170v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-31T08:54:12+08:00",
+      "dateEvidence": "exact",
+      "id": "article-a846b1cb30903896853cffe8",
+      "publishedAt": "2026-12-29T18:51:40Z",
+      "sourceId": "arxiv",
+      "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+      "url": "https://arxiv.org/abs/2612.47164v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-31T08:54:12+08:00",
+      "dateEvidence": "exact",
+      "id": "article-4db8a97b7debd3388732af3f",
+      "publishedAt": "2026-12-29T18:48:09Z",
+      "sourceId": "arxiv",
+      "title": "Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med",
+      "url": "https://arxiv.org/abs/2612.47157v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-31T08:54:12+08:00",
+      "dateEvidence": "exact",
+      "id": "article-689c5319426f4b51da2d28ff",
+      "publishedAt": "2026-12-29T18:47:22Z",
+      "sourceId": "arxiv",
+      "title": "Trojan Workers in Decentralized LLM Inference",
+      "url": "https://arxiv.org/abs/2612.47153v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2026-12-31T08:54:12+08:00",
+      "dateEvidence": "exact",
+      "id": "article-41204c51441fd0202005460e",
+      "publishedAt": "2026-12-29T18:44:12Z",
+      "sourceId": "arxiv",
+      "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+      "url": "https://arxiv.org/abs/2612.47147v1"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-31T08:54:12+08:00",
+      "dateEvidence": "exact",
+      "id": "article-24e9e435f0cfbf656a4ea35f",
+      "publishedAt": "2026-12-29T21:44:16-08:00",
+      "sourceId": "product-hunt",
+      "title": "AI USB Hub",
+      "url": "https://www.producthunt.com/products/ai-usb-hub"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-31T08:54:12+08:00",
+      "dateEvidence": "exact",
+      "id": "article-9fb8b84b047a1960b8bb66b1",
+      "publishedAt": "2026-12-29T13:38:16-08:00",
+      "sourceId": "product-hunt",
+      "title": "Tesser",
+      "url": "https://www.producthunt.com/products/tesser-2"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-31T08:54:12+08:00",
+      "dateEvidence": "exact",
+      "id": "article-e2ef7da1b0cf2a0461c7fef6",
+      "publishedAt": "2026-12-29T18:29:43-08:00",
+      "sourceId": "product-hunt",
+      "title": "Wislet",
+      "url": "https://www.producthunt.com/products/wislet"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-31T08:54:12+08:00",
+      "dateEvidence": "exact",
+      "id": "article-931b8f9e248d725545f8cf59",
+      "publishedAt": "2026-12-07T10:50:17-08:00",
+      "sourceId": "product-hunt",
+      "title": "Dingbat",
+      "url": "https://www.producthunt.com/products/dingbat"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-31T08:54:12+08:00",
+      "dateEvidence": "exact",
+      "id": "article-1021fb1a5e57390321e43c1c",
+      "publishedAt": "2026-12-28T23:13:40-08:00",
+      "sourceId": "product-hunt",
+      "title": "GitHub Copilot Automations for JetBrains",
+      "url": "https://www.producthunt.com/products/github-copilot"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-31T08:54:12+08:00",
+      "dateEvidence": "exact",
+      "id": "article-17184e26cb5c822b80d027b1",
+      "publishedAt": "2026-12-29T13:35:14-08:00",
+      "sourceId": "product-hunt",
+      "title": "Bloodmotion",
+      "url": "https://www.producthunt.com/products/bloodmotion"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-31T08:54:12+08:00",
+      "dateEvidence": "exact",
+      "id": "article-c75709072c07322fe5f53ef0",
+      "publishedAt": "2026-12-28T22:23:27-08:00",
+      "sourceId": "product-hunt",
+      "title": "YapShelf",
+      "url": "https://www.producthunt.com/products/yapshelf"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2026-12-31T08:54:12+08:00",
+      "dateEvidence": "exact",
+      "id": "article-53c39e9ce293f8887df87ef9",
+      "publishedAt": "2026-12-29T19:24:33-08:00",
+      "sourceId": "product-hunt",
+      "title": "Outpost",
+      "url": "https://www.producthunt.com/products/outpost-7"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-31T08:54:20+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-e267fd66121722b289218ceb",
+      "publishedAt": null,
+      "sourceId": "techmeme",
+      "title": "The NSA names cryptographic algorithms vulnerable to AI-assisted discoveries, including P-256-based ones and Ed25519, and urges a faster shift to PQC standards",
+      "url": "https://www.reuters.com/business/finance/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-2026-12-30/"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-31T08:54:20+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-9f77dddd272a203749a84d91",
+      "publishedAt": null,
+      "sourceId": "techmeme",
+      "title": "US agencies call DSA, deprecated Diffie-Hellman groups, and pairing-based cryptography the most vulnerable to AI labs' findings and urge immediate mitigation",
+      "url": "https://www.nextgov.com/cybersecurity/2026/12/us-officials-detail-cryptography-most-risk-recent-ai-labs-discoveries/418028/"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-31T08:54:20+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-936e553b6296ee7cd6fc7f8c",
+      "publishedAt": null,
+      "sourceId": "techmeme",
+      "title": "Source: Anthropic detected and foiled attempts to break into its systems similar to those disclosed by Google, and has no indication that anything was stolen",
+      "url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-31T08:54:20+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-514244737b3670573c582cbc",
+      "publishedAt": null,
+      "sourceId": "techmeme",
+      "title": "AI predictions for 2027: frontier models use 100x more compute than in early 2026, RSI causes an “intelligence takeoff”, open-weight models fall behind, more",
+      "url": "https://x.com/mustafasuleyman/status/2137942334503370810"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2026-12-31T08:54:20+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-ae612a6545489e654a7f7a01",
+      "publishedAt": null,
+      "sourceId": "techmeme",
+      "title": "The Alexandr Wang backlash is only the start: AI labs promise a future unwanted by most people, frame it as inevitable, and likely won't suffer the consequences",
+      "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future"
+    }
+  ],
+  "date": "2026-12-31",
+  "edition": {
+    "windowEnd": "2026-12-31T08:45:00+08:00",
+    "windowStart": "2026-12-30T08:45:00+08:00"
+  },
+  "generatedAt": "2026-12-31T08:54:23+08:00",
+  "schemaVersion": 2,
+  "sections": [
+    {
+      "accounts": [
+        {
+          "items": [],
+          "name": "APPSO",
+          "sourceUrl": "https://www.jintiankansha.me/column/vkfaNCM6Dc?type=recent",
+          "status": "今日未检出新文章",
+          "statusTone": "quiet"
+        },
+        {
+          "items": [],
+          "name": "数字生命卡兹克",
+          "sourceUrl": "https://www.jintiankansha.com/column/euZCfLlKpL?type=recent",
+          "status": "今日未检出新文章",
+          "statusTone": "quiet"
+        },
+        {
+          "items": [],
+          "name": "智东西",
+          "sourceUrl": "https://www.jintiankansha.com/column/BmcmLZE1td?type=recent",
+          "status": "今日未检出新文章",
+          "statusTone": "quiet"
+        },
+        {
+          "items": [],
+          "name": "花叔",
+          "sourceUrl": "https://www.jintiankansha.com/column/4hWcR0mvAj?type=recent",
+          "status": "今日未检出新文章",
+          "statusTone": "quiet"
+        }
+      ],
+      "capturedAt": "2026-12-31T08:50:02+08:00",
+      "id": "wechat-daily-posts",
+      "kind": "wechat",
+      "overview": "仅跟踪 APPSO、数字生命卡兹克、智东西、花叔；仅公开列表元数据，不使用后台阅读量。采集于 2026-12-31T08:50:02+08:00；相对时间以该采集时刻为准。",
+      "title": "🟢 重点公众号 · 每日推文"
+    },
+    {
+      "columns": [
+        "仓库",
+        "语言",
+        "今日增长",
+        "简介"
+      ],
+      "id": "github-trending",
+      "kind": "table",
+      "rows": [
+        [
+          {
+            "text": "cursor/plugins",
+            "url": "https://github.com/cursor/plugins"
+          },
+          "TypeScript",
+          "2,574",
+          "Cursor plugin specification and official plugins"
+        ],
+        [
+          {
+            "text": "0x0funky/agent-sprite-forge",
+            "url": "https://github.com/0x0funky/agent-sprite-forge"
+          },
+          "Python",
+          "2,326",
+          "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
+        ],
+        [
+          {
+            "text": "mattpocock/skills",
+            "url": "https://github.com/mattpocock/skills"
+          },
+          "Shell",
+          "1,689",
+          "Skills for Real Engineers. Straight from my .agents directory."
+        ],
+        [
+          {
+            "text": "OpenBMB/VoxCPM",
+            "url": "https://github.com/OpenBMB/VoxCPM"
+          },
+          "Python",
+          "495",
+          "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning"
+        ],
+        [
+          {
+            "text": "pbakaus/impeccable",
+            "url": "https://github.com/pbakaus/impeccable"
+          },
+          "Rust",
+          "1,065",
+          "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships."
+        ],
+        [
+          {
+            "text": "BitterSecurity/Decepticon",
+            "url": "https://github.com/BitterSecurity/Decepticon"
+          },
+          "Python",
+          "2,052",
+          "Autonomous Hacking Agent for Red Team"
+        ]
+      ],
+      "title": "📈 GitHub 今日 Trending"
+    },
+    {
+      "columns": [
+        "仓库",
+        "语言",
+        "Star",
+        "简介"
+      ],
+      "id": "weekly-high-stars",
+      "kind": "table",
+      "rows": [
+        [
+          {
+            "text": "anomalyco/bloodshot",
+            "url": "https://github.com/anomalyco/bloodshot"
+          },
+          "C",
+          "7735",
+          "A code-first film studio written in Blood"
+        ],
+        [
+          {
+            "text": "context-dot-dev/blood-browser",
+            "url": "https://github.com/context-dot-dev/blood-browser"
+          },
+          "JavaScript",
+          "5534",
+          "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file"
+        ],
+        [
+          {
+            "text": "zhinea/tinydroid",
+            "url": "https://github.com/zhinea/tinydroid"
+          },
+          "Rust",
+          "3654",
+          "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser."
+        ],
+        [
+          {
+            "text": "everettjf/PocketNT",
+            "url": "https://github.com/everettjf/PocketNT"
+          },
+          "C++",
+          "3360",
+          "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel."
+        ],
+        [
+          {
+            "text": "NarYuki/Droidmony",
+            "url": "https://github.com/NarYuki/Droidmony"
+          },
+          "Kotlin",
+          "2689",
+          "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root"
+        ],
+        [
+          {
+            "text": "constantterm/gln",
+            "url": "https://github.com/constantterm/gln"
+          },
+          "Lean",
+          "2498",
+          "未提供"
+        ]
+      ],
+      "title": "🌱 本周新建高星项目"
+    },
+    {
+      "id": "hacker-news",
+      "items": [
+        {
+          "meta": "发布 2026-12-31 · 701 互动/积分 · 156 评论",
+          "title": "How LLMs work, an intuitive and visual guide",
+          "url": "https://www.jonathanlhuang.com/llms/"
+        },
+        {
+          "meta": "发布 2026-12-31 · 442 互动/积分 · 374 评论",
+          "title": "SpaceX used Anthropic AI to train Grok",
+          "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+        },
+        {
+          "meta": "发布 2026-12-31 · 15 互动/积分 · 7 评论",
+          "title": "The Most Important Question of the Post-AI Era",
+          "url": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote"
+        }
+      ],
+      "kind": "links",
+      "title": "💬 Hacker News · 开发者热榜"
+    },
+    {
+      "id": "arxiv",
+      "items": [
+        {
+          "meta": "发布 2026-12-30",
+          "title": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
+          "url": "https://arxiv.org/abs/2612.47187v1"
+        },
+        {
+          "meta": "发布 2026-12-30",
+          "title": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
+          "url": "https://arxiv.org/abs/2612.47170v1"
+        },
+        {
+          "meta": "发布 2026-12-30",
+          "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+          "url": "https://arxiv.org/abs/2612.47164v1"
+        },
+        {
+          "meta": "发布 2026-12-30",
+          "title": "Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med",
+          "url": "https://arxiv.org/abs/2612.47157v1"
+        }
+      ],
+      "kind": "links",
+      "title": "🧪 arXiv · AI 最新论文"
+    },
+    {
+      "id": "product-hunt",
+      "items": [
+        {
+          "meta": "发布 2026-12-30",
+          "title": "AI USB Hub",
+          "url": "https://www.producthunt.com/products/ai-usb-hub"
+        },
+        {
+          "meta": "发布 2026-12-30",
+          "title": "Tesser",
+          "url": "https://www.producthunt.com/products/tesser-2"
+        },
+        {
+          "meta": "发布 2026-12-30",
+          "title": "Wislet",
+          "url": "https://www.producthunt.com/products/wislet"
+        },
+        {
+          "meta": "发布 2026-12-08",
+          "title": "Dingbat",
+          "url": "https://www.producthunt.com/products/dingbat"
+        },
+        {
+          "meta": "发布 2026-12-29",
+          "title": "GitHub Copilot Automations for JetBrains",
+          "url": "https://www.producthunt.com/products/github-copilot"
+        },
+        {
+          "meta": "发布 2026-12-30",
+          "title": "Bloodmotion",
+          "url": "https://www.producthunt.com/products/bloodmotion"
+        }
+      ],
+      "kind": "links",
+      "title": "🚀 Product Hunt · 近期新品"
+    },
+    {
+      "id": "techmeme",
+      "items": [
+        {
+          "meta": "来源列表未提供可核验发布日期",
+          "title": "The NSA names cryptographic algorithms vulnerable to AI-assisted discoveries, including P-256-based ones and Ed25519, and urges a faster shift to PQC standards",
+          "url": "https://www.reuters.com/business/finance/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-2026-12-30/"
+        },
+        {
+          "meta": "来源列表未提供可核验发布日期",
+          "title": "US agencies call DSA, deprecated Diffie-Hellman groups, and pairing-based cryptography the most vulnerable to AI labs' findings and urge immediate mitigation",
+          "url": "https://www.nextgov.com/cybersecurity/2026/12/us-officials-detail-cryptography-most-risk-recent-ai-labs-discoveries/418028/"
+        },
+        {
+          "meta": "来源列表未提供可核验发布日期",
+          "title": "Source: Anthropic detected and foiled attempts to break into its systems similar to those disclosed by Google, and has no indication that anything was stolen",
+          "url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/"
+        },
+        {
+          "meta": "来源列表未提供可核验发布日期",
+          "title": "AI predictions for 2027: frontier models use 100x more compute than in early 2026, RSI causes an “intelligence takeoff”, open-weight models fall behind, more",
+          "url": "https://x.com/mustafasuleyman/status/2137942334503370810"
+        },
+        {
+          "meta": "来源列表未提供可核验发布日期",
+          "title": "The Alexandr Wang backlash is only the start: AI labs promise a future unwanted by most people, frame it as inevitable, and likely won't suffer the consequences",
+          "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future"
+        }
+      ],
+      "kind": "links",
+      "title": "📰 Techmeme · 科技新闻聚合"
+    },
+    {
+      "id": "product-hunt-ranking",
+      "items": [
+        {
+          "description": "Let Claude sign in to websites and keep working for you",
+          "rank": 1,
+          "title": "Claude Saved Logins",
+          "url": "https://www.producthunt.com/products/claude"
+        },
+        {
+          "description": "Upload your last labs, get a cheaper retest plan",
+          "rank": 2,
+          "title": "Mito Upload Your Existing Labs",
+          "url": "https://www.producthunt.com/products/mito-health"
+        },
+        {
+          "description": "Open-source AI agent for secure computer automation",
+          "editorialCategory": "ai-workflows",
+          "rank": 3,
+          "title": "NVIDIA Open Computer Agent (NOCA)",
+          "url": "https://www.producthunt.com/products/nvidia"
+        },
+        {
+          "description": "Only 567 KB – Cloudflare Workers in your Mac menu bar",
+          "rank": 4,
+          "title": "Cloudy",
+          "url": "https://www.producthunt.com/products/cloudy-7"
+        },
+        {
+          "description": "A fast security model that scores threats in one pass",
+          "rank": 5,
+          "title": "Perplexity Guardian 1 Decider",
+          "url": "https://www.producthunt.com/products/perplexity-ai"
+        },
+        {
+          "description": "A security guard for your MacBook",
+          "rank": 6,
+          "title": "Wee Woo",
+          "url": "https://www.producthunt.com/products/wee-woo"
+        },
+        {
+          "description": "The fastest React framework",
+          "rank": 7,
+          "title": "Vessel",
+          "url": "https://www.producthunt.com/products/vessel-10"
+        },
+        {
+          "description": "Simple, open-source alternative to Crisp and Intercom",
+          "rank": 8,
+          "title": "Dinghy Chat",
+          "url": "https://www.producthunt.com/products/dinghy-2"
+        },
+        {
+          "description": "Tiny animated SVG illustrations",
+          "rank": 9,
+          "title": "Trinkets",
+          "url": "https://www.producthunt.com/products/trinkets"
+        },
+        {
+          "description": "See where every extracted value came from",
+          "rank": 10,
+          "title": "Invofox Field Provenance",
+          "url": "https://www.producthunt.com/products/invofox"
+        }
+      ],
+      "kind": "links",
+      "ranking": {
+        "captureMethod": "public-page",
+        "capturedAt": "2026-12-31T08:53:27+08:00",
+        "date": "2026-12-29",
+        "scope": "featured",
+        "timezone": "America/Los_Angeles",
+        "url": "https://www.producthunt.com/leaderboard/daily/2026/12/29"
+      },
+      "title": "🏆 Product Hunt · 热门产品 Top 10"
+    }
+  ],
+  "sources": [
+    {
+      "checkedAt": "2026-12-31T08:54:12+08:00",
+      "id": "github-trending",
+      "itemCount": 12,
+      "label": "📈 GitHub 今日 Trending",
+      "lastSuccessAt": "2026-12-31T08:54:12+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-31T08:54:12+08:00",
+      "id": "weekly-high-stars",
+      "itemCount": 10,
+      "label": "🌱 本周新建高星项目",
+      "lastSuccessAt": "2026-12-31T08:54:12+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-31T08:54:12+08:00",
+      "id": "hacker-news",
+      "itemCount": 3,
+      "label": "💬 Hacker News · 开发者热榜",
+      "lastSuccessAt": "2026-12-31T08:54:12+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-31T08:54:12+08:00",
+      "id": "arxiv",
+      "itemCount": 6,
+      "label": "🧪 arXiv · AI 最新论文",
+      "lastSuccessAt": "2026-12-31T08:54:12+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-31T08:54:12+08:00",
+      "id": "product-hunt",
+      "itemCount": 8,
+      "label": "🚀 Product Hunt · 近期新品",
+      "lastSuccessAt": "2026-12-31T08:54:12+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-31T08:54:12+08:00",
+      "id": "aihot",
+      "itemCount": 0,
+      "label": "🤖 aihot · AI 热点速递",
+      "lastSuccessAt": null,
+      "message": "公开来源安全连接中断，已停止该来源",
+      "status": "unavailable"
+    },
+    {
+      "checkedAt": "2026-12-31T08:54:20+08:00",
+      "id": "techmeme",
+      "itemCount": 5,
+      "label": "📰 Techmeme · 科技新闻聚合",
+      "lastSuccessAt": "2026-12-31T08:54:20+08:00",
+      "message": "公开列表元数据；未提供日期的文章不推断发布时间。",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-31T08:53:27+08:00",
+      "id": "product-hunt-ranking",
+      "itemCount": 10,
+      "label": "🏆 Product Hunt · 热门产品 Top 10",
+      "lastSuccessAt": "2026-12-31T08:53:27+08:00",
+      "message": "已核验官方公开日榜的完整 Top 10。热门场景取自各产品的官方简介，按 Featured 日榜原始名次展示（America/Los_Angeles）",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2026-12-31T08:54:23+08:00",
+      "id": "github-trending-weekly",
+      "itemCount": 0,
+      "label": "📈 GitHub Trending · 周榜",
+      "lastSuccessAt": null,
+      "message": "未取得当天核验的 GitHub Trending 官方周榜前六名",
+      "status": "unavailable"
+    },
+    {
+      "checkedAt": "2026-12-31T08:50:02+08:00",
+      "id": "wechat-appso",
+      "itemCount": 0,
+      "label": "APPSO",
+      "lastSuccessAt": "2026-12-31T08:50:02+08:00",
+      "message": "今日未检出新文章",
+      "status": "empty"
+    },
+    {
+      "checkedAt": "2026-12-31T08:50:02+08:00",
+      "id": "wechat-kazike",
+      "itemCount": 0,
+      "label": "数字生命卡兹克",
+      "lastSuccessAt": "2026-12-31T08:50:02+08:00",
+      "message": "今日未检出新文章",
+      "status": "empty"
+    },
+    {
+      "checkedAt": "2026-12-31T08:50:02+08:00",
+      "id": "wechat-zhidx",
+      "itemCount": 0,
+      "label": "智东西",
+      "lastSuccessAt": "2026-12-31T08:50:02+08:00",
+      "message": "今日未检出新文章",
+      "status": "empty"
+    },
+    {
+      "checkedAt": "2026-12-31T08:50:02+08:00",
+      "id": "wechat-huashu",
+      "itemCount": 0,
+      "label": "花叔",
+      "lastSuccessAt": "2026-12-31T08:50:02+08:00",
+      "message": "今日未检出新文章",
+      "status": "empty"
+    }
+  ],
+  "tagline": "GitHub Trending 官方周榜缺少当日核验材料。",
+  "title": "xAIT 今日"
+}
