@@ -730,3 +730,43 @@ details[open] > summary .detail-link::after { transform: rotate(225deg); vertica
   .sidebar-toggle svg { transition: transform .16s ease-out; }
   .reading-controls button, .sidebar-link { transition: background-color .12s ease, color .12s ease; }
 }
+
+/* Keep the same column widths while pinching. The document remains the
+   scroll surface, so two-finger scrolling can pan across a magnified page. */
+body.reader-zoomed:has(#briefing-view:not([hidden])) {
+  zoom: var(--reading-zoom);
+  width: calc(100% * var(--reading-zoom));
+  margin-inline: auto;
+  overflow-anchor: none;
+}
+@media (min-width: 841px) {
+  .reader-zoomed:has(#briefing-view:not([hidden])) .sidebar-shell {
+    height: calc(100dvh / var(--reading-zoom) - 2 * var(--outer));
+    overflow-y: auto;
+  }
+  .reader-zoomed .module-nav { max-height: calc(30dvh / var(--reading-zoom)); overflow-y: auto; }
+}
+.reader-zoomed :is(.collection-panel, .brief-policy) { max-height: calc(65dvh / var(--reading-zoom)); }
+.reader-zoom {
+  flex: none; display: flex; align-items: center; justify-content: center;
+  border-top: 1px solid var(--side-rule); padding: 6px;
+}
+.reader-zoom button {
+  min-width: 34px; min-height: 32px; font: 500 1rem/1 var(--font-sans);
+  border-radius: var(--chip);
+}
+.reader-zoom button:nth-child(2) { min-width: 60px; font: 600 .8125rem/1 var(--font-mono); }
+.reader-zoom button:hover:enabled { background: var(--side-active); color: var(--side-on); }
+.reader-zoom button:disabled { opacity: .45; cursor: default; }
+.zoom-reset {
+  position: fixed; right: 16px; bottom: max(16px, env(safe-area-inset-bottom)); z-index: 25;
+  zoom: calc(1 / var(--reading-zoom)); min-height: 38px; padding-inline: 12px;
+  background: var(--surface); color: var(--accent); border: 1px solid var(--accent);
+  border-radius: var(--chip); box-shadow: 0 3px 14px #0002; font: 600 .8125rem/1 var(--font-mono);
+}
+.zoom-reset:hover { background: var(--accent); color: var(--accent-ink); }
+.drawer-open .zoom-reset, body:has(#briefing-view[hidden]) :is(.reader-zoom, .zoom-reset) { display: none; }
+@media (max-width: 840px) {
+  .reader-zoomed.drawer-open:has(#briefing-view:not([hidden])) .sidebar-shell { zoom: calc(1 / var(--reading-zoom)); }
+  .reader-zoom button { min-width: 44px; min-height: 44px; }
+}

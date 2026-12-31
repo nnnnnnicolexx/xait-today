@@ -472,3 +472,124 @@
     // An unconfigured optional capability never blocks the daily reader.
   }
 })();
+
+// Phones keep native pinch and pan. Desktop webviews can deliver trackpad
+// pinches as Ctrl+wheel (Chromium) or relative gesture scales (WebKit).
+(() => {
+  "use strict";
+  const reader = document.getElementById("briefing-view");
+  const sidebar = document.getElementById("sidebar");
+  if (!reader || !sidebar || !CSS.supports("zoom", "1") || !CSS.supports("selector(:has(*))")) return;
+
+  const bar = document.createElement("div");
+  bar.className = "reader-zoom";
+  bar.setAttribute("role", "group");
+  const button = (parent, text) => {
+    const el = document.createElement("button");
+    el.type = "button";
+    el.textContent = text;
+    parent.append(el);
+    return el;
+  };
+  const minus = button(bar, "−");
+  const percent = button(bar, "100%");
+  const plus = button(bar, "+");
+  sidebar.append(bar);
+  const reset = button(document.body, "");
+  reset.className = "zoom-reset";
+  reset.hidden = true;
+
+  const min = 0.6, max = 3;
+  let scale = 1, target = 1, gestureStart = null;
+  let frame = 0, x, y;
+  const label = () => {
+    const en = document.documentElement.lang === "en";
+    const value = Math.round(scale * 100) + "%";
+    bar.setAttribute("aria-label", en ? "Reading zoom" : "阅读缩放");
+    percent.textContent = value;
+    reset.textContent = "↺ " + value;
+    for (const [el, name] of [[minus, en ? "Zoom out" : "缩小"], [plus, en ? "Zoom in" : "放大"],
+      [percent, en ? "Reset zoom" : "恢复原始大小"], [reset, en ? "Reset zoom" : "恢复原始大小"]]) {
+      const text = el === minus || el === plus ? name : value + " · " + name;
+      el.title = text;
+      el.setAttribute("aria-label", text);
+    }
+  };
+  label();
+  document.addEventListener("xait:languagechange", label);
+
+  // A phone's layout viewport can grow when the manual controls enlarge
+  // the document. Keep the reset action inside the visible viewport.
+  const viewport = window.visualViewport;
+  const positionReset = () => {
+    if (!viewport || reset.hidden) return;
+    const dx = Math.min(0, viewport.width + viewport.offsetLeft - innerWidth);
+    const dy = Math.min(0, viewport.height + viewport.offsetTop - innerHeight);
+    reset.style.transform = `translate(${dx}px, ${dy}px)`;
+  };
+  viewport?.addEventListener("resize", positionReset);
+  viewport?.addEventListener("scroll", positionReset);
+
+  function render() {
+    frame = 0;
+    if (reader.hidden) { target = scale; return; }
+    const next = Math.round(target * 100) === 100 ? 1 : target;
+    if (next === scale) return;
+    // Keep the line under the pointer in place even when rounded line
+    // heights accumulate far down a long issue.
+    const hit = document.elementFromPoint(x || innerWidth / 2, y);
+    const anchor = reader.contains(hit) ? hit : document.body;
+    const before = anchor.getBoundingClientRect();
+    const ratio = next / scale;
+    scale = next;
+    if (scale === 1) document.body.style.removeProperty("--reading-zoom");
+    else document.body.style.setProperty("--reading-zoom", scale);
+    document.body.classList.toggle("reader-zoomed", scale !== 1);
+    reset.hidden = scale === 1;
+    minus.disabled = scale === min;
+    plus.disabled = scale === max;
+    label();
+    const after = anchor.getBoundingClientRect();
+    const dx = x ? after.left + (x - before.left) * ratio - x : 0;
+    window.scrollBy(dx, after.top + (y - before.top) * ratio - y);
+    positionReset();
+  }
+
+  // Toolbar steps leave the left edge and the top of a new issue in view.
+  function zoom(value, clientX = 0, clientY = scrollY ? innerHeight / 2 : 0) {
+    target = Math.max(min, Math.min(max, value));
+    x = clientX;
+    y = clientY;
+    if (!frame) frame = requestAnimationFrame(render);
+  }
+  minus.addEventListener("click", () => zoom(Math.round(target * 10 - 1) / 10));
+  plus.addEventListener("click", () => zoom(Math.round(target * 10 + 1) / 10));
+  percent.addEventListener("click", () => zoom(1));
+  reset.addEventListener("click", () => zoom(1));
+
+  const canPinch = (event) => !reader.hidden && !event.defaultPrevented &&
+    !document.body.classList.contains("drawer-open") && !document.querySelector("dialog[open]") &&
+    !event.target.closest?.("input, textarea, select, [contenteditable]");
+  document.addEventListener("wheel", (event) => {
+    if (!event.ctrlKey || !event.cancelable || !event.deltaY || !canPinch(event)) return;
+    event.preventDefault();
+    if (gestureStart !== null) return;
+    // Chromium reports logarithmic pinch deltas. Bound discrete mouse notches.
+    const delta = event.deltaMode === 0 ? event.deltaY : Math.sign(event.deltaY) * 12;
+    zoom(target * Math.exp(-Math.max(-25, Math.min(25, delta)) / 100), event.clientX, event.clientY);
+  }, { passive: false });
+
+  document.addEventListener("gesturestart", (event) => {
+    if (!matchMedia("(pointer: fine)").matches || !event.cancelable || !canPinch(event)) return;
+    event.preventDefault();
+    gestureStart = target;
+  }, { passive: false });
+  document.addEventListener("gesturechange", (event) => {
+    if (gestureStart === null || !Number.isFinite(event.scale) || event.scale <= 0) return;
+    event.preventDefault();
+    zoom(gestureStart * event.scale, event.clientX, event.clientY);
+  }, { passive: false });
+  const endGesture = () => { gestureStart = null; };
+  document.addEventListener("gestureend", endGesture);
+  window.addEventListener("blur", endGesture);
+})();
