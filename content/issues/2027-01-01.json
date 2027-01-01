@@ -1,0 +1,893 @@
+{
+  "articles": [
+    {
+      "category": "opensource",
+      "collectedAt": "2027-01-01T08:51:37+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-655db28ae3ac31df6872fd5e",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2027-01-01T08:51:37+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-a995c524e162e5954b7a5664",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2027-01-01T08:51:37+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-d26937a831846a9aa5e0c091",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2027-01-01T08:51:37+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-90553b36ca8bb82f49aae5bc",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2027-01-01T08:51:37+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-c953c325a68dbbfd07cbc742",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "soxoj/maigret",
+      "url": "https://github.com/soxoj/maigret"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2027-01-01T08:51:37+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-4852cde1be2da736e9c66b4e",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2027-01-01T08:51:37+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-39ac7f3f26ec617d6243e225",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "shinyobjectz/raea",
+      "url": "https://github.com/shinyobjectz/raea"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2027-01-01T08:51:37+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-c92ae8da05336e1efac76513",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "hatchet-dev/hatchet",
+      "url": "https://github.com/hatchet-dev/hatchet"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2027-01-01T08:51:37+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-1970ebcce1886331a2fc9d9e",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "bytedance/deer-flow",
+      "url": "https://github.com/bytedance/deer-flow"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2027-01-01T08:51:37+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-e8bcbd7c3cea4e5ed24fd5dc",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "physicsdolphin/nv-uefi-unlocker",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2027-01-01T08:51:37+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-3aaf3e50a15aa844b1c3d714",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "OpenBMB/MiniCPM-o",
+      "url": "https://github.com/OpenBMB/MiniCPM-o"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2027-01-01T08:51:37+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-2c6ac08ea7d9d8877dbca90a",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "zhinea/tinydroid",
+      "url": "https://github.com/zhinea/tinydroid"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2027-01-01T08:51:37+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-f4d00dfb925b73f0f220e782",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "everettjf/PocketNT",
+      "url": "https://github.com/everettjf/PocketNT"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2027-01-01T08:51:37+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-dfab6b62b6159743c5f96042",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "DeadInternetStudios/wet-pixels",
+      "url": "https://github.com/DeadInternetStudios/wet-pixels"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2027-01-01T08:51:37+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-09310b1d9f65c4701bad287a",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "NarYuki/Droidmony",
+      "url": "https://github.com/NarYuki/Droidmony"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2027-01-01T08:51:37+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-47baf1f47d12c9eb53bcf55e",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "constantterm/gln",
+      "url": "https://github.com/constantterm/gln"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2027-01-01T08:51:37+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-f082fe234190ef3a532f7317",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "andrew-babo/gflow4ai",
+      "url": "https://github.com/andrew-babo/gflow4ai"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2027-01-01T08:51:37+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-ead8208623ffc4531cc2bc35",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "andrewtdiz/anime-pilot",
+      "url": "https://github.com/andrewtdiz/anime-pilot"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2027-01-01T08:51:37+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-f468c3820fa4767467fd6caa",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "mino-minomushi/NatuPy",
+      "url": "https://github.com/mino-minomushi/NatuPy"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2027-01-01T08:51:37+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-662e279776afa7594237b3b6",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "colombo-77/Trapman",
+      "url": "https://github.com/colombo-77/Trapman"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2027-01-01T08:51:37+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-4852b58d7505b031e553a83b",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "WindySha/WinDroid",
+      "url": "https://github.com/WindySha/WinDroid"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2027-01-01T08:51:37+08:00",
+      "dateEvidence": "exact",
+      "id": "article-b4aa79d9826b0fbcccaf624a",
+      "publishedAt": "2026-12-31T15:01:25Z",
+      "sourceId": "hacker-news",
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2027-01-01T08:51:37+08:00",
+      "dateEvidence": "exact",
+      "id": "article-8749e8bfb2726a8afd5fb66a",
+      "publishedAt": "2026-12-31T16:22:24Z",
+      "sourceId": "hacker-news",
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2027-01-01T08:51:37+08:00",
+      "dateEvidence": "exact",
+      "id": "article-4f68d8054cad3ededc2ae6af",
+      "publishedAt": "2026-12-31T22:05:10Z",
+      "sourceId": "hacker-news",
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2027-01-01T08:51:37+08:00",
+      "dateEvidence": "exact",
+      "id": "article-fe8bd349f3a8c124d612d1de",
+      "publishedAt": "2026-12-31T22:05:00Z",
+      "sourceId": "hacker-news",
+      "title": "Ask HN: Good Alternatives to Claude?",
+      "url": "https://news.ycombinator.com/item?id=51139409"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2027-01-01T08:51:37+08:00",
+      "dateEvidence": "exact",
+      "id": "article-d6762a3094d39d30776c88a2",
+      "publishedAt": "2026-12-31T23:58:38Z",
+      "sourceId": "hacker-news",
+      "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+      "url": "https://news.ycombinator.com/item?id=51140488"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2027-01-01T08:51:37+08:00",
+      "dateEvidence": "exact",
+      "id": "article-558679f46d33061fd61ac05b",
+      "publishedAt": "2026-12-31T22:05:00Z",
+      "sourceId": "hacker-news",
+      "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
+      "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2027-01-01T08:51:37+08:00",
+      "dateEvidence": "exact",
+      "id": "article-d8afc9077cdce3c046fb733d",
+      "publishedAt": "2026-12-30T18:59:49Z",
+      "sourceId": "arxiv",
+      "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
+      "url": "https://arxiv.org/abs/2612.49157v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2027-01-01T08:51:37+08:00",
+      "dateEvidence": "exact",
+      "id": "article-e1efba9c12d41cefbe403ca2",
+      "publishedAt": "2026-12-30T18:58:26Z",
+      "sourceId": "arxiv",
+      "title": "Threat Protection Configuration for AI-Assisted Programming",
+      "url": "https://arxiv.org/abs/2612.49152v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2027-01-01T08:51:37+08:00",
+      "dateEvidence": "exact",
+      "id": "article-8f8c05b9d936baa21e48e287",
+      "publishedAt": "2026-12-30T18:58:07Z",
+      "sourceId": "arxiv",
+      "title": "Steering and certified editing with nearest prototypes",
+      "url": "https://arxiv.org/abs/2612.49148v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2027-01-01T08:51:37+08:00",
+      "dateEvidence": "exact",
+      "id": "article-73cf9665dc20ef242af52110",
+      "publishedAt": "2026-12-30T18:57:00Z",
+      "sourceId": "arxiv",
+      "title": "Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks",
+      "url": "https://arxiv.org/abs/2612.49141v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2027-01-01T08:51:37+08:00",
+      "dateEvidence": "exact",
+      "id": "article-9f8399e69344cf896ebea75c",
+      "publishedAt": "2026-12-30T18:52:35Z",
+      "sourceId": "arxiv",
+      "title": "Optimizing Differentially Private Inference for Heterogeneous Data Partitions",
+      "url": "https://arxiv.org/abs/2612.49124v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2027-01-01T08:51:37+08:00",
+      "dateEvidence": "exact",
+      "id": "article-b0c19db6b78d245fc75e8b2b",
+      "publishedAt": "2026-12-30T18:50:05Z",
+      "sourceId": "arxiv",
+      "title": "Shared Weights, Uneven Forgetting: Unlearning in Looped Language Models",
+      "url": "https://arxiv.org/abs/2612.49111v1"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2027-01-01T08:51:37+08:00",
+      "dateEvidence": "exact",
+      "id": "article-d9f8d8551b13f1aaa6dd0de3",
+      "publishedAt": "2026-12-26T07:50:13-08:00",
+      "sourceId": "product-hunt",
+      "title": "Notion Custom Blocks",
+      "url": "https://www.producthunt.com/products/notion"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2027-01-01T08:51:37+08:00",
+      "dateEvidence": "exact",
+      "id": "article-38424aac89eec167a08d9e4c",
+      "publishedAt": "2026-12-29T04:12:23-08:00",
+      "sourceId": "product-hunt",
+      "title": "ActionMeshV2 by Meta",
+      "url": "https://www.producthunt.com/products/meta"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2027-01-01T08:51:37+08:00",
+      "dateEvidence": "exact",
+      "id": "article-0679c83bb590eae0f224fab6",
+      "publishedAt": "2026-12-30T05:38:47-08:00",
+      "sourceId": "product-hunt",
+      "title": "blood-dav",
+      "url": "https://www.producthunt.com/products/blood-dav"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2027-01-01T08:51:37+08:00",
+      "dateEvidence": "exact",
+      "id": "article-2fe6f1c423e9ae33edb16002",
+      "publishedAt": "2026-12-30T20:02:02-08:00",
+      "sourceId": "product-hunt",
+      "title": "Unsloth Creative Studio",
+      "url": "https://www.producthunt.com/products/unsloth"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2027-01-01T08:51:37+08:00",
+      "dateEvidence": "exact",
+      "id": "article-dbf49a1b39eec1ca0e85bbb5",
+      "publishedAt": "2026-12-29T10:03:33-08:00",
+      "sourceId": "product-hunt",
+      "title": "Firecrawl People Search",
+      "url": "https://www.producthunt.com/products/extract-by-firecrawl"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2027-01-01T08:51:37+08:00",
+      "dateEvidence": "exact",
+      "id": "article-f39b4294904404a631837a0e",
+      "publishedAt": "2026-12-30T09:01:50-08:00",
+      "sourceId": "product-hunt",
+      "title": "0security",
+      "url": "https://www.producthunt.com/products/0security"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2027-01-01T08:51:37+08:00",
+      "dateEvidence": "exact",
+      "id": "article-17184e26cb5c822b80d027b1",
+      "publishedAt": "2026-12-29T13:35:14-08:00",
+      "sourceId": "product-hunt",
+      "title": "Bloodmotion",
+      "url": "https://www.producthunt.com/products/bloodmotion"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2027-01-01T08:51:37+08:00",
+      "dateEvidence": "exact",
+      "id": "article-e6a4f4774ccc36b568232394",
+      "publishedAt": "2026-12-28T05:25:05-08:00",
+      "sourceId": "product-hunt",
+      "title": "Tencent Hy Hypa",
+      "url": "https://www.producthunt.com/products/hunyuan-a13b"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2027-01-01T08:51:46+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-b1740032693e379a14e7061c",
+      "publishedAt": null,
+      "sourceId": "techmeme",
+      "title": "Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead of Gemini 4 Neon",
+      "url": "https://artificialanalysis.ai/articles/grok-5"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2027-01-01T08:51:46+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-fb5bfc547f4d7289bd4865b4",
+      "publishedAt": null,
+      "sourceId": "techmeme",
+      "title": "Security company Mooth: ChatGPT's Mac app sent OpenAI uncommitted code and untracked files from Git repos, even when users disabled model training and analytics",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2027-01-01T08:51:46+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-6233b62e3f7b65ba992bc436",
+      "publishedAt": null,
+      "sourceId": "techmeme",
+      "title": "OpenAI says a bug from June caused the Codex app to send local code changes to its servers even when analytics was off, and it has disabled the related feature",
+      "url": "https://x.com/thsottiaux/status/2138705110570336332"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2027-01-01T08:51:46+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-68f5f46ac95696cb45486a6b",
+      "publishedAt": null,
+      "sourceId": "techmeme",
+      "title": "xAI co-founder Igor Babuschkin's River AI releases River-1-Base, an open-weight model with 2.66T total and 52.8B active parameters and a 1M-token context window",
+      "url": "https://river.ai/river-1-base"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2027-01-01T08:51:46+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-601774c80bea2a510e9c912a",
+      "publishedAt": null,
+      "sourceId": "techmeme",
+      "title": "Researcher says Claude Desktop loaded third-party fraud tracker Sift Science under an Anthropic domain, and Sift received plaintext private chat titles and more",
+      "url": "https://x.com/davidrbellamy/status/2138458339247833340"
+    }
+  ],
+  "date": "2027-01-01",
+  "edition": {
+    "windowEnd": "2027-01-01T08:45:00+08:00",
+    "windowStart": "2026-12-31T08:45:00+08:00"
+  },
+  "generatedAt": "2027-01-01T08:51:46+08:00",
+  "schemaVersion": 2,
+  "sections": [
+    {
+      "accounts": [
+        {
+          "items": [],
+          "name": "APPSO",
+          "sourceUrl": "https://www.jintiankansha.me/column/vkfaNCM6Dc?type=recent",
+          "status": "今日未检出新文章",
+          "statusTone": "quiet"
+        },
+        {
+          "items": [],
+          "name": "数字生命卡兹克",
+          "sourceUrl": "https://www.jintiankansha.com/column/euZCfLlKpL?type=recent",
+          "status": "今日未检出新文章",
+          "statusTone": "quiet"
+        },
+        {
+          "items": [],
+          "name": "智东西",
+          "sourceUrl": "https://www.jintiankansha.com/column/BmcmLZE1td?type=recent",
+          "status": "今日未检出新文章",
+          "statusTone": "quiet"
+        },
+        {
+          "items": [],
+          "name": "花叔",
+          "sourceUrl": "https://www.jintiankansha.com/column/4hWcR0mvAj?type=recent",
+          "status": "今日未检出新文章",
+          "statusTone": "quiet"
+        }
+      ],
+      "capturedAt": "2027-01-01T08:50:20+08:00",
+      "id": "wechat-daily-posts",
+      "kind": "wechat",
+      "overview": "仅跟踪 APPSO、数字生命卡兹克、智东西、花叔；仅公开列表元数据，不使用后台阅读量。采集于 2027-01-01T08:50:20+08:00；相对时间以该采集时刻为准。",
+      "title": "🟢 重点公众号 · 每日推文"
+    },
+    {
+      "columns": [
+        "仓库",
+        "语言",
+        "今日增长",
+        "简介"
+      ],
+      "id": "github-trending",
+      "kind": "table",
+      "rows": [
+        [
+          {
+            "text": "0x0funky/agent-sprite-forge",
+            "url": "https://github.com/0x0funky/agent-sprite-forge"
+          },
+          "Python",
+          "1,260",
+          "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
+        ],
+        [
+          {
+            "text": "mattpocock/skills",
+            "url": "https://github.com/mattpocock/skills"
+          },
+          "Shell",
+          "1,489",
+          "Skills for Real Engineers. Straight from my .agents directory."
+        ],
+        [
+          {
+            "text": "KeygraphHQ/shannon",
+            "url": "https://github.com/KeygraphHQ/shannon"
+          },
+          "TypeScript",
+          "207",
+          "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they r"
+        ],
+        [
+          {
+            "text": "opendatalab/MinerU",
+            "url": "https://github.com/opendatalab/MinerU"
+          },
+          "Python",
+          "968",
+          "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows."
+        ],
+        [
+          {
+            "text": "soxoj/maigret",
+            "url": "https://github.com/soxoj/maigret"
+          },
+          "Python",
+          "152",
+          "🕵️‍♂️ Collect a dossier on a person by username from 30K websites"
+        ],
+        [
+          {
+            "text": "firecrawl/firecrawl",
+            "url": "https://github.com/firecrawl/firecrawl"
+          },
+          "TypeScript",
+          "1,189",
+          "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else."
+        ]
+      ],
+      "title": "📈 GitHub 今日 Trending"
+    },
+    {
+      "columns": [
+        "仓库",
+        "语言",
+        "Star",
+        "简介"
+      ],
+      "id": "weekly-high-stars",
+      "kind": "table",
+      "rows": [
+        [
+          {
+            "text": "zhinea/tinydroid",
+            "url": "https://github.com/zhinea/tinydroid"
+          },
+          "Rust",
+          "4384",
+          "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser."
+        ],
+        [
+          {
+            "text": "everettjf/PocketNT",
+            "url": "https://github.com/everettjf/PocketNT"
+          },
+          "C++",
+          "4326",
+          "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel."
+        ],
+        [
+          {
+            "text": "DeadInternetStudios/wet-pixels",
+            "url": "https://github.com/DeadInternetStudios/wet-pixels"
+          },
+          "Python",
+          "3870",
+          "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot."
+        ],
+        [
+          {
+            "text": "NarYuki/Droidmony",
+            "url": "https://github.com/NarYuki/Droidmony"
+          },
+          "Kotlin",
+          "3273",
+          "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root"
+        ],
+        [
+          {
+            "text": "constantterm/gln",
+            "url": "https://github.com/constantterm/gln"
+          },
+          "Lean",
+          "2982",
+          "未提供"
+        ],
+        [
+          {
+            "text": "andrew-babo/gflow4ai",
+            "url": "https://github.com/andrew-babo/gflow4ai"
+          },
+          "TypeScript",
+          "2158",
+          "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts."
+        ]
+      ],
+      "title": "🌱 本周新建高星项目"
+    },
+    {
+      "id": "hacker-news",
+      "items": [
+        {
+          "meta": "发布 2026-12-31 · 1289 互动/积分 · 460 评论",
+          "title": "ChatGPT Desktop uploads local code with training and analytics off",
+          "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+        },
+        {
+          "meta": "发布 2027-01-01 · 616 互动/积分 · 532 评论",
+          "title": "Claude Sift Beacon Evidence",
+          "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
+        },
+        {
+          "meta": "发布 2027-01-01 · 107 互动/积分 · 77 评论",
+          "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+          "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions"
+        },
+        {
+          "meta": "发布 2027-01-01 · 94 互动/积分 · 48 评论",
+          "title": "Ask HN: Good Alternatives to Claude?",
+          "url": "https://news.ycombinator.com/item?id=51139409"
+        },
+        {
+          "meta": "发布 2027-01-01 · 35 互动/积分 · 39 评论",
+          "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+          "url": "https://news.ycombinator.com/item?id=51140488"
+        }
+      ],
+      "kind": "links",
+      "title": "💬 Hacker News · 开发者热榜"
+    },
+    {
+      "id": "arxiv",
+      "items": [
+        {
+          "meta": "发布 2026-12-31",
+          "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
+          "url": "https://arxiv.org/abs/2612.49157v1"
+        },
+        {
+          "meta": "发布 2026-12-31",
+          "title": "Threat Protection Configuration for AI-Assisted Programming",
+          "url": "https://arxiv.org/abs/2612.49152v1"
+        },
+        {
+          "meta": "发布 2026-12-31",
+          "title": "Steering and certified editing with nearest prototypes",
+          "url": "https://arxiv.org/abs/2612.49148v1"
+        },
+        {
+          "meta": "发布 2026-12-31",
+          "title": "Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks",
+          "url": "https://arxiv.org/abs/2612.49141v1"
+        }
+      ],
+      "kind": "links",
+      "title": "🧪 arXiv · AI 最新论文"
+    },
+    {
+      "id": "product-hunt",
+      "items": [
+        {
+          "meta": "发布 2026-12-26",
+          "title": "Notion Custom Blocks",
+          "url": "https://www.producthunt.com/products/notion"
+        },
+        {
+          "meta": "发布 2026-12-29",
+          "title": "ActionMeshV2 by Meta",
+          "url": "https://www.producthunt.com/products/meta"
+        },
+        {
+          "meta": "发布 2026-12-30",
+          "title": "blood-dav",
+          "url": "https://www.producthunt.com/products/blood-dav"
+        },
+        {
+          "meta": "发布 2026-12-31",
+          "title": "Unsloth Creative Studio",
+          "url": "https://www.producthunt.com/products/unsloth"
+        },
+        {
+          "meta": "发布 2026-12-30",
+          "title": "Firecrawl People Search",
+          "url": "https://www.producthunt.com/products/extract-by-firecrawl"
+        },
+        {
+          "meta": "发布 2026-12-31",
+          "title": "0security",
+          "url": "https://www.producthunt.com/products/0security"
+        }
+      ],
+      "kind": "links",
+      "title": "🚀 Product Hunt · 近期新品"
+    },
+    {
+      "id": "techmeme",
+      "items": [
+        {
+          "meta": "来源列表未提供可核验发布日期",
+          "title": "Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead of Gemini 4 Neon",
+          "url": "https://artificialanalysis.ai/articles/grok-5"
+        },
+        {
+          "meta": "来源列表未提供可核验发布日期",
+          "title": "Security company Mooth: ChatGPT's Mac app sent OpenAI uncommitted code and untracked files from Git repos, even when users disabled model training and analytics",
+          "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+        },
+        {
+          "meta": "来源列表未提供可核验发布日期",
+          "title": "OpenAI says a bug from June caused the Codex app to send local code changes to its servers even when analytics was off, and it has disabled the related feature",
+          "url": "https://x.com/thsottiaux/status/2138705110570336332"
+        },
+        {
+          "meta": "来源列表未提供可核验发布日期",
+          "title": "xAI co-founder Igor Babuschkin's River AI releases River-1-Base, an open-weight model with 2.66T total and 52.8B active parameters and a 1M-token context window",
+          "url": "https://river.ai/river-1-base"
+        },
+        {
+          "meta": "来源列表未提供可核验发布日期",
+          "title": "Researcher says Claude Desktop loaded third-party fraud tracker Sift Science under an Anthropic domain, and Sift received plaintext private chat titles and more",
+          "url": "https://x.com/davidrbellamy/status/2138458339247833340"
+        }
+      ],
+      "kind": "links",
+      "title": "📰 Techmeme · 科技新闻聚合"
+    }
+  ],
+  "sources": [
+    {
+      "checkedAt": "2027-01-01T08:51:37+08:00",
+      "id": "github-trending",
+      "itemCount": 11,
+      "label": "📈 GitHub 今日 Trending",
+      "lastSuccessAt": "2027-01-01T08:51:37+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2027-01-01T08:51:37+08:00",
+      "id": "weekly-high-stars",
+      "itemCount": 10,
+      "label": "🌱 本周新建高星项目",
+      "lastSuccessAt": "2027-01-01T08:51:37+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2027-01-01T08:51:37+08:00",
+      "id": "hacker-news",
+      "itemCount": 6,
+      "label": "💬 Hacker News · 开发者热榜",
+      "lastSuccessAt": "2027-01-01T08:51:37+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2027-01-01T08:51:37+08:00",
+      "id": "arxiv",
+      "itemCount": 6,
+      "label": "🧪 arXiv · AI 最新论文",
+      "lastSuccessAt": "2027-01-01T08:51:37+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2027-01-01T08:51:37+08:00",
+      "id": "product-hunt",
+      "itemCount": 8,
+      "label": "🚀 Product Hunt · 近期新品",
+      "lastSuccessAt": "2027-01-01T08:51:37+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2027-01-01T08:51:37+08:00",
+      "id": "aihot",
+      "itemCount": 0,
+      "label": "🤖 aihot · AI 热点速递",
+      "lastSuccessAt": null,
+      "message": "公开来源安全连接中断，已停止该来源",
+      "status": "unavailable"
+    },
+    {
+      "checkedAt": "2027-01-01T08:51:46+08:00",
+      "id": "techmeme",
+      "itemCount": 5,
+      "label": "📰 Techmeme · 科技新闻聚合",
+      "lastSuccessAt": "2027-01-01T08:51:46+08:00",
+      "message": "公开列表元数据；未提供日期的文章不推断发布时间。",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2027-01-01T08:51:16+08:00",
+      "id": "product-hunt-ranking",
+      "itemCount": 0,
+      "label": "🏆 Product Hunt · 热门产品 Top 10",
+      "lastSuccessAt": null,
+      "message": "来源限制访问，已停止该来源",
+      "status": "unavailable"
+    },
+    {
+      "checkedAt": "2027-01-01T08:51:46+08:00",
+      "id": "github-trending-weekly",
+      "itemCount": 0,
+      "label": "📈 GitHub Trending · 周榜",
+      "lastSuccessAt": null,
+      "message": "未取得当天核验的 GitHub Trending 官方周榜前六名",
+      "status": "unavailable"
+    },
+    {
+      "checkedAt": "2027-01-01T08:50:20+08:00",
+      "id": "wechat-appso",
+      "itemCount": 0,
+      "label": "APPSO",
+      "lastSuccessAt": "2027-01-01T08:50:20+08:00",
+      "message": "今日未检出新文章",
+      "status": "empty"
+    },
+    {
+      "checkedAt": "2027-01-01T08:50:20+08:00",
+      "id": "wechat-kazike",
+      "itemCount": 0,
+      "label": "数字生命卡兹克",
+      "lastSuccessAt": "2027-01-01T08:50:20+08:00",
+      "message": "今日未检出新文章",
+      "status": "empty"
+    },
+    {
+      "checkedAt": "2027-01-01T08:50:20+08:00",
+      "id": "wechat-zhidx",
+      "itemCount": 0,
+      "label": "智东西",
+      "lastSuccessAt": "2027-01-01T08:50:20+08:00",
+      "message": "今日未检出新文章",
+      "status": "empty"
+    },
+    {
+      "checkedAt": "2027-01-01T08:50:20+08:00",
+      "id": "wechat-huashu",
+      "itemCount": 0,
+      "label": "花叔",
+      "lastSuccessAt": "2027-01-01T08:50:20+08:00",
+      "message": "今日未检出新文章",
+      "status": "empty"
+    }
+  ],
+  "tagline": "GitHub Trending 官方周榜缺少当日核验材料。Product Hunt 热门场景榜（2026-12-30）未展示，来源限制访问，已停止该来源。",
+  "title": "xAIT 今日"
+}
