@@ -1,0 +1,893 @@
+{
+  "articles": [
+    {
+      "category": "opensource",
+      "collectedAt": "2027-01-02T08:46:23+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-e8bcbd7c3cea4e5ed24fd5dc",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "physicsdolphin/nv-uefi-unlocker",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2027-01-02T08:46:23+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-a995c524e162e5954b7a5664",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2027-01-02T08:46:23+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-4852cde1be2da736e9c66b4e",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2027-01-02T08:46:23+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-0bacca734cf2f18681d31f2a",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "t8y2/motty",
+      "url": "https://github.com/t8y2/motty"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2027-01-02T08:46:23+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-d28852f57406c43728295c44",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "AlexsJones/llmfit",
+      "url": "https://github.com/AlexsJones/llmfit"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2027-01-02T08:46:23+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-3aaf3e50a15aa844b1c3d714",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "OpenBMB/MiniCPM-o",
+      "url": "https://github.com/OpenBMB/MiniCPM-o"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2027-01-02T08:46:23+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-d26937a831846a9aa5e0c091",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2027-01-02T08:46:23+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-c953c325a68dbbfd07cbc742",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "soxoj/maigret",
+      "url": "https://github.com/soxoj/maigret"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2027-01-02T08:46:23+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-21be483a9d8cb9c83c46da77",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "google/osv-scanner",
+      "url": "https://github.com/google/osv-scanner"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2027-01-02T08:46:23+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-8be4dac4fdd53529108a24bd",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "LadybirdBrowser/ladybird",
+      "url": "https://github.com/LadybirdBrowser/ladybird"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2027-01-02T08:46:23+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-e119181d5f556b67ea281f19",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2027-01-02T08:46:23+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-28e8c2f61b8ed1478585621e",
+      "publishedAt": null,
+      "sourceId": "github-trending",
+      "title": "huggingface/speech-to-speech",
+      "url": "https://github.com/huggingface/speech-to-speech"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2027-01-02T08:46:23+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-2c6ac08ea7d9d8877dbca90a",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "zhinea/tinydroid",
+      "url": "https://github.com/zhinea/tinydroid"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2027-01-02T08:46:23+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-dfab6b62b6159743c5f96042",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "DeadInternetStudios/wet-pixels",
+      "url": "https://github.com/DeadInternetStudios/wet-pixels"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2027-01-02T08:46:23+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-09310b1d9f65c4701bad287a",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "NarYuki/Droidmony",
+      "url": "https://github.com/NarYuki/Droidmony"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2027-01-02T08:46:23+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-47baf1f47d12c9eb53bcf55e",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "constantterm/gln",
+      "url": "https://github.com/constantterm/gln"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2027-01-02T08:46:23+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-f468c3820fa4767467fd6caa",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "mino-minomushi/NatuPy",
+      "url": "https://github.com/mino-minomushi/NatuPy"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2027-01-02T08:46:23+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-662e279776afa7594237b3b6",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "colombo-77/Trapman",
+      "url": "https://github.com/colombo-77/Trapman"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2027-01-02T08:46:23+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-f082fe234190ef3a532f7317",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "andrew-babo/gflow4ai",
+      "url": "https://github.com/andrew-babo/gflow4ai"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2027-01-02T08:46:23+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-ea0af759c59fe7cac10d7d59",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "anomalyco/bleed",
+      "url": "https://github.com/anomalyco/bleed"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2027-01-02T08:46:23+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-4852b58d7505b031e553a83b",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "WindySha/WinDroid",
+      "url": "https://github.com/WindySha/WinDroid"
+    },
+    {
+      "category": "opensource",
+      "collectedAt": "2027-01-02T08:46:23+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-17ad8eab26109c733efe45dc",
+      "publishedAt": null,
+      "sourceId": "weekly-high-stars",
+      "title": "anomalyco/switchblade",
+      "url": "https://github.com/anomalyco/switchblade"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2027-01-02T08:46:23+08:00",
+      "dateEvidence": "exact",
+      "id": "article-6625a518c8b6153ba7715074",
+      "publishedAt": "2027-01-01T13:04:49Z",
+      "sourceId": "hacker-news",
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "url": "https://news.ycombinator.com/item?id=51146328"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2027-01-02T08:46:23+08:00",
+      "dateEvidence": "exact",
+      "id": "article-7a261cdf886e444457406018",
+      "publishedAt": "2027-01-01T15:42:20Z",
+      "sourceId": "hacker-news",
+      "title": "The frustrations of Show HN in the AI age",
+      "url": "https://timjansen.id/p/feed/post/21"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2027-01-02T08:46:23+08:00",
+      "dateEvidence": "exact",
+      "id": "article-f096065b859da10ed6180241",
+      "publishedAt": "2027-01-01T16:38:30Z",
+      "sourceId": "hacker-news",
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2027-01-02T08:46:23+08:00",
+      "dateEvidence": "exact",
+      "id": "article-65c35ccec2277b94398dc053",
+      "publishedAt": "2027-01-01T14:12:19Z",
+      "sourceId": "hacker-news",
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": "https://news.ycombinator.com/item?id=51147014"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2027-01-02T08:46:23+08:00",
+      "dateEvidence": "exact",
+      "id": "article-210940699d502b1f1623452d",
+      "publishedAt": "2027-01-01T20:54:03Z",
+      "sourceId": "hacker-news",
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "url": "https://arxiv.org/abs/2612.49265"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2027-01-02T08:46:23+08:00",
+      "dateEvidence": "exact",
+      "id": "article-b1c8a64b91cb59f063d55067",
+      "publishedAt": "2026-12-31T18:57:20Z",
+      "sourceId": "arxiv",
+      "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+      "url": "https://arxiv.org/abs/2612.51184v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2027-01-02T08:46:23+08:00",
+      "dateEvidence": "exact",
+      "id": "article-2d10191d6ea146a80ca07403",
+      "publishedAt": "2026-12-31T18:45:25Z",
+      "sourceId": "arxiv",
+      "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+      "url": "https://arxiv.org/abs/2612.51130v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2027-01-02T08:46:23+08:00",
+      "dateEvidence": "exact",
+      "id": "article-d437b1559ba4b77c105129a8",
+      "publishedAt": "2026-12-31T18:42:34Z",
+      "sourceId": "arxiv",
+      "title": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
+      "url": "https://arxiv.org/abs/2612.51122v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2027-01-02T08:46:23+08:00",
+      "dateEvidence": "exact",
+      "id": "article-83986a84ea828037253d27a5",
+      "publishedAt": "2026-12-31T18:41:19Z",
+      "sourceId": "arxiv",
+      "title": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
+      "url": "https://arxiv.org/abs/2612.51117v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2027-01-02T08:46:23+08:00",
+      "dateEvidence": "exact",
+      "id": "article-4c3f6e37539ce0f35ab65f9f",
+      "publishedAt": "2026-12-31T18:39:54Z",
+      "sourceId": "arxiv",
+      "title": "Modeling Longitudinal Patient States with an EHR World Model",
+      "url": "https://arxiv.org/abs/2612.51114v1"
+    },
+    {
+      "category": "research",
+      "collectedAt": "2027-01-02T08:46:23+08:00",
+      "dateEvidence": "exact",
+      "id": "article-fa1532536a8abf512f0cc696",
+      "publishedAt": "2026-12-31T18:39:34Z",
+      "sourceId": "arxiv",
+      "title": "Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict Reasoning Without CoT Grading",
+      "url": "https://arxiv.org/abs/2612.51113v1"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2027-01-02T08:46:23+08:00",
+      "dateEvidence": "exact",
+      "id": "article-1107ae36185bf5aef6b0544e",
+      "publishedAt": "2026-12-31T00:56:40-08:00",
+      "sourceId": "product-hunt",
+      "title": "Skope",
+      "url": "https://www.producthunt.com/products/skope-4"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2027-01-02T08:46:23+08:00",
+      "dateEvidence": "exact",
+      "id": "article-553024791673cd2a29d3d8f3",
+      "publishedAt": "2026-12-31T10:49:02-08:00",
+      "sourceId": "product-hunt",
+      "title": "mindmirror",
+      "url": "https://www.producthunt.com/products/mindmirror-4"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2027-01-02T08:46:23+08:00",
+      "dateEvidence": "exact",
+      "id": "article-6c18ba983d2543708d78b6bf",
+      "publishedAt": "2026-12-31T07:37:45-08:00",
+      "sourceId": "product-hunt",
+      "title": "Audial Audio to MIDI",
+      "url": "https://www.producthunt.com/products/audialmusic-ai"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2027-01-02T08:46:23+08:00",
+      "dateEvidence": "exact",
+      "id": "article-77413fb4a63b379fcb3a5a65",
+      "publishedAt": "2026-12-30T13:22:33-08:00",
+      "sourceId": "product-hunt",
+      "title": "Blober.io",
+      "url": "https://www.producthunt.com/products/blober-io"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2027-01-02T08:46:23+08:00",
+      "dateEvidence": "exact",
+      "id": "article-bbf0ab100b36ce6025d26e3f",
+      "publishedAt": "2026-12-31T08:40:55-08:00",
+      "sourceId": "product-hunt",
+      "title": "Lucebox",
+      "url": "https://www.producthunt.com/products/lucebox"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2027-01-02T08:46:23+08:00",
+      "dateEvidence": "exact",
+      "id": "article-f4e1a1e13661eedb4eaadcd7",
+      "publishedAt": "2026-12-31T06:42:42-08:00",
+      "sourceId": "product-hunt",
+      "title": "Omi TeamUp",
+      "url": "https://www.producthunt.com/products/omi-teamup"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2027-01-02T08:46:23+08:00",
+      "dateEvidence": "exact",
+      "id": "article-00eb5d0e27241553965f61ae",
+      "publishedAt": "2026-12-31T14:43:33-08:00",
+      "sourceId": "product-hunt",
+      "title": "Hum",
+      "url": "https://www.producthunt.com/products/hum-9"
+    },
+    {
+      "category": "products",
+      "collectedAt": "2027-01-02T08:46:23+08:00",
+      "dateEvidence": "exact",
+      "id": "article-6b8a26439a35d9560231568a",
+      "publishedAt": "2026-12-28T11:29:53-08:00",
+      "sourceId": "product-hunt",
+      "title": "Claude Live Translation",
+      "url": "https://www.producthunt.com/products/claude"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2027-01-02T08:46:30+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-148e9ba4dda62a9609f704ba",
+      "publishedAt": null,
+      "sourceId": "techmeme",
+      "title": "Incoming House Speaker Hakeem Jeffries calls for a pause on advanced AI model development “until we can center the safety of the American people and humanity”",
+      "url": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2027-01-02T08:46:30+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-6ddb4885ed89d71857407d1e",
+      "publishedAt": null,
+      "sourceId": "techmeme",
+      "title": "Anthropic says it mistakenly shared Claude chat, project, and artifact titles with Sift from June 2024 to December 2026, plus mobile location data in some cases",
+      "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2027-01-02T08:46:30+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-d3372880c5cff50933f237be",
+      "publishedAt": null,
+      "sourceId": "techmeme",
+      "title": "Anthropic's Rahul Patil apologizes for “two privacy incidents” and lists privacy measures, including audits of vendors and Anthropic's data collection practices",
+      "url": "https://x.com/anthropicai/status/2138823724597948788"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2027-01-02T08:46:30+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-ae3e6f608669a24212baa404",
+      "publishedAt": null,
+      "sourceId": "techmeme",
+      "title": "A draft for China's new AI law says “critical AI”, or systems that serve a foundational role across multiple industries, will be controlled by the government",
+      "url": "https://apnews.com/article/china-proposal-ai-regulations-law-security-e34d158cbfe2de7c2b17d6243a0eba77"
+    },
+    {
+      "category": "other",
+      "collectedAt": "2027-01-02T08:46:30+08:00",
+      "dateEvidence": "unknown",
+      "id": "article-ecb18c15ee56216a39236c03",
+      "publishedAt": null,
+      "sourceId": "techmeme",
+      "title": "China's draft AI bill includes measures to prevent extreme risks, including AI models escaping human control and launching autonomous cyber-attacks",
+      "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact"
+    }
+  ],
+  "date": "2027-01-02",
+  "edition": {
+    "windowEnd": "2027-01-02T08:45:00+08:00",
+    "windowStart": "2027-01-01T08:45:00+08:00"
+  },
+  "generatedAt": "2027-01-02T08:46:39+08:00",
+  "schemaVersion": 2,
+  "sections": [
+    {
+      "accounts": [
+        {
+          "items": [],
+          "name": "APPSO",
+          "sourceUrl": "https://www.jintiankansha.me/column/vkfaNCM6Dc?type=recent",
+          "status": "今日未检出新文章",
+          "statusTone": "quiet"
+        },
+        {
+          "items": [],
+          "name": "数字生命卡兹克",
+          "sourceUrl": "https://www.jintiankansha.com/column/euZCfLlKpL?type=recent",
+          "status": "今日未检出新文章",
+          "statusTone": "quiet"
+        },
+        {
+          "items": [],
+          "name": "智东西",
+          "sourceUrl": "https://www.jintiankansha.com/column/BmcmLZE1td?type=recent",
+          "status": "今日未检出新文章",
+          "statusTone": "quiet"
+        },
+        {
+          "items": [],
+          "name": "花叔",
+          "sourceUrl": "https://www.jintiankansha.com/column/4hWcR0mvAj?type=recent",
+          "status": "今日未检出新文章",
+          "statusTone": "quiet"
+        }
+      ],
+      "capturedAt": "2027-01-02T08:45:10+08:00",
+      "id": "wechat-daily-posts",
+      "kind": "wechat",
+      "overview": "仅跟踪 APPSO、数字生命卡兹克、智东西、花叔；仅公开列表元数据，不使用后台阅读量。采集于 2027-01-02T08:45:10+08:00；相对时间以该采集时刻为准。",
+      "title": "🟢 重点公众号 · 每日推文"
+    },
+    {
+      "columns": [
+        "仓库",
+        "语言",
+        "今日增长",
+        "简介"
+      ],
+      "id": "github-trending",
+      "kind": "table",
+      "rows": [
+        [
+          {
+            "text": "physicsdolphin/nv-uefi-unlocker",
+            "url": "https://github.com/physicsdolphin/nv-uefi-unlocker"
+          },
+          "Rust",
+          "1,564",
+          "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> genera"
+        ],
+        [
+          {
+            "text": "mattpocock/skills",
+            "url": "https://github.com/mattpocock/skills"
+          },
+          "Shell",
+          "1,051",
+          "Skills for Real Engineers. Straight from my .agents directory."
+        ],
+        [
+          {
+            "text": "firecrawl/firecrawl",
+            "url": "https://github.com/firecrawl/firecrawl"
+          },
+          "TypeScript",
+          "909",
+          "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else."
+        ],
+        [
+          {
+            "text": "t8y2/motty",
+            "url": "https://github.com/t8y2/motty"
+          },
+          "Go",
+          "124",
+          "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker."
+        ],
+        [
+          {
+            "text": "AlexsJones/llmfit",
+            "url": "https://github.com/AlexsJones/llmfit"
+          },
+          "Rust",
+          "45",
+          "Hundreds of models & providers. One command to find what runs on your hardware."
+        ],
+        [
+          {
+            "text": "OpenBMB/MiniCPM-o",
+            "url": "https://github.com/OpenBMB/MiniCPM-o"
+          },
+          "Python",
+          "362",
+          "See, listen, and speak while thinking and acting."
+        ]
+      ],
+      "title": "📈 GitHub 今日 Trending"
+    },
+    {
+      "columns": [
+        "仓库",
+        "语言",
+        "Star",
+        "简介"
+      ],
+      "id": "weekly-high-stars",
+      "kind": "table",
+      "rows": [
+        [
+          {
+            "text": "zhinea/tinydroid",
+            "url": "https://github.com/zhinea/tinydroid"
+          },
+          "Rust",
+          "5348",
+          "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser."
+        ],
+        [
+          {
+            "text": "DeadInternetStudios/wet-pixels",
+            "url": "https://github.com/DeadInternetStudios/wet-pixels"
+          },
+          "Python",
+          "5278",
+          "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot."
+        ],
+        [
+          {
+            "text": "NarYuki/Droidmony",
+            "url": "https://github.com/NarYuki/Droidmony"
+          },
+          "Kotlin",
+          "3640",
+          "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root"
+        ],
+        [
+          {
+            "text": "constantterm/gln",
+            "url": "https://github.com/constantterm/gln"
+          },
+          "Lean",
+          "3147",
+          "未提供"
+        ],
+        [
+          {
+            "text": "mino-minomushi/NatuPy",
+            "url": "https://github.com/mino-minomushi/NatuPy"
+          },
+          "Python",
+          "2501",
+          "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python"
+        ],
+        [
+          {
+            "text": "colombo-77/Trapman",
+            "url": "https://github.com/colombo-77/Trapman"
+          },
+          "JavaScript",
+          "2417",
+          "Endless honeypot maze for AI attack agents"
+        ]
+      ],
+      "title": "🌱 本周新建高星项目"
+    },
+    {
+      "id": "hacker-news",
+      "items": [
+        {
+          "meta": "发布 2027-01-01 · 391 互动/积分 · 825 评论",
+          "title": "Ask HN: What career will you switch to when AI replaces developers?",
+          "url": "https://news.ycombinator.com/item?id=51146328"
+        },
+        {
+          "meta": "发布 2027-01-01 · 278 互动/积分 · 173 评论",
+          "title": "The frustrations of Show HN in the AI age",
+          "url": "https://timjansen.id/p/feed/post/21"
+        },
+        {
+          "meta": "发布 2027-01-02 · 251 互动/积分 · 88 评论",
+          "title": "Newer Claude seems more willing to implement user tracking",
+          "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking"
+        },
+        {
+          "meta": "发布 2027-01-01 · 191 互动/积分 · 200 评论",
+          "title": "Ask HN: What tools are you using to avoid AI lock in?",
+          "url": "https://news.ycombinator.com/item?id=51147014"
+        },
+        {
+          "meta": "发布 2027-01-02 · 118 互动/积分 · 25 评论",
+          "title": "Detecting speech without AI in just 18 KiB of C",
+          "url": "https://arxiv.org/abs/2612.49265"
+        }
+      ],
+      "kind": "links",
+      "title": "💬 Hacker News · 开发者热榜"
+    },
+    {
+      "id": "arxiv",
+      "items": [
+        {
+          "meta": "发布 2027-01-01",
+          "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+          "url": "https://arxiv.org/abs/2612.51184v1"
+        },
+        {
+          "meta": "发布 2027-01-01",
+          "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+          "url": "https://arxiv.org/abs/2612.51130v1"
+        },
+        {
+          "meta": "发布 2027-01-01",
+          "title": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
+          "url": "https://arxiv.org/abs/2612.51122v1"
+        },
+        {
+          "meta": "发布 2027-01-01",
+          "title": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
+          "url": "https://arxiv.org/abs/2612.51117v1"
+        }
+      ],
+      "kind": "links",
+      "title": "🧪 arXiv · AI 最新论文"
+    },
+    {
+      "id": "product-hunt",
+      "items": [
+        {
+          "meta": "发布 2026-12-31",
+          "title": "Skope",
+          "url": "https://www.producthunt.com/products/skope-4"
+        },
+        {
+          "meta": "发布 2027-01-01",
+          "title": "mindmirror",
+          "url": "https://www.producthunt.com/products/mindmirror-4"
+        },
+        {
+          "meta": "发布 2026-12-31",
+          "title": "Audial Audio to MIDI",
+          "url": "https://www.producthunt.com/products/audialmusic-ai"
+        },
+        {
+          "meta": "发布 2026-12-31",
+          "title": "Blober.io",
+          "url": "https://www.producthunt.com/products/blober-io"
+        },
+        {
+          "meta": "发布 2027-01-01",
+          "title": "Lucebox",
+          "url": "https://www.producthunt.com/products/lucebox"
+        },
+        {
+          "meta": "发布 2026-12-31",
+          "title": "Omi TeamUp",
+          "url": "https://www.producthunt.com/products/omi-teamup"
+        }
+      ],
+      "kind": "links",
+      "title": "🚀 Product Hunt · 近期新品"
+    },
+    {
+      "id": "techmeme",
+      "items": [
+        {
+          "meta": "来源列表未提供可核验发布日期",
+          "title": "Incoming House Speaker Hakeem Jeffries calls for a pause on advanced AI model development “until we can center the safety of the American people and humanity”",
+          "url": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38"
+        },
+        {
+          "meta": "来源列表未提供可核验发布日期",
+          "title": "Anthropic says it mistakenly shared Claude chat, project, and artifact titles with Sift from June 2024 to December 2026, plus mobile location data in some cases",
+          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+        },
+        {
+          "meta": "来源列表未提供可核验发布日期",
+          "title": "Anthropic's Rahul Patil apologizes for “two privacy incidents” and lists privacy measures, including audits of vendors and Anthropic's data collection practices",
+          "url": "https://x.com/anthropicai/status/2138823724597948788"
+        },
+        {
+          "meta": "来源列表未提供可核验发布日期",
+          "title": "A draft for China's new AI law says “critical AI”, or systems that serve a foundational role across multiple industries, will be controlled by the government",
+          "url": "https://apnews.com/article/china-proposal-ai-regulations-law-security-e34d158cbfe2de7c2b17d6243a0eba77"
+        },
+        {
+          "meta": "来源列表未提供可核验发布日期",
+          "title": "China's draft AI bill includes measures to prevent extreme risks, including AI models escaping human control and launching autonomous cyber-attacks",
+          "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact"
+        }
+      ],
+      "kind": "links",
+      "title": "📰 Techmeme · 科技新闻聚合"
+    }
+  ],
+  "sources": [
+    {
+      "checkedAt": "2027-01-02T08:46:23+08:00",
+      "id": "github-trending",
+      "itemCount": 12,
+      "label": "📈 GitHub 今日 Trending",
+      "lastSuccessAt": "2027-01-02T08:46:23+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2027-01-02T08:46:23+08:00",
+      "id": "weekly-high-stars",
+      "itemCount": 10,
+      "label": "🌱 本周新建高星项目",
+      "lastSuccessAt": "2027-01-02T08:46:23+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2027-01-02T08:46:23+08:00",
+      "id": "hacker-news",
+      "itemCount": 5,
+      "label": "💬 Hacker News · 开发者热榜",
+      "lastSuccessAt": "2027-01-02T08:46:23+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2027-01-02T08:46:23+08:00",
+      "id": "arxiv",
+      "itemCount": 6,
+      "label": "🧪 arXiv · AI 最新论文",
+      "lastSuccessAt": "2027-01-02T08:46:23+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2027-01-02T08:46:23+08:00",
+      "id": "product-hunt",
+      "itemCount": 8,
+      "label": "🚀 Product Hunt · 近期新品",
+      "lastSuccessAt": "2027-01-02T08:46:23+08:00",
+      "message": "公开来源采集成功",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2027-01-02T08:46:23+08:00",
+      "id": "aihot",
+      "itemCount": 0,
+      "label": "🤖 aihot · AI 热点速递",
+      "lastSuccessAt": null,
+      "message": "公开来源安全连接中断，已停止该来源",
+      "status": "unavailable"
+    },
+    {
+      "checkedAt": "2027-01-02T08:46:30+08:00",
+      "id": "techmeme",
+      "itemCount": 5,
+      "label": "📰 Techmeme · 科技新闻聚合",
+      "lastSuccessAt": "2027-01-02T08:46:30+08:00",
+      "message": "公开列表元数据；未提供日期的文章不推断发布时间。",
+      "status": "ok"
+    },
+    {
+      "checkedAt": "2027-01-02T08:46:09+08:00",
+      "id": "product-hunt-ranking",
+      "itemCount": 0,
+      "label": "🏆 Product Hunt · 热门产品 Top 10",
+      "lastSuccessAt": null,
+      "message": "来源要求验证，已停止该来源",
+      "status": "unavailable"
+    },
+    {
+      "checkedAt": "2027-01-02T08:46:39+08:00",
+      "id": "github-trending-weekly",
+      "itemCount": 0,
+      "label": "📈 GitHub Trending · 周榜",
+      "lastSuccessAt": null,
+      "message": "未取得当天核验的 GitHub Trending 官方周榜前六名",
+      "status": "unavailable"
+    },
+    {
+      "checkedAt": "2027-01-02T08:45:10+08:00",
+      "id": "wechat-appso",
+      "itemCount": 0,
+      "label": "APPSO",
+      "lastSuccessAt": "2027-01-02T08:45:10+08:00",
+      "message": "今日未检出新文章",
+      "status": "empty"
+    },
+    {
+      "checkedAt": "2027-01-02T08:45:10+08:00",
+      "id": "wechat-kazike",
+      "itemCount": 0,
+      "label": "数字生命卡兹克",
+      "lastSuccessAt": "2027-01-02T08:45:10+08:00",
+      "message": "今日未检出新文章",
+      "status": "empty"
+    },
+    {
+      "checkedAt": "2027-01-02T08:45:10+08:00",
+      "id": "wechat-zhidx",
+      "itemCount": 0,
+      "label": "智东西",
+      "lastSuccessAt": "2027-01-02T08:45:10+08:00",
+      "message": "今日未检出新文章",
+      "status": "empty"
+    },
+    {
+      "checkedAt": "2027-01-02T08:45:10+08:00",
+      "id": "wechat-huashu",
+      "itemCount": 0,
+      "label": "花叔",
+      "lastSuccessAt": "2027-01-02T08:45:10+08:00",
+      "message": "今日未检出新文章",
+      "status": "empty"
+    }
+  ],
+  "tagline": "GitHub Trending 官方周榜缺少当日核验材料。Product Hunt 热门场景榜（2026-12-31）未展示，来源要求验证，已停止该来源。",
+  "title": "xAIT 今日"
+}
